@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T13:17:38Z",
+ "generated_at": "2026-11-28T21:06:08Z",
  "shows": [
   {
    "key": "ccpod",
@@ -289,8 +289,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-11-27T15:16:29Z",
-   "count": 23
+   "latest": "2026-11-28T15:08:36Z",
+   "count": 24
   },
   {
    "key": "morningread",
@@ -316,8 +316,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-11-27T10:41:26Z",
-   "count": 33
+   "latest": "2026-11-28T10:38:27Z",
+   "count": 34
   },
   {
    "key": "ladaily",
@@ -370,8 +370,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1793296406617-c215400bda3c9.jpg",
-   "latest": "2026-11-27T10:46:43Z",
-   "count": 29
+   "latest": "2026-11-28T10:41:16Z",
+   "count": 30
   },
   {
    "key": "marketread",
@@ -478,8 +478,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
-   "latest": "2026-11-27T12:21:07Z",
-   "count": 25
+   "latest": "2026-11-28T12:08:28Z",
+   "count": 26
   },
   {
    "key": "optionsdesk",
@@ -856,8 +856,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-11-27T10:45:01Z",
-   "count": 21
+   "latest": "2026-11-28T09:31:16Z",
+   "count": 22
   },
   {
    "key": "cutandsew",
@@ -990,6 +990,34 @@
  ],
  "episodes": [
   {
+   "id": "dominatedconvo:3c8ef2ad 9672 458d ab36 45770b1ac5d1",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Bronson Reed Dies at 38 and the Postponed Parade Finally Flies | Saturday, November 28, 2026",
+   "date": "2026-11-28T15:08:36Z",
+   "duration": 733,
+   "description": "A Saturday built entirely out of things that were supposed to happen on other days. WWE announced Friday night that Bronson Reed (Jermaine Haley) died at 38 due to medical complications, a developing story the wrestling community is grieving in public on the eve of Survivor Series. The 100th Macy's Thanksgiving Day Parade finally marched two days late with its record 100 balloons, and Small Business Saturday turned the smallest shopping day of the weekend into the loudest one online. Plus the platform roundup, the United Fidelity bank failure, and the Pirate Shop Token's 21st day at number one.\n 0:00 Welcome: a Saturday of second attempts\n 0:55 Bronson Reed dies at 38: what is confirmed,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795878409175-81a00543df4128.jpg",
+   "url": "https://open.spotify.com/episode/5vfIaipaiW45EP9YfuUweR",
+   "spotify_url": "https://open.spotify.com/episode/5vfIaipaiW45EP9YfuUweR",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/130266655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Ff59c4520-bf7e-d258-354a-587fae999b06.m4a",
+   "number": null
+  },
+  {
+   "id": "airead:4d68a096 7f0d 4285 bd1b 092a8f93c041",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Saturday, November 28, 2026",
+   "date": "2026-11-28T12:08:28Z",
+   "duration": 1035,
+   "description": "Nvidia reportedly pauses AI server shipments to four Southeast Asian countries as chip controls delay China's next flagships, and Switzerland confirms AI agents carried out real cyberattacks, breaching four of five targets. Plus: OpenAI posts nine more AI-written math papers, a trojan hides in fake coding-agent skills, Sber open-sources a 708B model, SAP plans 10,000 AI-first job cuts, Google sets a February deadline for agents in Workspace, and bitcoin slides below $59,000 on Black Friday.\n • Nvidia pauses AI server shipments to Southeast Asia as chip controls bite — https://felipeferreira.net/2026/11/27/daily-news-2026-11-27/\n • Switzerland confirms AI-agent cyberattacks breached four of…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795867641338-066c4c4e653ed8.jpg",
+   "url": "https://open.spotify.com/episode/7lFjlbGFVhADccwXS1dMOC",
+   "spotify_url": "https://open.spotify.com/episode/7lFjlbGFVhADccwXS1dMOC",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/130260110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fa0c271c9-2b87-5074-485b-3149ff584452.m4a",
+   "number": null
+  },
+  {
    "id": "marketread:a19500b3 5655 4c8e 9f18 e4a6166950ca",
    "show": "marketread",
    "kind": "episode",
@@ -1004,6 +1032,20 @@
    "number": null
   },
   {
+   "id": "globalread:dea9a6c5 4419 4361 81eb b1d87d6d60d7",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "Taiwan Votes in Local Elections as China Sends Warplanes | Saturday, November 28, 2026",
+   "date": "2026-11-28T10:41:16Z",
+   "duration": 1375,
+   "description": "Taiwan votes in local elections under Chinese military pressure, with 33 aircraft around the island on election morning and the Taipei race turned into a fight over Beijing's pressure. Plus: Russia's Libya-bound flotillas turn around after the Benghazi sinking, a projectile hits Saudi Aramco's Jazan refinery as oil posts its first weekly gain of November and OPEC-plus prepares to hold output, Iran flogs a singer in what insiders call a warning, Mexico's minimum-wage strategy meets its strongest business pushback yet, Peru's crime war tests President Fujimori at 100 days, Spain rests before Sunday's vote, and India's government warns inflation could accelerate.\n Timestamps\n0:13 — Taiwan…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795862438235-aeebe2ab6ea07.jpg",
+   "url": "https://open.spotify.com/episode/0RTYMEAicSn4q5HbJGpkGz",
+   "spotify_url": "https://open.spotify.com/episode/0RTYMEAicSn4q5HbJGpkGz",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/130257560/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fc6e69d7d-2550-e520-161d-54f5862a8bed.m4a",
+   "number": null
+  },
+  {
    "id": "ladaily:d0a35dbb 8420 42f0 aa13 e3909e40ff26",
    "show": "ladaily",
    "kind": "episode",
@@ -1015,6 +1057,34 @@
    "url": "https://open.spotify.com/episode/5YbMvpanqBrB67ZvOaj2tX",
    "spotify_url": "https://open.spotify.com/episode/5YbMvpanqBrB67ZvOaj2tX",
    "audio": "https://anchor.fm/s/11960849c/podcast/play/130257552/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fb41cf7b2-d086-00cf-48c9-43c31f74bb21.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:12bdae9e 2e64 4e00 93b0 0b91f29c0cb0",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Saturday, November 28, 2026",
+   "date": "2026-11-28T10:38:27Z",
+   "duration": 736,
+   "description": "Two days late and rebuilt in thirty-six hours, the 100th Macy's Thanksgiving Day Parade steps off this morning; the storm cleanup brings power back to all but 230,000 customers; the US disables a fifteenth ship under its Iran blockade; Congress fights the president's invitation to Putin at the G20; the ACLU's unmasking case is unsealed; the Supreme Court takes the asylum ban; New York mourns Andrea Stewart-Cousins; and Wall Street and Black Friday shoppers deliver the gratitude trade.\n Timestamps:\n1:01 The parade, at last: a hundred years, two days late\n2:02 The storm, cleanup: the lights come back\n3:28 The blockade: a fifteenth ship stopped\n4:41 The G20: an invitation Congress wants…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795862229366-b4508744a9617.jpg",
+   "url": "https://open.spotify.com/episode/4VznPfSbcVbJdnZFKmF7aF",
+   "spotify_url": "https://open.spotify.com/episode/4VznPfSbcVbJdnZFKmF7aF",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/130257456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fa07349bf-21e6-5eeb-1dd8-60e6d2f83b2c.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:7cd28caf ed0b 470e 9875 23df52843329",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Saturday, November 28, 2026",
+   "date": "2026-11-28T09:31:16Z",
+   "duration": 870,
+   "description": "Republicans who spent two years defending President Trump's tariffs are rethinking them after an affordability midterm: the Associated Press reports more than half a dozen GOP lawmakers want at least some tariffs reviewed, Sen. Todd Young calls the structure overly broad, Sen. John Kennedy says tariffs on Canada \"don't make sense,\" and incoming Finance Chair Ron Wyden is targeting the Canada levies first — with a presidential veto (67 Senate votes to override) shaping every move.\n (00:00) Welcome to The Political Read\n(01:47) Republicans rethink Trump's tariffs — Canada is the first test\n(05:40) Thirteen days to the December 11 funding cliff\n(08:15) The December 1 leadership vote: Schumer…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795858245983-903d88ea74dc.jpg",
+   "url": "https://open.spotify.com/episode/0RdJj6IGm5RIrLiTDEs7By",
+   "spotify_url": "https://open.spotify.com/episode/0RdJj6IGm5RIrLiTDEs7By",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/130255614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F7fea4f5f-d86d-4557-6ece-754a65b1ec21.m4a",
    "number": null
   },
   {
@@ -1082,8 +1152,8 @@
    "duration": 784,
    "description": "Black Friday, America's loudest in-person shopping day, happened this year mostly on phones: a Thanksgiving nor'easter knocked out power to about 961,000 customers at its peak, postponed the 100th Macy's Thanksgiving Day Parade to Saturday, and left the sale to the servers. Adobe forecasts about $12.9 billion in online spending today and the NRF projects the first trillion-dollar holiday season, with the asterisk named: at 3.8% inflation, most of the 4.2% growth is price, not volume. Plus the platform roundup and the Pirate Shop Token's 20th day at number one.\n 0:00 The storm set the terms: 961,000 outages, closed bridges, cancelled flights\n 2:37 The parade's second attempt: balloons…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795792515687-098c97b0aa92.jpg",
-   "url": "https://open.spotify.com/episode/45z8dW3LNilBfG9S9qawPC",
-   "spotify_url": "https://open.spotify.com/episode/45z8dW3LNilBfG9S9qawPC",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Black-Friday-Breaks-Records-on-the-Couch-While-the-East-Coast-Dries-Out--Friday--November-27--2026-e3t4f2r",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/130218523/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F9bf5cf11-de00-908f-30d2-026253d53b06.m4a",
    "number": null
   },
@@ -1417,7 +1487,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -2928,7 +2998,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -7301,20 +7371,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/128301245/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-3%2F29faaa9d-398d-61d7-b544-3408f54142fa.m4a",
    "number": "242"
-  },
-  {
-   "id": "morningread:7f9cc246 9885 4ed6 8b23 e891b2207b8d",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Wednesday, October 28, 2026",
-   "date": "2026-10-28T17:41:30Z",
-   "duration": 729,
-   "description": "Israel's first election since October 7 ends in deadlock, with the Arab parties holding the balance of power neither leader wants to use. Flávio Bolsonaro leaves Brazil as the challenge to Lula's win collapses. A grand jury declines to indict Cassidy Hutchinson. Washington warns the Gulf to prepare for a possible post-midterms campaign against Iran. France's students reject a second settlement. Vučić threatens to self-organise after losing Serbia. The Fed decides on rates the same day Alphabet and Microsoft report. And Congo's Ebola outbreak passes ten thousand cases.\n Today: Israel deadlocked · Brazil's loser leaves · The midterms and the courts · Iran warning · France rejects again ·…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1793232913903-5030fcdb189cb.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Wednesday--October-28--2026-e3r9jko",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/128289880/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-28%2F89aac43b-9e1e-c0bc-340b-1dd797fb6287.m4a",
-   "number": null
   },
   {
    "id": "polymath:efc44058 468c 46a2 81e3 e01a100fbf27",
@@ -12147,7 +12203,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 23,
+   "episodes": 24,
    "spotify_matches": 1
   },
   "morningread": {
@@ -12155,8 +12211,8 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 33,
-   "spotify_matches": 0
+   "episodes": 34,
+   "spotify_matches": 1
   },
   "ladaily": {
    "ok": true,
@@ -12171,8 +12227,8 @@
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 29,
-   "spotify_matches": 0
+   "episodes": 30,
+   "spotify_matches": 1
   },
   "marketread": {
    "ok": true,
@@ -12203,8 +12259,8 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 25,
-   "spotify_matches": 0
+   "episodes": 26,
+   "spotify_matches": 1
   },
   "optionsdesk": {
    "ok": true,
@@ -12315,8 +12371,8 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 21,
-   "spotify_matches": 0
+   "episodes": 22,
+   "spotify_matches": 1
   },
   "cutandsew": {
    "ok": true,
