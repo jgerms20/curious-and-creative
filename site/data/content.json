@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T10:42:14Z",
+ "generated_at": "2026-11-29T19:27:22Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -289,8 +289,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-11-28T15:08:36Z",
-   "count": 24
+   "latest": "2026-11-29T15:17:53Z",
+   "count": 25
   },
   {
    "key": "morningread",
@@ -316,8 +316,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-11-28T10:38:27Z",
-   "count": 34
+   "latest": "2026-11-29T11:03:23Z",
+   "count": 35
   },
   {
    "key": "ladaily",
@@ -370,8 +370,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1793296406617-c215400bda3c9.jpg",
-   "latest": "2026-11-28T10:41:16Z",
-   "count": 30
+   "latest": "2026-11-29T10:41:42Z",
+   "count": 31
   },
   {
    "key": "marketread",
@@ -397,8 +397,8 @@
    "complete": true,
    "art": "assets/art/marketread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1793296461432-37636e92ac11e.jpg",
-   "latest": "2026-11-28T11:48:57Z",
-   "count": 27
+   "latest": "2026-11-29T11:40:30Z",
+   "count": 28
   },
   {
    "key": "nyread",
@@ -478,8 +478,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
-   "latest": "2026-11-28T12:08:28Z",
-   "count": 26
+   "latest": "2026-11-29T12:07:20Z",
+   "count": 27
   },
   {
    "key": "optionsdesk",
@@ -667,8 +667,8 @@
    "complete": true,
    "art": "assets/art/waiverwire.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-   "latest": "2026-11-25T13:41:12Z",
-   "count": 12
+   "latest": "2026-11-29T13:51:51Z",
+   "count": 13
   },
   {
    "key": "celticsdaily",
@@ -801,8 +801,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1793412241150-3d9dc350fed81.jpg",
-   "latest": "2026-11-29T02:15:03Z",
-   "count": 17
+   "latest": "2026-11-29T14:09:43Z",
+   "count": 18
   },
   {
    "key": "gamecockshoops",
@@ -990,6 +990,104 @@
  ],
  "episodes": [
   {
+   "id": "dominatedconvo:5a206cfa 705f 4ac9 9549 3489b331b4fb",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Mike Love Is Gone and California Spent the Weekend Shaking | Sunday, November 29, 2026",
+   "date": "2026-11-29T15:17:53Z",
+   "duration": 1316,
+   "description": "California spent the weekend holding two facts at once: Mike Love, the Beach Boys co-founder who sang the state's endless summer into being, died Saturday at 85, hours after a magnitude 5.0 earthquake off Manhattan Beach shook Los Angeles and set off a hundred aftershocks. Plus: Survivor Series turns into a tribute show for Bronson Reed, David Fincher says Cliff Booth may be his last film and confirms the AI in it, Ben Stiller tops Google search as Focker In-Law opens, and the ledger looks ahead to Wednesday's Supreme Court arguments and Cyber Monday's projected record.\n 0:00 The synthesis: California's weekend\n 2:26 Mike Love, 1941 to 2026\n 5:28 The Los Angeles earthquake sequence\n 7:56…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795965407091-de59e944a9758.jpg",
+   "url": "https://open.spotify.com/episode/0FHlnfmFaDmEg2Qv7DpQUg",
+   "spotify_url": "https://open.spotify.com/episode/0FHlnfmFaDmEg2Qv7DpQUg",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/130314796/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fe2f00404-eb8d-ea1b-b0ae-80220db5e8bf.m4a",
+   "number": null
+  },
+  {
+   "id": "gamecocksdaily:118fd384 98f7 4b6d a929 fa7f6a4d8dad",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "Sellers Says He'll Finish, the Bowl Is Next: South Carolina Is 6-6 | Sunday, November 29, 2026",
+   "date": "2026-11-29T14:09:43Z",
+   "duration": 1096,
+   "description": "The regular season ended at 6-6 with a 21-17 Palmetto Bowl loss at Clemson, and the response already aired last night — so this Sunday edition is the fallout and the future: Shane Beamer says every conversation with his bosses is about 2027, LaNorris Sellers says he will play in the bowl, the bowl destination stays developing until December 6, and the deepest question in the program gets the deep segment.\n Inside: the morning after and what the Clemson loss settled / the news: Beamer and 2027, Stewart and Harbor, the Tristan Smith update, the bowl picture and the December calendar / the deep segment on Sellers: the bowl answer he gave, and the draft-or-return question he did not /…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1795961329820-59305e4513a7b8.jpg",
+   "url": "https://open.spotify.com/episode/0U6z7Phu62jQyBBWWs30hD",
+   "spotify_url": "https://open.spotify.com/episode/0U6z7Phu62jQyBBWWs30hD",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/130312105/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F918f09ef-11f4-74be-76fa-3b3aa1b0095d.m4a",
+   "number": null
+  },
+  {
+   "id": "waiverwire:5a704195 7f42 4774 93d0 183425f94ead",
+   "show": "waiverwire",
+   "kind": "episode",
+   "title": "Rodriguez Leads Jacksonville, Higgins Is the Early Call, and Bowers Is the Game-Time Call: Week 12 In or Out | Sunday, November 29, 2026",
+   "date": "2026-11-29T13:51:51Z",
+   "duration": 1394,
+   "description": "Week 12 In or Out: five games are already final in this compressed Thanksgiving week, so Sunday is a sequencing problem. The settled outs — Purdy, Herbert, Tuten, and Parker Washington — create the day's biggest pivots in Jacksonville, the cleared names (Darnold, Henry, Harrison Jr.) come back with honest cautions, and the true game-time decisions cluster late: Higgins early, Evans in the late afternoon, Bowers and Boston on Sunday night.\n In this edition: the frame — settle early, pivot late · the ruled-out names and what each one reshapes · the Jacksonville pivot: Rodriguez, Meyers, and Cameron · cleared and in, with the re-injury risks named · the early game-time calls (Higgins, Fant,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1795960253125-7e6727b22a2f.jpg",
+   "url": "https://open.spotify.com/episode/7cqDs2QUZryUHjJ4IxbwNy",
+   "spotify_url": "https://open.spotify.com/episode/7cqDs2QUZryUHjJ4IxbwNy",
+   "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/130311556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F53320172-c41f-a484-4187-c563382d72cb.m4a",
+   "number": null
+  },
+  {
+   "id": "airead:42738782 4813 4d08 a320 e748b4f22cb7",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Sunday, November 29, 2026",
+   "date": "2026-11-29T12:07:20Z",
+   "duration": 1361,
+   "description": "Anthropic denies Claude was trained to sabotage research and blames a habit it calls overcaution, and Google says a Gemini 4 system found the proof of a 70-year-old geometry conjecture. Plus: five poisoned models on Hugging Face hid a Windows trojan, bitcoin ends a record-bad ETF month below $60,000, Sakana AI starts its homegrown Sawara model, OpenAI files counterclaims against Apple, and Google rewires the transformer's oldest shortcut.\n • Anthropic denies Claude sabotage claims, blames overcaution — https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/\n • Gemini 4 system claims proof of Hadwiger's 3D covering conjecture —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795953999892-42c33753eb4b3.jpg",
+   "url": "https://open.spotify.com/episode/71d3WoSEhvt3CnQQ9wvxNK",
+   "spotify_url": "https://open.spotify.com/episode/71d3WoSEhvt3CnQQ9wvxNK",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/130306742/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F6fe2e42d-91e4-79d3-8092-be64f0ebb063.m4a",
+   "number": null
+  },
+  {
+   "id": "marketread:0e542308 1bb8 45af 9764 6948b45892db",
+   "show": "marketread",
+   "kind": "episode",
+   "title": "Sunday, November 29, 2026",
+   "date": "2026-11-29T11:40:30Z",
+   "duration": 1364,
+   "description": "Sunday edition: OPEC-plus meets today on 2027 oil supply with a first-quarter rollover expected, Friday's close capped the best week in over a year, Black Friday online spending printed a record $13.1 billion ahead of Cyber Monday, bonds still price a December hike, the VIX curve went flat, Jensen Huang heads to Capitol Hill, and SpaceX won approval for up to one million orbital data-center satellites.\n • OPEC+ set to keep Q1 2027 output targets unchanged as capacity rifts persist (DEVELOPING) — https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/\n • Brent settles $95.44, first weekly gain in November on Hormuz supply fears —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1795952375005-26b7c618e116b.jpg",
+   "url": "https://open.spotify.com/episode/5AK4V9VOMnOur56SlCNDM9",
+   "spotify_url": "https://open.spotify.com/episode/5AK4V9VOMnOur56SlCNDM9",
+   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/130305815/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F6a2606a8-7238-8bd6-7c22-537dbb77c541.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:ced5faa9 410a 48bb b531 d3ae29843dfe",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Sunday, November 29, 2026",
+   "date": "2026-11-29T11:03:23Z",
+   "duration": 1506,
+   "description": "A magnitude 5.0 earthquake off Manhattan Beach shakes Los Angeles on Saturday morning — glass down at LAX, a chimney down in the beach cities, no major damage found. Plus: regulators close United Fidelity Bank in the biggest U.S. bank failure since 2024; President Trump declines to pivot after the midterm rebuke; CENTCOM calls Iran's latest naval claims fabricated; Iowa's first lab results after the lead-azide detonation come back clean; the busiest travel day of the year meets a new storm; the Supreme Court takes the AR-15 question on Wednesday; Black Friday's final number beats the forecast; and Mike Love of the Beach Boys dies at 85.\n 0:10 The earthquake: glass down at LAX\n3:47 The bank…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795950179786-6dd58658c60d1.jpg",
+   "url": "https://open.spotify.com/episode/4o8z1Fb2RqbAaRbNpxfCaT",
+   "spotify_url": "https://open.spotify.com/episode/4o8z1Fb2RqbAaRbNpxfCaT",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/130304474/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Ff90fd1fc-e6c5-2fbc-0e0c-1847c6fdc1d5.m4a",
+   "number": null
+  },
+  {
+   "id": "globalread:227430c0 2e7d 46cc 8778 befd82a831ad",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "Spain Votes in Snap Election With Far Right Poised | Sunday, November 29, 2026",
+   "date": "2026-11-29T10:41:42Z",
+   "duration": 862,
+   "description": "Spain votes in a snap election that could bring the far right into national government for the first time since Franco, with the People's Party ahead in the final polls but needing Vox to govern. Plus: Taiwan's results are in — the DPP doubles its local seats while the KMT holds Taipei; Netanyahu offers his rival Eisenkot the first turn as prime minister; OPEC-plus meets today, expected to change nothing; Iran presses Iraq as Washington squeezes their border trade; Albania's Independence Day ends in tear gas; France's protest turnout halves in a week; two MSF watchmen are killed in Gaza as eight countries press the Palestinian Authority to hold elections; and a Kenyan court convicts the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795948876945-406367b3bd2ea.jpg",
+   "url": "https://open.spotify.com/episode/4jPxDezlp2bN9k6RMkTSIc",
+   "spotify_url": "https://open.spotify.com/episode/4jPxDezlp2bN9k6RMkTSIc",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/130303654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fe1155684-33b7-eab7-fd87-fa199a504a63.m4a",
+   "number": null
+  },
+  {
    "id": "politicalread:963ab88b 8f0e 4e20 a000 8a426f230195",
    "show": "politicalread",
    "kind": "episode",
@@ -1026,8 +1124,8 @@
    "duration": 982,
    "description": "Clemson 21, South Carolina 17 in the 123rd Palmetto Bowl at Memorial Stadium: the Gamecocks led 17-7 in the third quarter, Clemson held on two fourth downs, and Trent Pearman found Bryant Wesco Jr. for a 1-yard touchdown with two seconds left. South Carolina finishes the regular season 6-6 and bowl eligible.\n Inside: what this game means for the season / the three turning points that decided it / Sellers vs. Pearman and what their nights mean / the wider picture / what there is to look forward to, starting with the bowl.\n 0:00 The result and what it means\n3:08 The turning points that decided it\n8:08 The quarterbacks: Sellers vs. Pearman\n11:12 The wider picture\n13:48 What there is to look…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1795918449486-1c94a7ccb7b63.jpg",
-   "url": "https://open.spotify.com/episode/0NLS105ozU6KziArgs7pDz",
-   "spotify_url": "https://open.spotify.com/episode/0NLS105ozU6KziArgs7pDz",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Two-Seconds-From-Taking-Death-Valley-South-Carolina-Is-6-6--Saturday--November-28--2026-e3t6l25",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/130290181/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F8db5deab-0f06-3b60-f7ad-ff669a57bd59.m4a",
    "number": null
   },
@@ -1054,8 +1152,8 @@
    "duration": 733,
    "description": "A Saturday built entirely out of things that were supposed to happen on other days. WWE announced Friday night that Bronson Reed (Jermaine Haley) died at 38 due to medical complications, a developing story the wrestling community is grieving in public on the eve of Survivor Series. The 100th Macy's Thanksgiving Day Parade finally marched two days late with its record 100 balloons, and Small Business Saturday turned the smallest shopping day of the weekend into the loudest one online. Plus the platform roundup, the United Fidelity bank failure, and the Pirate Shop Token's 21st day at number one.\n 0:00 Welcome: a Saturday of second attempts\n 0:55 Bronson Reed dies at 38: what is confirmed,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795878409175-81a00543df4128.jpg",
-   "url": "https://open.spotify.com/episode/5vfIaipaiW45EP9YfuUweR",
-   "spotify_url": "https://open.spotify.com/episode/5vfIaipaiW45EP9YfuUweR",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Bronson-Reed-Dies-at-38-and-the-Postponed-Parade-Finally-Flies--Saturday--November-28--2026-e3t5u2v",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/130266655/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Ff59c4520-bf7e-d258-354a-587fae999b06.m4a",
    "number": null
   },
@@ -1068,8 +1166,8 @@
    "duration": 1035,
    "description": "Nvidia reportedly pauses AI server shipments to four Southeast Asian countries as chip controls delay China's next flagships, and Switzerland confirms AI agents carried out real cyberattacks, breaching four of five targets. Plus: OpenAI posts nine more AI-written math papers, a trojan hides in fake coding-agent skills, Sber open-sources a 708B model, SAP plans 10,000 AI-first job cuts, Google sets a February deadline for agents in Workspace, and bitcoin slides below $59,000 on Black Friday.\n • Nvidia pauses AI server shipments to Southeast Asia as chip controls bite — https://felipeferreira.net/2026/11/27/daily-news-2026-11-27/\n • Switzerland confirms AI-agent cyberattacks breached four of…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795867641338-066c4c4e653ed8.jpg",
-   "url": "https://open.spotify.com/episode/7lFjlbGFVhADccwXS1dMOC",
-   "spotify_url": "https://open.spotify.com/episode/7lFjlbGFVhADccwXS1dMOC",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Saturday--November-28--2026-e3t5nme",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/130260110/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fa0c271c9-2b87-5074-485b-3149ff584452.m4a",
    "number": null
   },
@@ -1082,8 +1180,8 @@
    "duration": 1358,
    "description": "Friday's shortened Black Friday session capped Wall Street's best week in over a year — S&P 500 +1.60% to 7,297.49, Nasdaq +2.31% to 24,129.50, Dow +1.18% to 50,774.94, and +5.6% for the week — as chips and memory names led a broad repair. Black Friday online spending hit $9.7B by 6:30 p.m. ET (+12.8%), the 10-year yield rose to 4.94% with a December hike ~99% priced, the VIX collapsed to 23.81, Europe chose its next ECB president, Vertex fell on an FDA delay, and OPEC+ meets Sunday to write 2027 supply.\n • Friday's close: the best week in over a year, Dow's best since 2022 —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1795866510013-09bd008ff1e2e.jpg",
-   "url": "https://open.spotify.com/episode/3rqOaUY5SX579vzNBCEZia",
-   "spotify_url": "https://open.spotify.com/episode/3rqOaUY5SX579vzNBCEZia",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Saturday--November-28--2026-e3t5n51",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/130259553/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F12961e08-42fd-35ea-726a-51b37f261a11.m4a",
    "number": null
   },
@@ -1096,8 +1194,8 @@
    "duration": 1375,
    "description": "Taiwan votes in local elections under Chinese military pressure, with 33 aircraft around the island on election morning and the Taipei race turned into a fight over Beijing's pressure. Plus: Russia's Libya-bound flotillas turn around after the Benghazi sinking, a projectile hits Saudi Aramco's Jazan refinery as oil posts its first weekly gain of November and OPEC-plus prepares to hold output, Iran flogs a singer in what insiders call a warning, Mexico's minimum-wage strategy meets its strongest business pushback yet, Peru's crime war tests President Fujimori at 100 days, Spain rests before Sunday's vote, and India's government warns inflation could accelerate.\n Timestamps\n0:13 — Taiwan…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795862438235-aeebe2ab6ea07.jpg",
-   "url": "https://open.spotify.com/episode/0RTYMEAicSn4q5HbJGpkGz",
-   "spotify_url": "https://open.spotify.com/episode/0RTYMEAicSn4q5HbJGpkGz",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Taiwan-Votes-in-Local-Elections-as-China-Sends-Warplanes--Saturday--November-28--2026-e3t5l6o",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/130257560/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fc6e69d7d-2550-e520-161d-54f5862a8bed.m4a",
    "number": null
   },
@@ -1124,8 +1222,8 @@
    "duration": 736,
    "description": "Two days late and rebuilt in thirty-six hours, the 100th Macy's Thanksgiving Day Parade steps off this morning; the storm cleanup brings power back to all but 230,000 customers; the US disables a fifteenth ship under its Iran blockade; Congress fights the president's invitation to Putin at the G20; the ACLU's unmasking case is unsealed; the Supreme Court takes the asylum ban; New York mourns Andrea Stewart-Cousins; and Wall Street and Black Friday shoppers deliver the gratitude trade.\n Timestamps:\n1:01 The parade, at last: a hundred years, two days late\n2:02 The storm, cleanup: the lights come back\n3:28 The blockade: a fifteenth ship stopped\n4:41 The G20: an invitation Congress wants…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795862229366-b4508744a9617.jpg",
-   "url": "https://open.spotify.com/episode/4VznPfSbcVbJdnZFKmF7aF",
-   "spotify_url": "https://open.spotify.com/episode/4VznPfSbcVbJdnZFKmF7aF",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Saturday--November-28--2026-e3t5l3g",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/130257456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fa07349bf-21e6-5eeb-1dd8-60e6d2f83b2c.m4a",
    "number": null
   },
@@ -1516,8 +1614,8 @@
    "duration": 1469,
    "description": "Week 12 Buy Low, Sell High, the trade-deadline edition: with most deadlines about a week away and no teams on bye, the play is upside over floor. Luther Burden III is the consensus buy — a two-catch, 10-yard Week 11 hiding a top-14 run and 20.1 PPR points per game since Caleb Williams returned — and D'Andre Swift is the consensus sell, his snap share cut from 78% to 46% as Kyle Monangai returned.\n In this edition: the deadline frame and tonight's Packers-Rams Week 12 opener · buy-low backs (Walker, Irving, Coleman, Charbonnet) and the split Jacksonville backfield · under-the-radar buys (Downs, Parker Washington, Hockenson, Lawrence) · the conflict desk — DeVonta Smith and Derrick Henry,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1795613901469-54fd422d7e848.jpg",
-   "url": "https://open.spotify.com/episode/6nXF7rc32Fc0RAcAcPqfvX",
-   "spotify_url": "https://open.spotify.com/episode/6nXF7rc32Fc0RAcAcPqfvX",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2051/episodes/Burden-Is-the-Buy--Swift-Is-the-Sell-Week-12-Buy-Low--Sell-High--Wednesday--November-25--2026-e3t0ka2",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/130092802/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2Fef5bfdfa-1645-ed7d-5fa1-cf5778bdc238.m4a",
    "number": null
   },
@@ -1543,7 +1641,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -3054,7 +3152,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -7275,20 +7373,6 @@
    "number": null
   },
   {
-   "id": "globalread:e0b57148 1753 4d3d bd17 3cf1ffe3b53b",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Thursday, October 29, 2026",
-   "date": "2026-10-30T00:36:15Z",
-   "duration": 1345,
-   "description": "At least 68 people are dead in Spain's second high-speed rail disaster this year, Israel's election has ended in deadlock, and there are competing claims over mines in the Strait of Hormuz. Also: heavy daytime strikes in Ukraine alongside a humanitarian convoy ready at Oleshky, North Korea fires about ten missiles amid a landmine dispute, Brazil's defeated Flávio Bolsonaro arrives in Miami, central banks pause while signalling more hikes to come, Sudan works to vaccinate 11 million children inside a famine warning, and Greenland's ice sheet shrinks for a 30th straight year.\n Spain train collision · Israel election deadlock · Strait of Hormuz · Ukraine and Oleshky · North Korea missiles ·…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1793320481898-8e58897407837.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Thursday--October-29--2026-e3rcj15",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/128387557/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F3fe73d93-2a54-0fc0-6f8c-8f094bff881f.m4a",
-   "number": null
-  },
-  {
    "id": "marketread:895babb5 96fc 4f12 ac32 9d23107c5141",
    "show": "marketread",
    "kind": "episode",
@@ -7343,20 +7427,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1187405a4/podcast/play/128357950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F893679c6-e62b-af85-c8f7-1db4fba96679.m4a",
    "number": "27"
-  },
-  {
-   "id": "morningread:74ef571e 8336 4fa9 aabd 14571e5a70f5",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Thursday, October 29, 2026",
-   "date": "2026-10-29T13:34:47Z",
-   "duration": 1191,
-   "description": "Spain mourns at least 68 dead after a high-speed train was cleared to restart at full speed into a stationary train near Toledo. Plus: Israel's count narrows to 53–48 with the Arab parties at a record 19; a judge blocks the Justice Department's bid to set aside 20,000 California ballots; Flávio Bolsonaro lands in Miami and declares himself Brazil's elected president; France's Senate passes the rioters-pay bill; Serbia's state TV chief resigns; the Fed holds with two votes for a hike; and Alphabet's AI bill splits from Microsoft's.\n Stories: Spain's train crash · Israel's count · The midterms and the courts · Brazil's departed candidate · France · Serbia · The Fed and growth · Big Tech's AI…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1793296577460-cfb55c93b3dca.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Thursday--October-29--2026-e3rbimm",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/128354454/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F7dc681f0-d9d0-e078-64c8-ec4b24480e25.m4a",
-   "number": null
   },
   {
    "id": "fastbreak:9737abd4 80f5 4865 8db0 7981acd931d8",
@@ -12259,7 +12329,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 24,
+   "episodes": 25,
    "spotify_matches": 1
   },
   "morningread": {
@@ -12267,7 +12337,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 34,
+   "episodes": 35,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -12283,7 +12353,7 @@
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 30,
+   "episodes": 31,
    "spotify_matches": 1
   },
   "marketread": {
@@ -12291,7 +12361,7 @@
    "feed": "https://anchor.fm/s/1195d8bac/podcast/rss",
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
-   "episodes": 27,
+   "episodes": 28,
    "spotify_matches": 1
   },
   "nyread": {
@@ -12315,7 +12385,7 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 26,
+   "episodes": 27,
    "spotify_matches": 1
   },
   "optionsdesk": {
@@ -12371,7 +12441,7 @@
    "feed": "https://anchor.fm/s/1198cbdb4/podcast/rss",
    "spotify_name": "The Waiver Wire",
    "full_catalog": true,
-   "episodes": 12,
+   "episodes": 13,
    "spotify_matches": 1
   },
   "celticsdaily": {
@@ -12411,7 +12481,7 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 17,
+   "episodes": 18,
    "spotify_matches": 1
   },
   "gamecockshoops": {
