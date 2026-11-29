@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T02:20:56Z",
+ "generated_at": "2026-11-29T10:42:14Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -612,8 +612,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-11-26T06:35:54Z",
-   "count": 25
+   "latest": "2026-11-29T04:35:17Z",
+   "count": 27
   },
   {
    "key": "blitz",
@@ -801,8 +801,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1793412241150-3d9dc350fed81.jpg",
-   "latest": "2026-11-27T13:37:06Z",
-   "count": 15
+   "latest": "2026-11-29T02:15:03Z",
+   "count": 17
   },
   {
    "key": "gamecockshoops",
@@ -856,8 +856,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-11-28T09:31:16Z",
-   "count": 22
+   "latest": "2026-11-29T09:36:53Z",
+   "count": 23
   },
   {
    "key": "cutandsew",
@@ -878,7 +878,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-11-25T13:18:00Z",
    "count": 2
   },
@@ -990,6 +990,62 @@
  ],
  "episodes": [
   {
+   "id": "politicalread:963ab88b 8f0e 4e20 a000 8a426f230195",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Sunday, November 29, 2026",
+   "date": "2026-11-29T09:36:53Z",
+   "duration": 1114,
+   "description": "Voters delivered a rebuke in the midterms, and President Donald Trump is sticking to his agenda anyway. AP reports from West Palm Beach that Trump has rejected the post-election pivot past presidents made — recommitting to tariffs, pushing Jensen Huang's reinstatement at Nvidia, defending his White House renovation focus, and accusing his own Commerce Department over a routine GDP revision — while the affordability pressures that decided the election go unanswered.\n Timestamps\n0:13 Trump doubles down after the midterm rebuke\n6:34 Republicans rethink tariffs, Democrats eye Canada first\n8:47 Congress returns November 30: twelve days to the December 11 funding deadline\n11:38 The Supreme Court…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795944955833-7d62106dd58a28.jpg",
+   "url": "https://open.spotify.com/episode/7trEzS72J4xnTmTB5JaheX",
+   "spotify_url": "https://open.spotify.com/episode/7trEzS72J4xnTmTB5JaheX",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/130301647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F0f4ca82b-bda1-d979-15fd-32eb5d64c437.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:fc55ad4b 669f 43a2 b7f3 0ceaf3b6f75f",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Saturday, November 28, 2026",
+   "date": "2026-11-29T04:35:17Z",
+   "duration": 1244,
+   "description": "Houston demolished the East-leading 76ers 131-93 — Alperen Sengun led six Rockets in double figures with 21 points as Houston shot 59.3 percent against a Philadelphia team missing Embiid, James and Brown. Coby White scored the night's high with 37 in Charlotte's near-comeback against Brooklyn, and Kel'el Ware's 30 points and 13 rebounds powered 3-18 Milwaukee's upset of Oklahoma City.\n Scores: Magic 116, Wizards 91 · Nets 118, Hornets 116 · Bulls 108, Pacers 107 · Bucks 119, Thunder 111 · Rockets 131, 76ers 93.\n The deep dive: The Southwest squeeze — San Antonio, Memphis and Houston sit within one game atop the West, and Houston's league-best offense just made its loudest statement of the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795926887618-1a3d9fdb218448.jpg",
+   "url": "https://open.spotify.com/episode/5B50pHfeFoGFYUCsUXY8rH",
+   "spotify_url": "https://open.spotify.com/episode/5B50pHfeFoGFYUCsUXY8rH",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/130294180/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F6adb44cc-b4ff-38d0-fa63-d7579109157c.m4a",
+   "number": null
+  },
+  {
+   "id": "gamecocksdaily:3e073b66 f749 41a0 bbfa 55aa56de6694",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "Two Seconds From Taking Death Valley: South Carolina Is 6-6 | Saturday, November 28, 2026",
+   "date": "2026-11-29T02:15:03Z",
+   "duration": 982,
+   "description": "Clemson 21, South Carolina 17 in the 123rd Palmetto Bowl at Memorial Stadium: the Gamecocks led 17-7 in the third quarter, Clemson held on two fourth downs, and Trent Pearman found Bryant Wesco Jr. for a 1-yard touchdown with two seconds left. South Carolina finishes the regular season 6-6 and bowl eligible.\n Inside: what this game means for the season / the three turning points that decided it / Sellers vs. Pearman and what their nights mean / the wider picture / what there is to look forward to, starting with the bowl.\n 0:00 The result and what it means\n3:08 The turning points that decided it\n8:08 The quarterbacks: Sellers vs. Pearman\n11:12 The wider picture\n13:48 What there is to look…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1795918449486-1c94a7ccb7b63.jpg",
+   "url": "https://open.spotify.com/episode/0NLS105ozU6KziArgs7pDz",
+   "spotify_url": "https://open.spotify.com/episode/0NLS105ozU6KziArgs7pDz",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/130290181/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F8db5deab-0f06-3b60-f7ad-ff669a57bd59.m4a",
+   "number": null
+  },
+  {
+   "id": "gamecocksdaily:237dba9e 2932 4f02 a6ff 5a82c8b2d0e3",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "Up Ten in Death Valley, Lost at the Gun: South Carolina Is 6-6 | Saturday, November 28, 2026",
+   "date": "2026-11-29T00:24:39Z",
+   "duration": 982,
+   "description": "Clemson 21, South Carolina 17 in the 123rd Palmetto Bowl at Memorial Stadium: South Carolina led 17-7 in the third quarter and lost on a 1-yard touchdown pass with two seconds left. The regular season ends at 6-6, bowl eligible, with the hardest kind of rivalry loss to carry into bowl season.\n Inside: what the loss means for the season / the turning points, including the fourth-and-goal stand that kept Clemson alive / Sellers and Pearman, and why the final two minutes outweighed the stat line / the wider picture around the game / what there is to look forward to: the bowl, the quarterback decision, and December practices.\n 00:00 The result and what it means\n04:03 What decided it: the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1795911785735-a4fe477392ca9.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Up-Ten-in-Death-Valley--Lost-at-the-Gun-South-Carolina-Is-6-6--Saturday--November-28--2026-e3t6i0q",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/130287066/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F5cc7a908-c51c-8563-9bd2-0db25e32b248.m4a",
+   "number": null
+  },
+  {
    "id": "dominatedconvo:3c8ef2ad 9672 458d ab36 45770b1ac5d1",
    "show": "dominatedconvo",
    "kind": "episode",
@@ -1054,8 +1110,8 @@
    "duration": 1351,
    "description": "Saturday in Los Angeles: District 9 has a final number — Jose Ugarte declares victory by 66 votes, with a recount decision due by December 2nd. A warm, dry weekend gives way to two storms, with the season's heaviest rain peaking Tuesday and burn scars on watch. The Pacific Surfliner is still stopped at San Clemente with no reopening date, Chiquita Canyon families face a December 3rd hotel deadline with Sacramento still silent, and police hunt a suspected arsonist who burned five school buses in South LA. Plus the City Attorney petty-cash sanctions, LAUSD switching off Google's AI summaries, the Eaton Fire claims deadline moving to December 31st, and tomorrow's record travel day at LAX.\n The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795862399937-cb8b0075da0028.jpg",
-   "url": "https://open.spotify.com/episode/5YbMvpanqBrB67ZvOaj2tX",
-   "spotify_url": "https://open.spotify.com/episode/5YbMvpanqBrB67ZvOaj2tX",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Saturday--November-28--2026-e3t5l6g",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/130257552/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fb41cf7b2-d086-00cf-48c9-43c31f74bb21.m4a",
    "number": null
   },
@@ -1082,9 +1138,23 @@
    "duration": 870,
    "description": "Republicans who spent two years defending President Trump's tariffs are rethinking them after an affordability midterm: the Associated Press reports more than half a dozen GOP lawmakers want at least some tariffs reviewed, Sen. Todd Young calls the structure overly broad, Sen. John Kennedy says tariffs on Canada \"don't make sense,\" and incoming Finance Chair Ron Wyden is targeting the Canada levies first — with a presidential veto (67 Senate votes to override) shaping every move.\n (00:00) Welcome to The Political Read\n(01:47) Republicans rethink Trump's tariffs — Canada is the first test\n(05:40) Thirteen days to the December 11 funding cliff\n(08:15) The December 1 leadership vote: Schumer…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795858245983-903d88ea74dc.jpg",
-   "url": "https://open.spotify.com/episode/0RdJj6IGm5RIrLiTDEs7By",
-   "spotify_url": "https://open.spotify.com/episode/0RdJj6IGm5RIrLiTDEs7By",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Saturday--November-28--2026-e3t5j9u",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/130255614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F7fea4f5f-d86d-4557-6ece-754a65b1ec21.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:e6179bb4 4d58 42fb b3ab e9a3bdea5310",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Friday, November 27, 2026",
+   "date": "2026-11-28T06:11:58Z",
+   "duration": 1052,
+   "description": "San Antonio erased a 16-point halftime deficit to beat the Lakers 99-96 — Stephon Castle scored 26 and Victor Wembanyama added 25 points and 16 rebounds as the Spurs took first place in the West and a Cup quarterfinal spot. Jamal Murray's 36 led Denver, Cooper Flagg posted 34 points, 8 assists, 5 steals and 4 blocks for Dallas, and Giannis Antetokounmpo grabbed a career-high 23 rebounds in Miami's win at New York.\n Scores: Heat 108, Knicks 105 · Pistons 113, Bucks 98 · 76ers 111, Pacers 87 · Raptors 124, Nets 100 · Hawks 87, Celtics 86 · Grizzlies 114, Timberwolves 109 · Mavericks 113, Suns 109 · Spurs 99, Lakers 96 · Nuggets 120, Jazz 107 · Pelicans 105, Clippers 104 · Trail Blazers 116,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795846258689-72b9872e6ab24.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Friday--November-27--2026-e3t5cti",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/130249074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F6500832a-4c5d-27a1-404a-666183b2883d.m4a",
    "number": null
   },
   {
@@ -2984,7 +3054,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -12206,7 +12276,7 @@
    "spotify_name": "The LA Daily",
    "full_catalog": true,
    "episodes": 32,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
@@ -12285,8 +12355,8 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 25,
-   "spotify_matches": 0
+   "episodes": 27,
+   "spotify_matches": 1
   },
   "blitz": {
    "ok": true,
@@ -12341,8 +12411,8 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 15,
-   "spotify_matches": 0
+   "episodes": 17,
+   "spotify_matches": 1
   },
   "gamecockshoops": {
    "ok": true,
@@ -12357,7 +12427,7 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 22,
+   "episodes": 23,
    "spotify_matches": 1
   },
   "cutandsew": {
