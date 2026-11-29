@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-28T21:06:08Z",
+ "generated_at": "2026-11-29T02:20:56Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -612,8 +612,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-11-28T06:11:58Z",
-   "count": 26
+   "latest": "2026-11-26T06:35:54Z",
+   "count": 25
   },
   {
    "key": "blitz",
@@ -1088,20 +1088,6 @@
    "number": null
   },
   {
-   "id": "fastbreak:e6179bb4 4d58 42fb b3ab e9a3bdea5310",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Friday, November 27, 2026",
-   "date": "2026-11-28T06:11:58Z",
-   "duration": 1052,
-   "description": "San Antonio erased a 16-point halftime deficit to beat the Lakers 99-96 — Stephon Castle scored 26 and Victor Wembanyama added 25 points and 16 rebounds as the Spurs took first place in the West and a Cup quarterfinal spot. Jamal Murray's 36 led Denver, Cooper Flagg posted 34 points, 8 assists, 5 steals and 4 blocks for Dallas, and Giannis Antetokounmpo grabbed a career-high 23 rebounds in Miami's win at New York.\n Scores: Heat 108, Knicks 105 · Pistons 113, Bucks 98 · 76ers 111, Pacers 87 · Raptors 124, Nets 100 · Hawks 87, Celtics 86 · Grizzlies 114, Timberwolves 109 · Mavericks 113, Suns 109 · Spurs 99, Lakers 96 · Nuggets 120, Jazz 107 · Pelicans 105, Clippers 104 · Trail Blazers 116,…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795846258689-72b9872e6ab24.jpg",
-   "url": "https://open.spotify.com/episode/464C1wLyKkMjv97URcdVzc",
-   "spotify_url": "https://open.spotify.com/episode/464C1wLyKkMjv97URcdVzc",
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/130249074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F6500832a-4c5d-27a1-404a-666183b2883d.m4a",
-   "number": null
-  },
-  {
    "id": "celticsdaily:0bc615a7 796d 4543 86aa 629d2bf983c2",
    "show": "celticsdaily",
    "kind": "episode",
@@ -1166,8 +1152,8 @@
    "duration": 1222,
    "description": "South Carolina (6-5) goes to Clemson (7-4) tomorrow for the 123rd Palmetto Bowl as a 6.5-point road favorite in a game the market expects to stay low: the visiting team has won six straight in this rivalry, LaNorris Sellers is a week healthier, three starters return, and Nyck Harbor is the last unanswered question. The full preview, read at the level of what it means.\n Inside: the Palmetto Bowl preview and the quarterback gap / the final word on who plays: Bennett and Addison back, Collier trending, a beat-up front, and Harbor developing / the deep segment on the two assignments: Clemson's plan to protect its walk-on quarterback, and South Carolina's red-zone habit / basketball: the men…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1795786553685-78e6a4b5c68258.jpg",
-   "url": "https://open.spotify.com/episode/0zOLmWJ1gK6Itwh8eoXJRA",
-   "spotify_url": "https://open.spotify.com/episode/0zOLmWJ1gK6Itwh8eoXJRA",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Favored-in-Death-Valley--One-Question-Left-South-Carolina-Is-6-5--Friday--November-27--2026-e3t4ag0",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/130213824/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2Fadd7deb0-02e7-9d1b-8ee1-0cea99055527.m4a",
    "number": null
   },
@@ -1487,7 +1473,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -12299,8 +12285,8 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 26,
-   "spotify_matches": 1
+   "episodes": 25,
+   "spotify_matches": 0
   },
   "blitz": {
    "ok": true,
@@ -12356,7 +12342,7 @@
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
    "episodes": 15,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "gamecockshoops": {
    "ok": true,
