@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T19:27:22Z",
+ "generated_at": "2026-11-30T02:03:08Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -343,8 +343,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1793317283328-7d63fd8a117bc.jpg",
-   "latest": "2026-11-28T10:41:05Z",
-   "count": 32
+   "latest": "2026-11-29T10:38:35Z",
+   "count": 33
   },
   {
    "key": "globalread",
@@ -878,7 +878,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-11-25T13:18:00Z",
    "count": 2
   },
@@ -1088,6 +1088,20 @@
    "number": null
   },
   {
+   "id": "ladaily:a5fce36c 1819 4d8c 8675 c910ab35bb08",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Sunday, November 29, 2026",
+   "date": "2026-11-29T10:38:35Z",
+   "duration": 1573,
+   "description": "Sunday in Los Angeles: a magnitude 5.0 earthquake off Manhattan Beach brought about 40 aftershocks and two citywide LAFD surveys — no major damage in the city, real localized damage in the South Bay. The county has issued a debris-flow forecast for 13 burn areas and evacuation warnings for the Palisades and Franklin scars ahead of Monday night's storm. USC routed UCLA 45–10 at a sold-out Rose Bowl, yet UCLA still reached its first Big Ten title game. Plus Monday's charter-reform showdown at City Hall, LA28's $595 million deficit, Chiquita Canyon's December 3rd hotel deadline, the D Line's $296 million increase, and a plan to pay landlords to freeze rents for seniors and tenants with…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795948696825-03732aefc47978.jpg",
+   "url": "https://open.spotify.com/episode/7m9RgXAR9mzxo8CsJimWAx",
+   "spotify_url": "https://open.spotify.com/episode/7m9RgXAR9mzxo8CsJimWAx",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/130303563/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F14939fc5-f3ff-975a-63b9-6a7de404b9ab.m4a",
+   "number": null
+  },
+  {
    "id": "politicalread:963ab88b 8f0e 4e20 a000 8a426f230195",
    "show": "politicalread",
    "kind": "episode",
@@ -1264,8 +1278,8 @@
    "duration": 971,
    "description": "The Hawks beat the Celtics 87-86 at TD Garden on Friday night in NBA Cup play. Boston led by 17 and by 12 at halftime, then scored 35 points in the second half, lost the third quarter 31-18, and turned it over 26 times. Neemias Queta grabbed 22 rebounds, Jayson Tatum scored 20, and Jalen Johnson's 24 points, 12 rebounds and game-sealing block sent Atlanta to the Cup knockout stage. Boston is 12-7.\n Segments: the 26-turnover story, the third-quarter collapse, Queta's monster night on the glass and its asterisk, Tatum's final minute, what it means at 12-7, and the Texas back-to-back ahead.\n Timestamps:\n0:00 Welcome: Hawks 87, Celtics 86, and the Cup goes to Atlanta\n1:57 The first half that…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1795838726763-5942885ab79b9.jpg",
-   "url": "https://open.spotify.com/episode/6iTAERPW3xHM6BfAQdCcTl",
-   "spotify_url": "https://open.spotify.com/episode/6iTAERPW3xHM6BfAQdCcTl",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Hawks-Beat-the-Celtics-87-86-26-Turnovers-Waste-Quetas-22-Boards-and-a-17-Point-Lead--Boston-Is-12-7--Friday--November-27--2026-e3t59tg",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/130246000/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2Fe1c2c4fc-d59f-9560-a239-69f9be3a2dd4.m4a",
    "number": null
   },
@@ -1879,8 +1893,8 @@
    "duration": 1202,
    "description": "The Daniel Jones era is over in Indianapolis: released Friday, unclaimed on waivers Monday, eleven games into an $88 million contract. Shane Steichen calls the split mutually beneficial, Anthony Richardson starts Sunday against the Giants, and the final six games at 3-8 are now one long evaluation: of Richardson, of Steichen, and of what this offense even is.\n Segments: Jones released and unclaimed: the deadline mistake and the money | The QB room scramble, Monday workouts, McGowan out, Pierce not shut down, and the standings | Deep segment: Anthony Richardson's last audition | Look-ahead: the 6-3-1 Giants at Lucas Oil on Sunday\n Timestamps:\n0:13 Welcome: Jones is gone, Richardson is…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1795566418941-6706b46a0d82f.jpg",
-   "url": "https://open.spotify.com/episode/3siAKxI90T3f46By1JalSY",
-   "spotify_url": "https://open.spotify.com/episode/3siAKxI90T3f46By1JalSY",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/Jones-Is-Gone--Richardson-Is-Back-The-Last-Six-Games-Are-an-Audition--Indianapolis-Is-3-8--Tuesday--November-24--2026-e3suflf",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609694/podcast/play/130022511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F0a8450c5-0a2f-b93b-be85-2004f27d387d.m4a",
    "number": null
   },
@@ -6967,20 +6981,6 @@
    "number": null
   },
   {
-   "id": "ladaily:9b500724 2641 4734 96d5 90a8325a284b",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Saturday, October 31, 2026",
-   "date": "2026-10-31T10:35:42Z",
-   "duration": 987,
-   "description": "Three days before Election Day, the Ninth Circuit refuses for the second time this week to pull about 20,000 California ballots from the count. Plus Mayor Bass makes her final argument on police hiring, homelessness and her wildfire regret, the youth-turnout question at the heart of Raman's campaign, a universal affordable-housing application and 40 people brought inside in South LA, the D Line back two days early, a possibly rainy Halloween, Newhall arson arrests, and downtown entertainment zones.\n Stories: the Ninth Circuit ballot ruling • Bass's closing pitch • Raman's youth turnout gap • Executive Directive 26 and Inside Safe in Chesterfield Square • the D Line reopening • the Halloween…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1793806432341-0b534ee73503d.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Saturday--October-31--2026-e3rflih",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/128488465/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F3e702be7-7bee-60fe-d274-3282ba2c047d.m4a",
-   "number": null
-  },
-  {
    "id": "tvinsider:e7c271f4 02b2 454c ab0d 86d9ec3601da",
    "show": "tvinsider",
    "kind": "episode",
@@ -10248,7 +10248,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -12345,8 +12345,8 @@
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 32,
-   "spotify_matches": 0
+   "episodes": 33,
+   "spotify_matches": 1
   },
   "globalread": {
    "ok": true,
@@ -12450,7 +12450,7 @@
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
    "episodes": 16,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "coltsdaily": {
    "ok": true,
@@ -12458,7 +12458,7 @@
    "spotify_name": "Colts Daily",
    "full_catalog": true,
    "episodes": 14,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cfbdaily": {
    "ok": true,
