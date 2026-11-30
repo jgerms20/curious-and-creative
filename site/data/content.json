@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-30T02:03:08Z",
+ "generated_at": "2026-11-30T11:55:48Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-11-26T09:58:31Z",
-   "count": 292
+   "latest": "2026-11-30T02:01:37Z",
+   "count": 293
   },
   {
    "key": "approachable",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -370,8 +370,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1793296406617-c215400bda3c9.jpg",
-   "latest": "2026-11-29T10:41:42Z",
-   "count": 31
+   "latest": "2026-11-30T10:29:02Z",
+   "count": 32
   },
   {
    "key": "marketread",
@@ -612,8 +612,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-11-29T04:35:17Z",
-   "count": 27
+   "latest": "2026-11-30T05:10:26Z",
+   "count": 28
   },
   {
    "key": "blitz",
@@ -694,8 +694,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1793402932821-8081e1aec61a6.jpg",
-   "latest": "2026-11-28T04:06:10Z",
-   "count": 16
+   "latest": "2026-11-30T00:11:59Z",
+   "count": 17
   },
   {
    "key": "coltsdaily",
@@ -721,8 +721,8 @@
    "complete": true,
    "art": "assets/art/coltsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1793317816382-ff0cd43d46ee3.jpg",
-   "latest": "2026-11-24T13:54:13Z",
-   "count": 14
+   "latest": "2026-11-29T22:02:05Z",
+   "count": 15
   },
   {
    "key": "cfbdaily",
@@ -878,7 +878,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-11-25T13:18:00Z",
    "count": 2
   },
@@ -990,6 +990,76 @@
  ],
  "episodes": [
   {
+   "id": "globalread:953370ee 19a1 47ae 899b b1c36f37431f",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "Spain's Right Wins Majority, Sánchez Concedes Defeat | Monday, November 30, 2026",
+   "date": "2026-11-30T10:29:02Z",
+   "duration": 774,
+   "description": "Spain's right wins an absolute majority and Pedro Sánchez concedes defeat after eight years, with Vox set to enter national government for the first time. Plus: Netanyahu and Eisenkot's unity talks collapse in Israel, the US destroys an Iranian mine-laying sea drone in the Strait of Hormuz, Ukraine's weekend of mass drone barrages, OPEC+ puts off its 2027 quotas, Ebola deaths pass 6,000 in Congo, Kim Jong Un prepares a first state visit to China, and Rodrigo Duterte's trial opens at the ICC.\n 0:13 — Spain's right wins a majority, Sánchez concedes defeat\n3:03 — Israel: Netanyahu–Eisenkot unity talks collapse\n4:43 — Hormuz: US destroys Iranian mine-laying sea drone\n5:56 — Ukraine: a weekend…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796034511799-a0b24f419116e.jpg",
+   "url": "https://open.spotify.com/episode/6aK95jODyM7p4uDv3bsL46",
+   "spotify_url": "https://open.spotify.com/episode/6aK95jODyM7p4uDv3bsL46",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/130362134/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Ff70cb1b1-9c5f-05d7-ce77-ac4b06e35263.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:eef590ce aa0d 429d ba41 28337a70e25a",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Sunday, November 29, 2026",
+   "date": "2026-11-30T05:10:26Z",
+   "duration": 1166,
+   "description": "Scottie Barnes scored the night's high with 41 points and 10 rebounds as Toronto beat Denver 118-105, Victor Wembanyama posted 40 points, 10 rebounds and seven blocks in San Antonio's 126-105 rout of Boston, and Gui Santos beat the buzzer to give Golden State a 105-103 win over the Clippers after trailing by 16.\n Scores: Heat 124, Cavaliers 119 · Spurs 126, Celtics 105 · Lakers 103, Grizzlies 95 · Jazz 112, Suns 105 · Raptors 118, Nuggets 105 · Trail Blazers 112, Pelicans 109 · Hawks 132, Knicks 108 · Magic 108, Pistons 101 · Warriors 105, Clippers 103 · Timberwolves 116, Kings 98.\n The deep dive: Wembanyama and the Spurs are the league's standard — San Antonio is 17-4, its star has six…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796015346701-09356604c9f2b.jpg",
+   "url": "https://open.spotify.com/episode/4tMkTi7vEpJz99Fbu4EfFi",
+   "spotify_url": "https://open.spotify.com/episode/4tMkTi7vEpJz99Fbu4EfFi",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/130349660/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fb70f8af3-6976-27b5-07bb-59ab8901c4fb.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:93c3496d 3b36 403d 8643 feeb28947381",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#294 Buc-ee's: How Clean Bathrooms Built a Cult Highway Empire",
+   "date": "2026-11-30T02:01:37Z",
+   "duration": 3138,
+   "description": "Buc-ee's began in 1982 as a 3,000-square-foot Texas convenience store with two promises: cheap ice and bathrooms as clean as cotton. Four decades later, its largest travel center covers 75,593 square feet, its brisket counter and Beaver Nuggets draw detours, and a cartoon beaver has become one of the most recognized symbols of American road life, for a chain that has never opened a store outside the United States.\n This episode follows the whole arc: founders Arch \"Beaver\" Aplin III and Don Wasek, the cleanliness insight that won the stop, and the economics of fuel, land, and high-margin food and merchandise inside a private, franchise-free company. We take the welcome seriously, value and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796004059062-23fb4262d009e8.jpg",
+   "url": "https://open.spotify.com/episode/4EmGVA4M23Y2oDdGhP08jm",
+   "spotify_url": "https://open.spotify.com/episode/4EmGVA4M23Y2oDdGhP08jm",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/130342478/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fb7aad959-f535-3fef-e4fd-b99d2343594b.m4a",
+   "number": "294"
+  },
+  {
+   "id": "celticsdaily:26e0f528 b78e 4f20 bdf7 b7050286af6c",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Spurs Beat the Celtics 126-105: Wembanyama's 40 and 7 Blocks End It in the Fourth, Boston Is 12-8 | Sunday, November 29, 2026",
+   "date": "2026-11-30T00:11:59Z",
+   "duration": 1000,
+   "description": "The Spurs beat the Celtics 126-105 in San Antonio. Boston won the first quarter and trailed by one at halftime, but Victor Wembanyama (40 points, 10 rebounds, 7 blocks) took over and San Antonio won the fourth quarter 32-17. Jayson Tatum led Boston with 23 points, 7 rebounds and 7 assists; Dylan Harper added 21 and Stephon Castle 17 with 9 assists for the Spurs. Boston falls to 12-8 with a second straight loss and finishes the Texas back-to-back in Dallas tomorrow night.\n Segments: Wembanyama's takeover and the center matchup with Mitchell Robinson out; Tatum's night; the fourth-quarter offensive stall, two games running; the East standings at 12-8; and the quick turnaround in Dallas.\n 0:00…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1795997282246-023be9d11579d8.jpg",
+   "url": "https://open.spotify.com/episode/7vaC1jzZPIBx3xt4FvMNaJ",
+   "spotify_url": "https://open.spotify.com/episode/7vaC1jzZPIBx3xt4FvMNaJ",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/130337404/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fbc64a9ef-26f3-64e2-351d-4e749a84f045.m4a",
+   "number": null
+  },
+  {
+   "id": "coltsdaily:b742ebad 38fb 4968 91bb 1aa64616b762",
+   "show": "coltsdaily",
+   "kind": "episode",
+   "title": "Up 10 in the Fourth, Lost Anyway: Richardson Unlocks Taylor in a 34-30 Heartbreaker, Indianapolis Is 3-9 | Sunday, November 29, 2026",
+   "date": "2026-11-29T22:02:05Z",
+   "duration": 1034,
+   "description": "The Giants beat the Colts 34-30 at Lucas Oil Stadium, and Indianapolis led by ten in the fourth quarter and lost anyway. Anthony Richardson, starting for the first time since 2024, changed the shape of the offense with his legs, Jonathan Taylor ran for 133 yards and two touchdowns in his best game of the season, and none of it survived a defense that gave up explosive plays all afternoon and a 67-yard Xavier Gipson punt return touchdown with 6:48 left. The Colts fall to 3-9 heading into the bye.\n 0:13 The 34-30 final: a ten-point fourth-quarter lead, gone | 1:37 Richardson's return changes the offense | 4:13 Taylor's best game of the season | 5:29 The defense and the explosive plays | 10:49…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1795989591246-c237e756c4f688.jpg",
+   "url": "https://open.spotify.com/episode/3RiWeSYs1scBJpsEHbgXb8",
+   "spotify_url": "https://open.spotify.com/episode/3RiWeSYs1scBJpsEHbgXb8",
+   "audio": "https://anchor.fm/s/119609694/podcast/play/130331968/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fe8c4a188-edf8-103a-4d31-a40268184aaf.m4a",
+   "number": null
+  },
+  {
    "id": "dominatedconvo:5a206cfa 705f 4ac9 9549 3489b331b4fb",
    "show": "dominatedconvo",
    "kind": "episode",
@@ -1040,8 +1110,8 @@
    "duration": 1361,
    "description": "Anthropic denies Claude was trained to sabotage research and blames a habit it calls overcaution, and Google says a Gemini 4 system found the proof of a 70-year-old geometry conjecture. Plus: five poisoned models on Hugging Face hid a Windows trojan, bitcoin ends a record-bad ETF month below $60,000, Sakana AI starts its homegrown Sawara model, OpenAI files counterclaims against Apple, and Google rewires the transformer's oldest shortcut.\n • Anthropic denies Claude sabotage claims, blames overcaution — https://www.macobserver.com/news/anthropic-denies-claude-sabotages-ai-research-and-blames-overcaution/\n • Gemini 4 system claims proof of Hadwiger's 3D covering conjecture —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795953999892-42c33753eb4b3.jpg",
-   "url": "https://open.spotify.com/episode/71d3WoSEhvt3CnQQ9wvxNK",
-   "spotify_url": "https://open.spotify.com/episode/71d3WoSEhvt3CnQQ9wvxNK",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Sunday--November-29--2026-e3t757m",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/130306742/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F6fe2e42d-91e4-79d3-8092-be64f0ebb063.m4a",
    "number": null
   },
@@ -1054,8 +1124,8 @@
    "duration": 1364,
    "description": "Sunday edition: OPEC-plus meets today on 2027 oil supply with a first-quarter rollover expected, Friday's close capped the best week in over a year, Black Friday online spending printed a record $13.1 billion ahead of Cyber Monday, bonds still price a December hike, the VIX curve went flat, Jensen Huang heads to Capitol Hill, and SpaceX won approval for up to one million orbital data-center satellites.\n • OPEC+ set to keep Q1 2027 output targets unchanged as capacity rifts persist (DEVELOPING) — https://www.reuters.com/business/energy/opec-set-keep-oil-output-unchanged-iran-war-capacity-rifts-persist-2026-11-29/\n • Brent settles $95.44, first weekly gain in November on Hormuz supply fears —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1795952375005-26b7c618e116b.jpg",
-   "url": "https://open.spotify.com/episode/5AK4V9VOMnOur56SlCNDM9",
-   "spotify_url": "https://open.spotify.com/episode/5AK4V9VOMnOur56SlCNDM9",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Sunday--November-29--2026-e3t74an",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/130305815/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F6a2606a8-7238-8bd6-7c22-537dbb77c541.m4a",
    "number": null
   },
@@ -1068,8 +1138,8 @@
    "duration": 1506,
    "description": "A magnitude 5.0 earthquake off Manhattan Beach shakes Los Angeles on Saturday morning — glass down at LAX, a chimney down in the beach cities, no major damage found. Plus: regulators close United Fidelity Bank in the biggest U.S. bank failure since 2024; President Trump declines to pivot after the midterm rebuke; CENTCOM calls Iran's latest naval claims fabricated; Iowa's first lab results after the lead-azide detonation come back clean; the busiest travel day of the year meets a new storm; the Supreme Court takes the AR-15 question on Wednesday; Black Friday's final number beats the forecast; and Mike Love of the Beach Boys dies at 85.\n 0:10 The earthquake: glass down at LAX\n3:47 The bank…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795950179786-6dd58658c60d1.jpg",
-   "url": "https://open.spotify.com/episode/4o8z1Fb2RqbAaRbNpxfCaT",
-   "spotify_url": "https://open.spotify.com/episode/4o8z1Fb2RqbAaRbNpxfCaT",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Sunday--November-29--2026-e3t730q",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/130304474/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Ff90fd1fc-e6c5-2fbc-0e0c-1847c6fdc1d5.m4a",
    "number": null
   },
@@ -1082,8 +1152,8 @@
    "duration": 862,
    "description": "Spain votes in a snap election that could bring the far right into national government for the first time since Franco, with the People's Party ahead in the final polls but needing Vox to govern. Plus: Taiwan's results are in — the DPP doubles its local seats while the KMT holds Taipei; Netanyahu offers his rival Eisenkot the first turn as prime minister; OPEC-plus meets today, expected to change nothing; Iran presses Iraq as Washington squeezes their border trade; Albania's Independence Day ends in tear gas; France's protest turnout halves in a week; two MSF watchmen are killed in Gaza as eight countries press the Palestinian Authority to hold elections; and a Kenyan court convicts the…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795948876945-406367b3bd2ea.jpg",
-   "url": "https://open.spotify.com/episode/4jPxDezlp2bN9k6RMkTSIc",
-   "spotify_url": "https://open.spotify.com/episode/4jPxDezlp2bN9k6RMkTSIc",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Spain-Votes-in-Snap-Election-With-Far-Right-Poised--Sunday--November-29--2026-e3t7276",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/130303654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2Fe1155684-33b7-eab7-fd87-fa199a504a63.m4a",
    "number": null
   },
@@ -1110,8 +1180,8 @@
    "duration": 1114,
    "description": "Voters delivered a rebuke in the midterms, and President Donald Trump is sticking to his agenda anyway. AP reports from West Palm Beach that Trump has rejected the post-election pivot past presidents made — recommitting to tariffs, pushing Jensen Huang's reinstatement at Nvidia, defending his White House renovation focus, and accusing his own Commerce Department over a routine GDP revision — while the affordability pressures that decided the election go unanswered.\n Timestamps\n0:13 Trump doubles down after the midterm rebuke\n6:34 Republicans rethink tariffs, Democrats eye Canada first\n8:47 Congress returns November 30: twelve days to the December 11 funding deadline\n11:38 The Supreme Court…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795944955833-7d62106dd58a28.jpg",
-   "url": "https://open.spotify.com/episode/7trEzS72J4xnTmTB5JaheX",
-   "spotify_url": "https://open.spotify.com/episode/7trEzS72J4xnTmTB5JaheX",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Sunday--November-29--2026-e3t708f",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/130301647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F0f4ca82b-bda1-d979-15fd-32eb5d64c437.m4a",
    "number": null
   },
@@ -1124,8 +1194,8 @@
    "duration": 1244,
    "description": "Houston demolished the East-leading 76ers 131-93 — Alperen Sengun led six Rockets in double figures with 21 points as Houston shot 59.3 percent against a Philadelphia team missing Embiid, James and Brown. Coby White scored the night's high with 37 in Charlotte's near-comeback against Brooklyn, and Kel'el Ware's 30 points and 13 rebounds powered 3-18 Milwaukee's upset of Oklahoma City.\n Scores: Magic 116, Wizards 91 · Nets 118, Hornets 116 · Bulls 108, Pacers 107 · Bucks 119, Thunder 111 · Rockets 131, 76ers 93.\n The deep dive: The Southwest squeeze — San Antonio, Memphis and Houston sit within one game atop the West, and Houston's league-best offense just made its loudest statement of the…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795926887618-1a3d9fdb218448.jpg",
-   "url": "https://open.spotify.com/episode/5B50pHfeFoGFYUCsUXY8rH",
-   "spotify_url": "https://open.spotify.com/episode/5B50pHfeFoGFYUCsUXY8rH",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Saturday--November-28--2026-e3t6ov4",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/130294180/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F6adb44cc-b4ff-38d0-fa63-d7579109157c.m4a",
    "number": null
   },
@@ -1292,8 +1362,8 @@
    "duration": 1139,
    "description": "Pittsburgh's defense scored twice and Mason Rudolph did the rest as the Steelers buried the Denver Broncos 27-5 on Black Friday at Acrisure Stadium. T.J. Watt recovered a Bo Nix fumble in the end zone and Jalen Ramsey returned an interception 36 yards for a touchdown, while Rudolph — starting three days after Aaron Rodgers was benched and released — went 9 of 15 for 142 yards and a touchdown to DK Metcalf. Denver never scored an offensive touchdown, its six-game winning streak is over, and the AFC West is tied at the top.\n Score: Pittsburgh Steelers 27, Denver Broncos 5 (Final, Black Friday, Week 12)\n 0:00 Black Friday headline: Pittsburgh's defense buries Denver\n1:16 The scoreboard:…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1795822594311-b93e1e733917c8.jpg",
-   "url": "https://open.spotify.com/episode/114dUCNEpg1koJmim1Wzae",
-   "spotify_url": "https://open.spotify.com/episode/114dUCNEpg1koJmim1Wzae",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Watt-and-Ramsey-Score-on-Defense-Pittsburgh-Buries-Denver-on-Black-Friday--Friday--November-27--2026-e3t52po",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c5024/podcast/play/130238712/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F30120c9c-12d8-a18b-7355-b765d082ae1a.m4a",
    "number": null
   },
@@ -1404,8 +1474,8 @@
    "duration": 988,
    "description": "The day after Thanksgiving in New York: Mayor Mamdani goes into Achilles surgery this morning with First Deputy Mayor Dean Fuleihan in charge from about 9 a.m. to 2 p.m., a Manhattan judge upholds the rent freeze for nearly one million stabilized apartments, the region cleans up after a nor'easter that gave Central Park its wettest Thanksgiving on record and knocked out power to more than 980,000 people at its peak, the 100th Macy's parade moves to Saturday for the first time in its history, the SRG is deployed in Midwood ten days after its disbanding was announced, the Rikers monitor finds strip searches that broke the jail's own rules, Queens DA Katz sues to block the prosecutor watchdog,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1795779888091-0e63644885b73.jpg",
-   "url": "https://open.spotify.com/episode/2HD1AM9gITGcT6Z4q9APt4",
-   "spotify_url": "https://open.spotify.com/episode/2HD1AM9gITGcT6Z4q9APt4",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Friday--November-27--2026-e3t45qn",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/130209047/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F388e2d6a-78cf-3baf-f8b2-90d4419b15c0.m4a",
    "number": null
   },
@@ -1474,8 +1544,8 @@
    "duration": 3095,
    "description": "On a deserted Chicago street in the 1980s, a young Black journalist noticed what his presence did to strangers: women clutched their bags, car doors locked as he passed, and once he was mistaken for a burglar inside the office where he worked. Brent Staples wrote it down in \"Just Walk on By,\" and then he described his strangest countermeasure: whistling the melodies of Beethoven and Vivaldi, broadcasting harmlessness ahead of himself in the dark. This episode tells his story: the essay, the memoir Parallel Time, and his brother Blake, whose opposite road ended in February 1984.\n Then it follows the anecdote into the laboratory: Claude Steele and Joshua Aronson's 1995 stereotype threat…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1795687080337-731b899b74a258.jpg",
-   "url": "https://open.spotify.com/episode/0g98cClBYFrxOXKgR0xlsn",
-   "spotify_url": "https://open.spotify.com/episode/0g98cClBYFrxOXKgR0xlsn",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/293-Brent-Staples-How-Whistling-Vivaldi-Exposed-the-Fear-Around-Black-Men-e3t2a5g",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/130147952/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2F2aae4be4-a7ef-656f-ae49-4e3c9739a4b0.m4a",
    "number": "293"
   },
@@ -1655,7 +1725,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7261,20 +7331,6 @@
    "number": null
   },
   {
-   "id": "globalread:3e52959e af5d 46e6 8474 0f90c3d30f29",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Friday, October 30, 2026",
-   "date": "2026-10-30T10:43:13Z",
-   "duration": 710,
-   "description": "Iran's claim that four oil tankers struck mines in the Strait of Hormuz — a claim Washington disputes — leads today's briefing, followed by the deadly Russian strike on Dnipro's main station, Israel's final election count with no bloc reaching a majority, Spain's national mourning after the Urda high-speed crash, and the largest crypto theft on record at Binance.\n Hormuz tankers (developing) • Dnipro station strike • Israel final results • Spain crash investigation • Binance heist • Central banks, Lagarde's exit and Tokyo's long unwind • EU strategic reserve release • Bosnia EUFOR helicopter crash • Karachi World Culture Festival\n Part of the Curious & Creative network. Back tomorrow…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1793356863794-d9ea646042e6f.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Friday--October-30--2026-e3rddbe",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/128414510/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2Feaf51c18-9786-136f-285f-9bf49bb8242e.m4a",
-   "number": null
-  },
-  {
    "id": "hollywoodinsider:eb96b265 f20a 4b5f acef fc37efe5a4e7",
    "show": "hollywoodinsider",
    "kind": "episode",
@@ -12260,7 +12316,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 292,
+   "episodes": 293,
    "spotify_matches": 1
   },
   "approachable": {
@@ -12338,7 +12394,7 @@
    "spotify_name": "The Morning Read",
    "full_catalog": true,
    "episodes": 35,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "ladaily": {
    "ok": true,
@@ -12353,7 +12409,7 @@
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 31,
+   "episodes": 32,
    "spotify_matches": 1
   },
   "marketread": {
@@ -12362,7 +12418,7 @@
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
    "episodes": 28,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "nyread": {
    "ok": true,
@@ -12370,7 +12426,7 @@
    "spotify_name": "The New York Read",
    "full_catalog": true,
    "episodes": 15,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "columbiaread": {
    "ok": true,
@@ -12383,10 +12439,10 @@
   "airead": {
    "ok": true,
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
-   "spotify_name": "The Tech Read",
+   "spotify_name": "Sunday, November 29, 2026",
    "full_catalog": true,
    "episodes": 27,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "optionsdesk": {
    "ok": true,
@@ -12425,7 +12481,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 27,
+   "episodes": 28,
    "spotify_matches": 1
   },
   "blitz": {
@@ -12434,7 +12490,7 @@
    "spotify_name": "The Blitz",
    "full_catalog": true,
    "episodes": 16,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "waiverwire": {
    "ok": true,
@@ -12449,16 +12505,16 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 16,
-   "spotify_matches": 0
+   "episodes": 17,
+   "spotify_matches": 1
   },
   "coltsdaily": {
    "ok": true,
    "feed": "https://anchor.fm/s/119609694/podcast/rss",
    "spotify_name": "Colts Daily",
    "full_catalog": true,
-   "episodes": 14,
-   "spotify_matches": 0
+   "episodes": 15,
+   "spotify_matches": 1
   },
   "cfbdaily": {
    "ok": true,
@@ -12498,7 +12554,7 @@
    "spotify_name": "The Political Read",
    "full_catalog": true,
    "episodes": 23,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cutandsew": {
    "ok": true,
