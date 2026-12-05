@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T10:56:34Z",
+ "generated_at": "2026-12-05T19:25:38Z",
  "shows": [
   {
    "key": "ccpod",
@@ -289,8 +289,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-04T15:18:26Z",
-   "count": 30
+   "latest": "2026-12-05T15:08:23Z",
+   "count": 31
   },
   {
    "key": "morningread",
@@ -316,8 +316,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-04T10:49:31Z",
-   "count": 40
+   "latest": "2026-12-05T10:45:36Z",
+   "count": 41
   },
   {
    "key": "ladaily",
@@ -343,8 +343,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1793317283328-7d63fd8a117bc.jpg",
-   "latest": "2026-12-04T11:07:45Z",
-   "count": 38
+   "latest": "2026-12-05T10:50:44Z",
+   "count": 39
   },
   {
    "key": "globalread",
@@ -370,8 +370,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1793296406617-c215400bda3c9.jpg",
-   "latest": "2026-12-04T11:09:56Z",
-   "count": 36
+   "latest": "2026-12-05T10:41:56Z",
+   "count": 37
   },
   {
    "key": "marketread",
@@ -478,8 +478,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
-   "latest": "2026-12-04T12:14:49Z",
-   "count": 32
+   "latest": "2026-12-05T12:04:47Z",
+   "count": 33
   },
   {
    "key": "optionsdesk",
@@ -856,8 +856,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-04T12:35:07Z",
-   "count": 28
+   "latest": "2026-12-05T12:33:30Z",
+   "count": 29
   },
   {
    "key": "cutandsew",
@@ -878,7 +878,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-12-02T13:06:00Z",
    "count": 3
   },
@@ -990,6 +990,90 @@
  ],
  "episodes": [
   {
+   "id": "dominatedconvo:e1d45684 7ac7 46f7 b81d 4b9bdbb08529",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Fortnite Ends Its Chapters Today and Drake Is Captain X | Saturday, December 5, 2026",
+   "date": "2026-12-05T15:08:23Z",
+   "duration": 1007,
+   "description": "Today is a day of finales, and they are all scheduled. Fortnite closes Chapter 7 at 11 a.m. Pacific with the Out of Time live event, retires numbered chapters altogether, and relaunches as Fortnite Infinite, with Drake unmasked as Captain X and the Pirate Shop Token arc this show first flagged on November 8th closing in this morning's final Treasure Hours. Plus: Mike Waltz gets the press secretary job that was jokingly offered to Dana White, John Bolton is sentenced to six months, the Army's first execution since 1961 is scheduled for this afternoon in Texas, and an F-16 pilot is rescued by a drone boat near the Strait of Hormuz.\n 0:00 The synthesis: a day of finales\n2:04 Fortnite ends its…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796483219990-31d301c4c4a468.jpg",
+   "url": "https://open.spotify.com/episode/5MT9V8ARhhWJC90B7ZhUfr",
+   "spotify_url": "https://open.spotify.com/episode/5MT9V8ARhhWJC90B7ZhUfr",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/130739001/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F4010aec5-fc27-4ca1-0e04-31f7ae1f0776.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:d535d9ed b65b 4128 9f96 45c58802001e",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Saturday, December 5, 2026",
+   "date": "2026-12-05T12:33:30Z",
+   "duration": 1370,
+   "description": "Late Friday night, President Trump named U.N. Ambassador Mike Waltz his next White House press secretary, starting January 1 — a comeback for the official at the center of the Signal chat scandal, arriving days before Democrats take control of Congress and its oversight machinery. Plus: Trump's $1.5 trillion defense ask at the Reagan Library, the weekend funding clock, John Bolton's sentencing, two immigration rulings, and the Epstein bill still on the desk.\n 0:13 — Waltz returns: from Signal scandal to the podium\n5:25 — At the Reagan Library: a $1.5 trillion defense ask and a defense of the Iran war\n7:34 — The weekend clock: funding text due before Monday, December 11 deadline\n10:41 —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796473943879-d95f2a8bd35b2.jpg",
+   "url": "https://open.spotify.com/episode/56e6qTHiKfLJM7ovedCszO",
+   "spotify_url": "https://open.spotify.com/episode/56e6qTHiKfLJM7ovedCszO",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/130732833/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fdbdba8b2-b806-0326-82bb-6a0d0de9b9b9.m4a",
+   "number": null
+  },
+  {
+   "id": "airead:2a60ed34 8213 4a27 a72d 6200bbd10b81",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Saturday, December 5, 2026",
+   "date": "2026-12-05T12:04:47Z",
+   "duration": 722,
+   "description": "Bitcoin flash-crashes to $43,671 as $3.79 billion of leveraged positions unwind and spot bitcoin funds post a $715.6 million outflow day; Nvidia delays its 10-Q and discloses material weaknesses in its financial controls; Alibaba ships the open-weight Qwen4-35B-A3B with a one-million-token context; Cognition raises over $3 billion at a $78 billion valuation; Solidigm cancels its $45 billion New York chip plant over an export licence; Google's MedGemma 2 goes to hospitals and Claude's Personal Finance completes its U.S. rollout; and a DEVELOPING report that the NSA asked the labs to pause cryptography research.\n (00:00) Welcome and the day's theme\n(00:58) The flash crash: bitcoin falls to…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796472235118-2dbbc372474e5.jpg",
+   "url": "https://open.spotify.com/episode/3LdTWXHX5s4cPZx58eyJVl",
+   "spotify_url": "https://open.spotify.com/episode/3LdTWXHX5s4cPZx58eyJVl",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/130731875/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F61101c90-4718-21bc-13b4-6e60819ffa6d.m4a",
+   "number": null
+  },
+  {
+   "id": "ladaily:e538c8f3 b128 4c6e 9881 6206be998361",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Saturday, December 5, 2026",
+   "date": "2026-12-05T10:50:44Z",
+   "duration": 1417,
+   "description": "Saturday in Los Angeles: a judge frees three of the four Operation Dirty Pond defendants on their own recognizance, rejects the $250,000 bail prosecutors wanted, and says he cannot block charged councilwoman-elect Graciela Ortiz from being sworn in — while City Manager Ricardo Reyes stays in custody ahead of a Monday arraignment. Plus the Council ratifies the El Niño emergency 12–0, the CD4 special election takes shape with a ranked-choice voting study attached, Metro approves $222 million for freeway widening and $300 million more for the D Line, the winter-shelter fight moves from beds to motel vouchers, a rent-freeze study for seniors advances, and a sunny weekend follows the storm.\n The…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796467771385-666fdde42a3f58.jpg",
+   "url": "https://open.spotify.com/episode/5kO0w9CDFBFDBqCANkAtPY",
+   "spotify_url": "https://open.spotify.com/episode/5kO0w9CDFBFDBqCANkAtPY",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/130729220/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fda2af09c-bff2-fc9b-d576-90cf9c5ba031.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:9159e263 b02f 4425 8073 0ff81682fd35",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Saturday, December 5, 2026",
+   "date": "2026-12-05T10:45:36Z",
+   "duration": 1265,
+   "description": "The military's first execution since 1961 is set for today at Fort Hood, after the Supreme Court and a district judge both declined to stop it. Plus: November's jobs report misses in both directions; Nvidia confirms its delayed 10-Q and discloses material weaknesses as the AI selloff deepens; the president says he will \"take a look\" at the Epstein files bill; the shutdown clock runs with no deal text yet; 63 pardons include posthumous pardons for Billie Holiday and Joe Louis; and Utah's 19-point comeback opens championship Saturday.\n Timestamps\n0:40 Fort Hood: the execution is set for today\n5:11 The shutdown clock: text before Monday\n7:05 The Epstein files bill: \"we'll take a look at…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796467443662-8b19aa3dea9a78.jpg",
+   "url": "https://open.spotify.com/episode/6ICRQeICsVg9ONOd3t5q4O",
+   "spotify_url": "https://open.spotify.com/episode/6ICRQeICsVg9ONOd3t5q4O",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/130729060/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2Fb3567fbf-a915-3ac6-1a5b-5189b97567c9.m4a",
+   "number": null
+  },
+  {
+   "id": "globalread:7ebc1395 6e4a 496f 9dd8 33d4afc0fc28",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "China Tunnel Fire Kills 26 in Fujian | Saturday, December 5, 2026",
+   "date": "2026-12-05T10:41:56Z",
+   "duration": 1234,
+   "description": "A truck fire in a Fujian tunnel kills 26, Russia hits Kyiv and the Kaniv dam town, a US F-16 is down near Hormuz, militants seize hostages at Pakistan's Reko Diq mine, MI6's chief warns on AI at Doha, Putin is not expected at the Florida G20, Gambia votes, and the strongest El Niño on record keeps building.\n Timestamps\n 0:13 — China tunnel fire kills 26 in Fujian\n 3:38 — Russia hits Kyiv and Kaniv; Ukraine strikes the Sverdlov explosives plant\n 6:24 — DEVELOPING: US F-16 down near the Strait of Hormuz\n 8:15 — DEVELOPING: Hostages seized at Pakistan's Reko Diq mine\n 10:28 — MI6 chief warns on AI and Russia at the Doha Forum\n 13:06 — Putin not expected at the Florida G20; Lavrov to lead…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796467244608-36b9040c0db368.jpg",
+   "url": "https://open.spotify.com/episode/0CRba7K1b3PZ2joLXRgP6D",
+   "spotify_url": "https://open.spotify.com/episode/0CRba7K1b3PZ2joLXRgP6D",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/130728933/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F1f26e02b-24cb-9d3e-e5a1-aae13fba1c62.m4a",
+   "number": null
+  },
+  {
    "id": "fastbreak:7f8b80d7 82b7 4cfe a487 d439bff72726",
    "show": "fastbreak",
    "kind": "episode",
@@ -1054,8 +1138,8 @@
    "duration": 1361,
    "description": "The Senate spent three hours turning Jensen Huang's hearing into the internet's main event, and the clip that escaped was not about chips. Plus: Spotify Wrapped's Audio Twin sends listeners to check on strangers in a war zone, Chicken Shop Date signs off after twelve years, and the Pirate Shop Token reaches the eve of its finale.\n 0:00 Verdicts and farewells: the day's synthesis\n 3:44 Jensen Huang's Senate hearing becomes the main event\n 8:47 Spotify Wrapped, day two: the Audio Twin\n 12:10 Chicken Shop Date signs off\n 14:46 The platform roundup: X, Reddit, TikTok and Instagram\n 19:02 Bubbling up: the Token finale, the Genie test, a new riser\n 21:47 The close\n Sources:\n • The Huang hearing's…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796397466235-2adf21b7b452a8.jpg",
-   "url": "https://open.spotify.com/episode/5Y9lpKJrQrBsUdLLvAWbgv",
-   "spotify_url": "https://open.spotify.com/episode/5Y9lpKJrQrBsUdLLvAWbgv",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/I-Dont-Believe-a-Single-Word-You-Say-The-Senate-Turns-on-Jensen-Huang--Friday--December-4--2026-e3tik6r",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/130682523/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F375cef8d-727f-4eb5-a1ce-fb22be99a3f6.m4a",
    "number": null
   },
@@ -1082,8 +1166,8 @@
    "duration": 1257,
    "description": "Seven days before federal funding expires on December 11, senators in both parties say there is a path to a deal — even one that restricts the Iran war. Reuters reports Majority Leader John Thune needs deal text before Monday and has teed up a procedural vote, while Senator Chris Coons says his caucus is unanimous that a shutdown is \"just not a good idea,\" and Republicans signal new openness to limiting offensive operations against Iran.\n Timestamps:\n0:13 Welcome and the day in one line\n1:26 The funding deal comes into view — Thune, Coons and the Iran strings\n5:27 Jensen Huang under oath — the oversight preview\n8:29 Epstein Files Transparency Act II reaches the president's desk\n10:38…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796387616733-b93f532e21e4b8.jpg",
-   "url": "https://open.spotify.com/episode/3HWG95QspNfqETppchjBE8",
-   "spotify_url": "https://open.spotify.com/episode/3HWG95QspNfqETppchjBE8",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Friday--December-4--2026-e3ti92o",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/130671128/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fbe381ad9-e983-80eb-025d-f495f938d158.m4a",
    "number": null
   },
@@ -1096,8 +1180,8 @@
    "duration": 997,
    "description": "Washington's post-quantum scramble leads: the NSA tells national security systems to migrate immediately while agencies say there is no immediate, widespread threat, eight tech giants back a faster switch, and Cloudflare pulls its deadline to 2027. Plus: Jensen Huang concedes chip smuggling in the Senate, Bitcoin capitulates near $50,000 as ETF outflows hit $715.6 million, OpenAI's revenue plateaus at about $50 billion annualized, open models go specialist with MedGemma 2 and Crashtral, DeepSeek weighs closing its releases, CISA warns on AI attack agents, and Anthropic heads for the Nasdaq-100.\n Timestamps:\n (00:00) Welcome — the mathematics of secrets gets an expiration date\n (00:20) The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796386393451-a1a97203719ce8.jpg",
-   "url": "https://open.spotify.com/episode/4FNQizrOKuJPvfiWx6srDW",
-   "spotify_url": "https://open.spotify.com/episode/4FNQizrOKuJPvfiWx6srDW",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Friday--December-4--2026-e3ti7ch",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/130669393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F0844781a-063f-ea9f-e70a-572187925bbc.m4a",
    "number": null
   },
@@ -1138,8 +1222,8 @@
    "duration": 1038,
    "description": "An OpenAI revenue miss reignites the AI sell-off into payrolls day: the Journal reports OpenAI ended November at about $50 billion in annualized revenue, nearly 20% below its internal fourth-quarter outlook, and futures, Asia, and Europe all repriced the AI trade before New York woke up. Plus Asia's 5% Kospi rout and SoftBank's whipsaw, Europe's six-day run ending, jobless claims at a 1969 low, Kroger and Dollar General, a split verdict on after-hours software, the options desk, and oil and gold's split tape.\n • OpenAI's revenue miss reignites the AI sell-off (DEVELOPING) —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796384693145-826cd826d0b35.jpg",
-   "url": "https://open.spotify.com/episode/6WCBqgABpIqxSGZbAMFir6",
-   "spotify_url": "https://open.spotify.com/episode/6WCBqgABpIqxSGZbAMFir6",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Friday--December-4--2026-e3ti595",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/130667237/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fb21b24eb-b22d-37ef-c6a9-ebbca426b53d.m4a",
    "number": null
   },
@@ -6755,34 +6839,6 @@
    "number": null
   },
   {
-   "id": "morningread:5fcac5a8 edbf 450e aec1 9d9d1c3fe0f2",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Wednesday, November 4, 2026 — AM Edition",
-   "date": "2026-11-04T21:46:58Z",
-   "duration": 1243,
-   "description": "Democrats have seized control of both the House and the Senate in a sweeping midterm repudiation of President Trump, flipping seven Senate seats in states he won, as the president accepts the result and markets sell the AI trade. Plus: South Carolina and Texas deliver the night's biggest upsets; Michigan is called while Alaska and Mississippi still count; a night of historic firsts in the governors' races; and Bitcoin rides out the sweep.\n In today's brief:\n • Democrats Seize Both Chambers — https://www.reuters.com/legal/government/democrats-seize-congress-sweeping-midterm-repudiation-trump-2026-11-04/\n • The Seven Senate Flips —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1793828791182-4b3f46353ff88.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Wednesday--November-4--2026--AM-Edition-e3rp56m",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/128799382/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2Fdb751183-fcf7-a816-2288-7995cffc660f.m4a",
-   "number": null
-  },
-  {
-   "id": "globalread:46e03809 796f 4f5d ad26 09294e25569f",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Wednesday, November 4, 2026 — AM Edition",
-   "date": "2026-11-04T21:45:26Z",
-   "duration": 1192,
-   "description": "This is the morning AM edition of The Global Read for Wednesday, November 4, 2026. American voters hand both chambers of Congress to the Democrats in a midterm rebuke driven in part by the Iran war; Tehran's Revolutionary Guard claims four tankers destroyed by mines in Hormuz while Qatar's feedback window runs; Russia strikes power stations in Kyiv and Zhytomyr six days before the Abu Dhabi talks; Israel's President Herzog opens coalition consultations after the election committee rules the vote clean; North Korea fires missiles for the fourth time in a month; Spain's transport minister resigns over the Urda crash; South Africa votes in municipal elections that test the ANC; and oil rises…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1793828663023-04a572b5e2593.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Wednesday--November-4--2026--AM-Edition-e3rp4vd",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/128799149/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2F5ae76abc-2116-6cf1-cc87-70afa0212ed2.m4a",
-   "number": null
-  },
-  {
    "id": "airead:a3b4839b 6003 4cb0 98a2 1a658352f1ca",
    "show": "airead",
    "kind": "episode",
@@ -6794,20 +6850,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Wednesday--November-4--2026-e3rp512",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/128799202/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2Fce969ffe-6d2f-207b-7b55-4d1ce351c0a1.m4a",
-   "number": null
-  },
-  {
-   "id": "ladaily:366d7ce4 6144 492f 9838 1dcdb38231fd",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Wednesday, November 4, 2026 — AM Edition",
-   "date": "2026-11-04T21:41:47Z",
-   "duration": 1326,
-   "description": "Good morning, Los Angeles — this is the AM edition of The LA Daily for Wednesday, November 4, 2026, the morning after Election Day. The mayor's race is DEVELOPING and uncalled: in the county Registrar's count as of 10:44 p.m. Tuesday, Karen Bass leads Nithya Raman by just 8,086 votes, 50.7% to 49.3%, with the next update at 4 p.m. today. We also cover Xavier Becerra's historic win for governor, Marissa Roy's surge in the city attorney race and the two open council seats, the fire tax and charter measures, the state propositions, Rep. Jimmy Gomez trailing in the 34th District, 81 post-production layoffs in Burbank, and a 25-home filing in Valley Village.\n Plus the expanded what's-on segment,…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1793828467818-1dfcb2dc249b4.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Wednesday--November-4--2026--AM-Edition-e3rp4rp",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/128799033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2F0da91e5c-eebe-4f2d-413a-f8297ca14a87.m4a",
    "number": null
   },
   {
@@ -7694,20 +7736,6 @@
    "number": "249"
   },
   {
-   "id": "dominatedconvo:77fbc963 16e5 420c 99b5 170c08b68145",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "The First Game 7 in WNBA Finals History Lands on Halloween Night | Saturday, October 31, 2026",
-   "date": "2026-10-31T22:46:14Z",
-   "duration": 1301,
-   "description": "The premiere. Tonight brings the first Game 7 in WNBA Finals history, Atlanta Dream at Golden State Valkyries, on the first Saturday Halloween since 2020, and it has dominated every platform at once. Inside: the AI-generated Jada Pinkett Smith photo that fooled X, Reddit's costume-season warehouse, TikTok's Ramalama reveal format and its AI-template machine, Instagram's reveal economy around Heidi Klum's 25th Heidiween, Harry Styles closing his MSG residency dressed as his 16-year-old self, and the first two entries in the show's trend ledger: looksmaxxing (rising) and Clavicular (bubbling), flagged today, October 31.\n • WNBA Finals Game 7, Dream at Valkyries —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1793486705690-36b06bb32742b.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/The-First-Game-7-in-WNBA-Finals-History-Lands-on-Halloween-Night--Saturday--October-31--2026-e3rgo7k",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/128523956/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F70f6b532-693f-7941-d6b6-fecf08e4787a.m4a",
-   "number": null
-  },
-  {
    "id": "designdigest:d9a869a2 f4e9 4549 a748 fe636e649a04",
    "show": "designdigest",
    "kind": "episode",
@@ -7859,20 +7887,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/Downs-Asked-Out--But-He-Plays-Sunday-Gardner-and-Warren-Return-at-Jacksonville--Indianapolis-Is-2-5--Saturday--October-31--2026-e3rfref",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609694/podcast/play/128494479/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F6b672b68-14fd-2bce-90df-e351f4579481.m4a",
-   "number": null
-  },
-  {
-   "id": "airead:95add75a 455e 4ce4 91a2 8424cf85f70d",
-   "show": "airead",
-   "kind": "episode",
-   "title": "Saturday, October 31, 2026",
-   "date": "2026-10-31T11:38:45Z",
-   "duration": 1365,
-   "description": "OpenAI cuts its fundraising target by $10 billion to about $20 billion on the day the Nasdaq falls 2.9% in an AI spending rout. Plus the four biggest labs agree on one robots.txt opt-out signal for AI training, DeepSeek reportedly closes a $16 billion round with state money inside, Toyota will build Waymo's bZ4X robotaxis for Japan and the UK, OpenAI tightens teen violence safeguards and promises six-monthly safety reports, New York proposes independent frontier examiners, and ETSI publishes testable deepfake safeguards.\n Today: OpenAI's trimmed raise • One opt-out signal for AI training • DeepSeek's reported $16B round • Toyota builds Waymo robotaxis • OpenAI teen safeguards • New York's…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1793446665957-b1fde1b39fece.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Saturday--October-31--2026-e3rfo57",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/128491111/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2Ff851b630-d4f9-153e-d206-2dd090b44d76.m4a",
    "number": null
   },
   {
@@ -10989,7 +11003,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -13070,7 +13084,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 30,
+   "episodes": 31,
    "spotify_matches": 1
   },
   "morningread": {
@@ -13078,24 +13092,24 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 40,
-   "spotify_matches": 0
+   "episodes": 41,
+   "spotify_matches": 1
   },
   "ladaily": {
    "ok": true,
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 38,
-   "spotify_matches": 0
+   "episodes": 39,
+   "spotify_matches": 1
   },
   "globalread": {
    "ok": true,
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 36,
-   "spotify_matches": 0
+   "episodes": 37,
+   "spotify_matches": 1
   },
   "marketread": {
    "ok": true,
@@ -13103,7 +13117,7 @@
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
    "episodes": 33,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "nyread": {
    "ok": true,
@@ -13126,7 +13140,7 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 32,
+   "episodes": 33,
    "spotify_matches": 1
   },
   "optionsdesk": {
@@ -13238,7 +13252,7 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 28,
+   "episodes": 29,
    "spotify_matches": 1
   },
   "cutandsew": {
