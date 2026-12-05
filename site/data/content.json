@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T19:17:50Z",
+ "generated_at": "2026-12-05T01:56:42Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -451,8 +451,8 @@
    "complete": true,
    "art": "assets/art/columbiaread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1793473024667-3c58a827bef36.jpg",
-   "latest": "2026-12-02T13:36:29Z",
-   "count": 12
+   "latest": "2026-12-04T15:37:46Z",
+   "count": 13
   },
   {
    "key": "airead",
@@ -801,8 +801,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-   "latest": "2026-12-04T02:58:33Z",
-   "count": 20
+   "latest": "2026-12-04T13:30:40Z",
+   "count": 21
   },
   {
    "key": "gamecockshoops",
@@ -1018,6 +1018,20 @@
    "number": "37"
   },
   {
+   "id": "columbiaread:3d74c413 7151 484d b639 303db71faae8",
+   "show": "columbiaread",
+   "kind": "episode",
+   "title": "Friday, December 4, 2026",
+   "date": "2026-12-04T15:37:46Z",
+   "duration": 707,
+   "description": "Governor-elect Alan Wilson's cabinet deadline lands today and the interviews begin, with Whitney Michael named chief of staff and agency audit lists due Monday. Emergency Management Director Kim Stenson announces his retirement after 14 years. Richland County moves the Scout Motors revenue split one vote from final with protesters outside, City Council signs off on the Five Points parking deal, ground breaks on the Crane Creek Greenway, and the Dominion-NextEra merger heads to its final Columbia hearing Tuesday. Plus a 77-degree December Friday, the city real estate snapshot, and a packed weekend: the Holiday Market, the Nutcracker, and the Carolina Carillon parade.\n Timestamps:\n (00:13)…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1796398630335-8597c89b0f6ec.jpg",
+   "url": "https://open.spotify.com/episode/43Taam6CMrYPaNeSFaObFq",
+   "spotify_url": "https://open.spotify.com/episode/43Taam6CMrYPaNeSFaObFq",
+   "audio": "https://anchor.fm/s/11974f1e8/podcast/play/130683802/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Faa271fe7-400a-a380-35d3-92dff17f5285.m4a",
+   "number": null
+  },
+  {
    "id": "dominatedconvo:c4acf73a 43fc 4778 882f 8481cd35e2b3",
    "show": "dominatedconvo",
    "kind": "episode",
@@ -1029,6 +1043,20 @@
    "url": "https://open.spotify.com/episode/5Y9lpKJrQrBsUdLLvAWbgv",
    "spotify_url": "https://open.spotify.com/episode/5Y9lpKJrQrBsUdLLvAWbgv",
    "audio": "https://anchor.fm/s/119799630/podcast/play/130682523/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F375cef8d-727f-4eb5-a1ce-fb22be99a3f6.m4a",
+   "number": null
+  },
+  {
+   "id": "gamecocksdaily:3c4af9fd 5966 46b0 8857 89d58e0de528",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "Johnson Owns the Fourth Quarter, Beamer Signs a Top-20 Class: South Carolina Is 10-0 | Friday, December 4, 2026",
+   "date": "2026-12-04T13:30:40Z",
+   "duration": 1218,
+   "description": "No. 1 South Carolina is 10-0, and this edition follows up last night's 77-65 win at No. 9 Duke instead of re-telling it: what Tessa Johnson becoming the closer means for the season, the turnover warning inside the perfect start, and the Oklahoma State test waiting on Sunday. Plus football's top-20 signing class, a men's team at 7-1, and a College Cup berth on the line tonight.\n In this edition: the women's basketball follow-up — Johnson the closer, Edwards and Kitts, and what five ranked wins mean / the turnover warning / the Oklahoma State preview (Sunday, 4 p.m. ET, ABC, Colonial Life Arena) / football: Beamer signs a 20-player top-20 class headlined by five-star Joshua Dobson and the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796390999022-9cfee0c39a3af8.jpg",
+   "url": "https://open.spotify.com/episode/2SkeyOnwaeo1CqhbEZxBkq",
+   "spotify_url": "https://open.spotify.com/episode/2SkeyOnwaeo1CqhbEZxBkq",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/130674642/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Ff6d2a892-7d85-9610-50b3-94ce880950c4.m4a",
    "number": null
   },
   {
@@ -1445,7 +1473,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -2690,7 +2718,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -4201,7 +4229,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -13090,8 +13118,8 @@
    "feed": "https://anchor.fm/s/11974f1e8/podcast/rss",
    "spotify_name": "The Columbia Read",
    "full_catalog": true,
-   "episodes": 12,
-   "spotify_matches": 0
+   "episodes": 13,
+   "spotify_matches": 1
   },
   "airead": {
    "ok": true,
@@ -13194,8 +13222,8 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 20,
-   "spotify_matches": 0
+   "episodes": 21,
+   "spotify_matches": 1
   },
   "gamecockshoops": {
    "ok": true,
