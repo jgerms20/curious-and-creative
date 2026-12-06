@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-05T19:25:38Z",
+ "generated_at": "2026-12-06T01:48:25Z",
  "shows": [
   {
    "key": "ccpod",
@@ -396,9 +396,9 @@
    "description": "Markets and money, every morning. Overnight moves, the day's earnings and economic numbers, and the business stories that matter — in about twenty minutes. Part of the Curious & Creative network.",
    "complete": true,
    "art": "assets/art/marketread.jpg",
-   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1793296461432-37636e92ac11e.jpg",
-   "latest": "2026-12-04T11:45:22Z",
-   "count": 33
+   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
+   "latest": "2026-12-05T11:37:57Z",
+   "count": 34
   },
   {
    "key": "nyread",
@@ -585,7 +585,7 @@
    "description": "Television, every morning. Renewals, cancellations, ratings, premieres, and the streaming wars — what to watch and why it matters, in about twenty minutes. Part of the Curious & Creative network.",
    "complete": true,
    "art": "assets/art/tvinsider.jpg",
-   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1793297259684-7aa906673a389.jpg",
+   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105371/47105371-1796513531960-b25edb12975e6.jpg",
    "latest": "2026-12-04T12:13:09Z",
    "count": 11
   },
@@ -1029,6 +1029,20 @@
    "url": "https://open.spotify.com/episode/3LdTWXHX5s4cPZx58eyJVl",
    "spotify_url": "https://open.spotify.com/episode/3LdTWXHX5s4cPZx58eyJVl",
    "audio": "https://anchor.fm/s/119609054/podcast/play/130731875/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F61101c90-4718-21bc-13b4-6e60819ffa6d.m4a",
+   "number": null
+  },
+  {
+   "id": "marketread:898c572e d392 43a3 bf11 9af9a056048d",
+   "show": "marketread",
+   "kind": "episode",
+   "title": "Saturday, December 5, 2026",
+   "date": "2026-12-05T11:37:57Z",
+   "duration": 750,
+   "description": "Friday gave the week back in one session: payrolls fell 6,000 against ~90,000 expected, Nvidia missed its 10-Q deadline and admitted material weaknesses in its financial controls, and the chip trade unwound — S&P 500 -1.47% to 7,297.07, Nasdaq -2.37% to 24,186.78, Dow -0.77% to 50,760.79 — while Anthropic closed at a record $126. Ahead: the Fed's Dec 8–9 meeting, Broadcom earnings and Nvidia's filing deadline all land on Wednesday, with CPI on Thursday.\n • November payrolls miss: -6,000 vs ~90,000 expected, unemployment 4.0% — https://www.equiti.com/uae-en/news/market-news/us-payrolls-miss-forecasts-ai-selloff-weighs-on-stocks-rbi-surprises-markets/\n • Nvidia's late 10-Q (DEVELOPING):…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796470640836-3c064967c7b668.jpg",
+   "url": "https://open.spotify.com/episode/1mtbkNdAdlnD1UJ5kRnjZo",
+   "spotify_url": "https://open.spotify.com/episode/1mtbkNdAdlnD1UJ5kRnjZo",
+   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/130730808/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-5%2F69bed6fb-20ff-f4bf-8d97-3bdf62dfc2e6.m4a",
    "number": null
   },
   {
@@ -1571,7 +1585,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -7638,20 +7652,6 @@
    "number": null
   },
   {
-   "id": "marketread:70b676b2 6753 4163 9b48 df30d22d25fe",
-   "show": "marketread",
-   "kind": "episode",
-   "title": "Sunday, November 1, 2026",
-   "date": "2026-11-01T12:16:36Z",
-   "duration": 713,
-   "description": "October ends with Wall Street's worst day since June: the Nasdaq fell 2.86% to 25,437.00 as Intel plunged 28.6% and Amazon's $220 billion AI spending plan met a $42.4 billion free-cash-flow hole, the Fed held at 3.75% to 4.00% with two dissents for a hike, third-quarter GDP grew 3.4%, oil spiked while gold broke below $4,000, and Binance reeled from a $6.3 billion hack — all ahead of a week stacked with Apple earnings, the midterm elections, and the October jobs report.\n • Friday's rout and an October that split in two — https://seekingalpha.com/pr/20707860-how-major-us-stock-indexes-fared-friday-10-30-2026\n • The AI capex reckoning: Intel and Amazon —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1793535349958-3fb2e34f4a3b2.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Sunday--November-1--2026-e3rhobt",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/128556861/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2F0f04d8d6-5d7a-14c3-2493-85e6fa835609.m4a",
-   "number": null
-  },
-  {
    "id": "tvinsider:e5d2c7fa 7647 4471 b913 7549c4335ad5",
    "show": "tvinsider",
    "kind": "episode",
@@ -11003,7 +11003,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -13116,8 +13116,8 @@
    "feed": "https://anchor.fm/s/1195d8bac/podcast/rss",
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
-   "episodes": 33,
-   "spotify_matches": 0
+   "episodes": 34,
+   "spotify_matches": 1
   },
   "nyread": {
    "ok": true,
