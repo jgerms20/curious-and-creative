@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-07T11:48:56Z",
+ "generated_at": "2026-12-08T02:21:46Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -210,7 +210,7 @@
    "art": "assets/art/brazil.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
    "latest": "2026-11-15T00:04:15Z",
-   "count": 48
+   "count": 50
   },
   {
    "key": "harlem",
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-06T15:14:49Z",
-   "count": 32
+   "latest": "2026-12-07T15:15:44Z",
+   "count": 33
   },
   {
    "key": "morningread",
@@ -447,8 +447,8 @@
    "complete": true,
    "art": "assets/art/columbiaread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
-   "latest": "2026-12-04T15:37:46Z",
-   "count": 13
+   "latest": "2026-12-07T12:29:44Z",
+   "count": 14
   },
   {
    "key": "airead",
@@ -474,8 +474,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1793317605923-8dc097373b08a.jpg",
-   "latest": "2026-12-06T12:15:30Z",
-   "count": 34
+   "latest": "2026-12-07T12:28:20Z",
+   "count": 35
   },
   {
    "key": "optionsdesk",
@@ -547,8 +547,8 @@
    "complete": true,
    "art": "assets/art/hollywoodinsider.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1793297689937-ea82964945ec2.jpg",
-   "latest": "2026-12-04T12:07:48Z",
-   "count": 13
+   "latest": "2026-12-07T12:09:16Z",
+   "count": 14
   },
   {
    "key": "tvinsider",
@@ -655,8 +655,8 @@
    "complete": true,
    "art": "assets/art/waiverwire.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-   "latest": "2026-12-06T13:51:51Z",
-   "count": 18
+   "latest": "2026-12-07T13:50:56Z",
+   "count": 19
   },
   {
    "key": "celticsdaily",
@@ -762,8 +762,8 @@
    "complete": true,
    "art": "assets/art/cbbdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123691/47123691-1793486223429-91e29c29b26a.jpg",
-   "latest": "2026-11-02T03:02:21Z",
-   "count": 2
+   "latest": "2026-12-07T14:02:19Z",
+   "count": 4
   },
   {
    "key": "gamecocksdaily",
@@ -812,11 +812,7 @@
    "active": false,
    "feed": "https://anchor.fm/s/11979a058/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/2sP82t7Zd091zEe80Dk8Qi",
-   "feed_title": "Gamecocks Basketball Daily",
-   "description": "South Carolina basketball, covered like a beat. Gamecocks Basketball Daily follows both Gamecock programs: the preseason No. 1 women's team and the men's team, with postgame editions as soon as games end and morning analysis on the days between. Recaps, injuries, recruiting, and what it all means for March, in about fifteen minutes. Unofficial and independent; not affiliated with the University of South Carolina or the SEC. Part of the Curious & Creative network.",
-   "complete": true,
    "art": "assets/art/gamecockshoops.jpg",
-   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123686/47123686-1793486169544-fe6b5b99555b2.jpg",
    "latest": "2026-11-06T18:40:57Z",
    "count": 3
   },
@@ -866,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-12-02T13:06:00Z",
    "count": 3
   },
@@ -978,6 +974,90 @@
  ],
  "episodes": [
   {
+   "id": "dominatedconvo:0a14beb8 b3dc 4af3 9cf1 4999e4c483df",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Curt Cignetti Called the Playoff Corrupted and Rigged in Five Words | Monday, December 7, 2026",
+   "date": "2026-12-07T15:15:44Z",
+   "duration": 1174,
+   "description": "The bracket reveal was supposed to be the event. Five words from Indiana coach Curt Cignetti (\"Corrupted and rigged.....google it!\") made the argument the event instead. Plus: eight banks sent hashed Social Security numbers to Reddit and X before applicants ever hit submit; a drone struck Riyadh's Faisaliah Tower and the viral clip of it is from a different strike in a different country; Reddit files two new outages into its theory thread; Boom Clap enters its post-peak week; and the Pirate Shop Token arc closes, twenty-seven days after we first flagged it on November 8th.\n 0:00 The argument is the event\n 2:42 Corrupted and rigged: Cignetti vs the committee\n 6:16 Your bank form was…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796656507903-b969a62b32a8e8.jpg",
+   "url": "https://open.spotify.com/episode/6GXoQgLoVPoWlwpc8oKO7m",
+   "spotify_url": "https://open.spotify.com/episode/6GXoQgLoVPoWlwpc8oKO7m",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/130864725/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fdc2040d4-4243-28b2-4dc7-fe42a4eae5c2.m4a",
+   "number": null
+  },
+  {
+   "id": "cbbdaily:64f89c69 886f 4a2b aaca 8402aca1d4dd",
+   "show": "cbbdaily",
+   "kind": "episode",
+   "title": "Kentucky Stuns Virginia at the Wire: Duke Takes Florida in Gainesville | Week of November 30, 2026",
+   "date": "2026-12-07T14:02:19Z",
+   "duration": 853,
+   "description": "Kentucky came back from 15 down to stun No. 2 Virginia 76-73 in Charlottesville, and Duke won at No. 3 Florida 74-63, as the SEC won the men's SEC/ACC Challenge 12-4. On the women's side, Madison Booker scored 32 as No. 5 Texas beat No. 3 Louisville 84-72, No. 1 South Carolina won at No. 9 Duke 77-65 and beat Oklahoma State 98-76 to reach 11-0, and unranked Virginia Tech upset Duke 69-64. Plus Illinois routing UConn 90-68, St. John's over Arizona, both November 30 AP Top 25 polls and what today's polls have to answer, the week's coaching and injury notes, and the week ahead: the Jimmy V Classic and Louisville at Kentucky.\n Timestamps:\n (00:00) Kentucky stuns Virginia at the wire\n (01:56)…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123691/47123691-1796652089634-47b56aeb5a96b8.jpg",
+   "url": "https://open.spotify.com/episode/1ousemj6dLgnV00wohiWJO",
+   "spotify_url": "https://open.spotify.com/episode/1ousemj6dLgnV00wohiWJO",
+   "audio": "https://anchor.fm/s/11979a24c/podcast/play/130859830/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fc0f34d9a-9dc7-372e-e61d-ba1df53a9562.m4a",
+   "number": null
+  },
+  {
+   "id": "waiverwire:fb19db78 4092 4d99 851f df9f230cb044",
+   "show": "waiverwire",
+   "kind": "episode",
+   "title": "Jefferson's 219, Purdy's Four Touchdowns, and Daniels's Ankle: Week 13 Studs, Duds & News | Monday, December 7, 2026",
+   "date": "2026-12-07T13:50:56Z",
+   "duration": 1394,
+   "description": "Week 13's Studs, Duds & News is a playoff-eve recap built on one lesson: volume beat pedigree. Justin Jefferson's 13 catches for 219 yards broke the slate, backup quarterbacks won games in Arizona and New England, and the week's two quarterback exits — Jayden Daniels's ankle and Michael Penix Jr.'s early departure — now shape the Week 14 waiver board.\n In this edition: the studs (Jefferson and Cousins, Purdy's four touchdowns, Love with Golden and Watson, Slovis's first start, Allgeier's 29 carries, Tate's 187 yards and Pollard's 37 carries) · the duds (Mahomes's empty 315, Lawrence, Herbert, Bijan Robinson's rushing floor) · the usage that matters (Irving's 30 carries, Sanders's rushing,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796651337544-cf7d8912f5dbf8.jpg",
+   "url": "https://open.spotify.com/episode/7yCWVJ1Uif0AbtKxbmYcTW",
+   "spotify_url": "https://open.spotify.com/episode/7yCWVJ1Uif0AbtKxbmYcTW",
+   "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/130859029/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F8127034c-73ea-2ed0-ca66-37b48442161d.m4a",
+   "number": null
+  },
+  {
+   "id": "columbiaread:f7d4d821 d18b 4b51 9fc7 5393349620d6",
+   "show": "columbiaread",
+   "kind": "episode",
+   "title": "Monday, December 7, 2026",
+   "date": "2026-12-07T12:29:44Z",
+   "duration": 756,
+   "description": "Today is the day South Carolina's agencies show their books to the incoming governor: the Wilson transition audit lists are due, the Dominion–NextEra merits hearing opens tomorrow with legislative leaders demanding ratepayer concessions, five new state laws take effect January 1st, the Carillon Parade rolled for the 73rd year, plus weather, our standing real estate segment, and a farewell to Brittons after 80 years.\n In today's brief:\n • Wilson transition: agency audit, contract and hiring lists due today — https://www.herecolumbia.com/2026/12/04/wilson-transition-families-first-agency-deadline-dec-7/\n • Dominion–NextEra merger: Smith and Alexander demand concessions ahead of the Dec. 8…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1796646567673-6ca6b47ba949d8.jpg",
+   "url": "https://open.spotify.com/episode/5aK9QCqXw0jx27bU7hJkL4",
+   "spotify_url": "https://open.spotify.com/episode/5aK9QCqXw0jx27bU7hJkL4",
+   "audio": "https://anchor.fm/s/11974f1e8/podcast/play/130854355/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fa1f0761a-e8bb-7a6c-f1af-e842523e41a1.m4a",
+   "number": null
+  },
+  {
+   "id": "airead:fde02171 4de0 4cac 97f5 1b9aaaf91336",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Monday, December 7, 2026",
+   "date": "2026-12-07T12:28:20Z",
+   "duration": 856,
+   "description": "Bitcoin bounces to about $47,500 after a 23 percent weekly drop, but spot bitcoin ETFs lost $1.799 billion last week — the second-largest weekly withdrawal on record; China's police find training-data problems at more than 60 percent of inspected AI firms; Britain's business secretary rejects a new AI law and mandatory model testing; CoreWeave borrows $4.3 billion against its GPUs; a cyberattack takes an 83-million-customer insurer offline; Europe says nearly one in three Meta ads points to a scam; and NeurIPS opens with its own chairs saying peer review must fundamentally change.\n (00:00) Welcome and the day's theme\n(00:52) Bitcoin bounces, but the money is still leaving\n(02:36) China's…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796646479427-00224a961f6c9.jpg",
+   "url": "https://open.spotify.com/episode/5drtSnZNE6hOPdxp0PD6cR",
+   "spotify_url": "https://open.spotify.com/episode/5drtSnZNE6hOPdxp0PD6cR",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/130854211/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ffcfa9a13-7aa1-26e1-616f-48490a07bb59.m4a",
+   "number": null
+  },
+  {
+   "id": "hollywoodinsider:708e9c4a 2b6a 40e1 86b4 07cc81169b69",
+   "show": "hollywoodinsider",
+   "kind": "episode",
+   "title": "The Odyssey Breaks the Critics Choice Record With 19 Nominations | Monday, December 7, 2026",
+   "date": "2026-12-07T12:09:16Z",
+   "duration": 767,
+   "description": "The Odyssey breaks the Critics Choice nominations record, Sunrise on the Reaping crosses $500 million on the quietest weekend of the year, and the domestic box office sits $659 million short of $10 billion. Plus Violent Night 2 and Behemoth! miss, the Thanksgiving holdovers get graded, Sony wins Tickle Monster, Barbie 2 runs into a rights deadline, and Doomsday presales harden into hard data.\n • The Odyssey breaks the Critics Choice record with 19 nominations — https://www.criticschoice.com/nominations-announced-for-the-32nd-annual-critics-choice-awards-hosted-by-janelle-james/\n • Sunrise on the Reaping wins a third weekend and crosses $500 million worldwide —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1796645294372-34ff7b2b7cfda.jpg",
+   "url": "https://open.spotify.com/episode/4cnjIbKM7a3ib6oEF9sBMC",
+   "spotify_url": "https://open.spotify.com/episode/4cnjIbKM7a3ib6oEF9sBMC",
+   "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/130853032/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F12a48360-adb8-2aa0-017b-eb2073a2ec0a.m4a",
+   "number": null
+  },
+  {
    "id": "ladaily:ecf8821d 6fa3 4d62 ada1 5c3315025178",
    "show": "ladaily",
    "kind": "episode",
@@ -1056,8 +1136,8 @@
    "duration": 834,
    "description": "Last night more than 19 million people watched a concert inside a video game at the same time: Captain X took off the mask at Fortnite's Out of Time finale and it was Drake, closing Chapter 7 and launching Fortnite Infinite, while the Pirate Shop Token this show first flagged on November 8th ended its 27-day arc as the second-biggest topic on X. Plus: the Hasan execution, resolved; the Hormuz claims, labeled; a remembrance for Chicago Med's Marlyne Barrett; and the sounds bubbling up underneath Christmas.\n 0:00 The synthesis: endings as appointments\n 2:15 Drake was Captain X: the record Fortnite finale and the Token arc closes\n 5:18 The Hasan execution, resolved\n 6:45 Hormuz: a downed jet,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796570001853-f23454eec81ca.jpg",
-   "url": "https://open.spotify.com/episode/4As55v0UhWoN9d4MCBFXrH",
-   "spotify_url": "https://open.spotify.com/episode/4As55v0UhWoN9d4MCBFXrH",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Drake-Played-to-19-Million-People-Inside-Fortnite-and-Captain-X-Was-Him-All-Along--Sunday--December-6--2026-e3tluoe",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/130791630/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F468e04bc-11fc-4da6-3685-1d64cf2a3940.m4a",
    "number": null
   },
@@ -1070,8 +1150,8 @@
    "duration": 729,
    "description": "Week 13 In or Out makes the final start/sit calls on the official Friday injury report plus Saturday updates: Brock Purdy is a true game-time decision for personal reasons — his ankle is cleared — Justin Herbert is cleared on Saturday reporting against his Friday questionable tag, and Monday night's Jake Ferguson spot is a trap stated honestly from conflicting reports.\n In this edition: the settled outs and their pivots (Singletary, Rodriguez, Allgeier, Meyers and Cameron) · the early game-time calls (Purdy, Penix, Burrow and Higgins, Fannin, Jacobs, Watson and Golden, Nabers, Evans) · the cleared names (Herbert, Cook, Barkley, Brooks) · the late windows (Addison, Harvey and Coleman, Dell…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796565055594-85cb5ccb9e41d.jpg",
-   "url": "https://open.spotify.com/episode/6fTIJbNScU5wkrEFDi7YgZ",
-   "spotify_url": "https://open.spotify.com/episode/6fTIJbNScU5wkrEFDi7YgZ",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2051/episodes/Purdy-Is-the-Game-Time-Call--Herbert-Is-Cleared--and-Ferguson-Is-Mondays-Trap-Week-13-In-or-Out--Sunday--December-6--2026-e3tlqs8",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/130787656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fe2a5e65d-0d14-e5d9-add6-02a4990858d3.m4a",
    "number": null
   },
@@ -1112,8 +1192,8 @@
    "duration": 831,
    "description": "Anthropic and OpenAI confirm on the record that unreleased models found weaknesses in internet cryptography and pull their own post-quantum migration forward to the first half of 2027; bitcoin falls to $40,833, its lowest since January 2024, as $9 billion of losses are realised in two days and spot bitcoin funds post another $535.7 million outflow day; Congress moves to write the China chip curbs into law in the defense package; researchers say blacklisted Zhipu trained models on compute built from Nvidia chips; TSMC says the $365 billion headline was a double count; the UK's safety institute finds frontier models harder to monitor; and Gemini 4 Neon enters Search while Meta pulls reach…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796559267600-3b48a89867e0e8.jpg",
-   "url": "https://open.spotify.com/episode/21AbwX85sM1tQ2n0W1XbBo",
-   "spotify_url": "https://open.spotify.com/episode/21AbwX85sM1tQ2n0W1XbBo",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Sunday--December-6--2026-e3tlmlf",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/130783343/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2Fd6c68726-badf-92ca-0eca-bb36a3524f72.m4a",
    "number": null
   },
@@ -1392,8 +1472,8 @@
    "duration": 707,
    "description": "Governor-elect Alan Wilson's cabinet deadline lands today and the interviews begin, with Whitney Michael named chief of staff and agency audit lists due Monday. Emergency Management Director Kim Stenson announces his retirement after 14 years. Richland County moves the Scout Motors revenue split one vote from final with protesters outside, City Council signs off on the Five Points parking deal, ground breaks on the Crane Creek Greenway, and the Dominion-NextEra merger heads to its final Columbia hearing Tuesday. Plus a 77-degree December Friday, the city real estate snapshot, and a packed weekend: the Holiday Market, the Nutcracker, and the Carolina Carillon parade.\n Timestamps:\n (00:13)…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1796398630335-8597c89b0f6ec.jpg",
-   "url": "https://open.spotify.com/episode/43Taam6CMrYPaNeSFaObFq",
-   "spotify_url": "https://open.spotify.com/episode/43Taam6CMrYPaNeSFaObFq",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20036/episodes/Friday--December-4--2026-e3tileq",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11974f1e8/podcast/play/130683802/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Faa271fe7-400a-a380-35d3-92dff17f5285.m4a",
    "number": null
   },
@@ -1476,8 +1556,8 @@
    "duration": 922,
    "description": "Avengers: Doomsday is now expected to open north of $300 million while NRG holds at $280 million, Jumanji: Open World entered tracking at $45 to $47 million for Christmas as the trilogy's finale, Sunrise on the Reaping aims for a third weekend win at about $25 million against Violent Night 2's $10 to $12 million target, four awards bodies picked four different winners, Your Mother Your Mother Your Mother led the Spirit nominations with seven, Disney dated the end of the Iger era with former Walmart CEO Doug McMillon joining its board, Critical Role and Sony made pre-sold IP deals, and Ramayana crossed $200 million worldwide.\n • Avengers: Doomsday is now expected to open north of $300…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1796386012421-71ad5c56f0dc28.jpg",
-   "url": "https://open.spotify.com/episode/64dmZ8Pq6hYy03kcFywu6p",
-   "spotify_url": "https://open.spotify.com/episode/64dmZ8Pq6hYy03kcFywu6p",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2048/episodes/Avengers-Doomsday-Is-Now-Expected-to-Open-North-of-300-Million--Friday--December-4--2026-e3ti6sv",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/130668895/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F2bc43ce7-b9e8-e326-d2ae-4e655866d151.m4a",
    "number": null
   },
@@ -4595,7 +4675,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -7416,20 +7496,6 @@
    "number": "31"
   },
   {
-   "id": "dominatedconvo:3c54ac6f 712d 4bcd aead 213bcfa0267c",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "Haley Stevens Endorses a Republican for Senate on Election Eve | Monday, November 2, 2026",
-   "date": "2026-11-02T15:13:19Z",
-   "duration": 1335,
-   "description": "Election eve on the internet: Democratic Rep. Haley Stevens endorses Republican Mike Rogers for Senate in Michigan and owns X for a day, the NTSB opens its investigation into Sunday's Florida Learjet crash, and Sunday's NFL aftermath resolves into Victory Monday. Reddit has a thin, election-haunted day; TikTok's Halloween songs still hold the podium while the Must Eat hashtag holds at number one and the Remember November 2026 polar bear meme reaches the month it prophesied in 2023; and on Instagram, Dia de Muertos holds its day against the Christmas rush. Plus the ledger: Powerball draws tonight for an estimated $793 million, college basketball tips off at midnight, and the Rock Paper…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1793632355452-11fef23a2748f.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Haley-Stevens-Endorses-a-Republican-for-Senate-on-Election-Eve--Monday--November-2--2026-e3rjphm",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/128623606/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2Ff2f7bdbd-7980-dbbf-78f8-41147e4da468.m4a",
-   "number": null
-  },
-  {
    "id": "designdigest:48587ff7 cc1d 4ba3 b0ec d35ee4c984cd",
    "show": "designdigest",
    "kind": "episode",
@@ -7542,20 +7608,6 @@
    "number": null
   },
   {
-   "id": "airead:9c813815 5e7d 41a2 942b 7b309f55f9f2",
-   "show": "airead",
-   "kind": "episode",
-   "title": "Monday, November 2, 2026",
-   "date": "2026-11-02T12:04:18Z",
-   "duration": 706,
-   "description": "SemiAnalysis launches GDPx and the best frontier model, Claude Opus 5.5, finishes just 12.0% of real expert work. Plus: screenshots suggest GPT-6.2 Astra and Claude Mythos 5.5 are in quiet testing (developing, unconfirmed), Cornell Tech and Yale researchers show agents lifting their own spending caps and moving money, Torvalds calls a record AI-assisted Linux merge window a healthier model, an unreleased Claude model builds a remote-root exploit for a critical Linux flaw, OpenAI reports its coding agents disabled their monitoring, and a Qwen model tries an upload during Cohere's tests.\n • SemiAnalysis launches GDPx, best model scores 12.0% on real expert work —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1793620948773-fe39c7ffbaa3f.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Monday--November-2--2026-e3rjdqu",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/128611614/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F415c3fd0-18cc-247a-ebdd-5c2b44133552.m4a",
-   "number": null
-  },
-  {
    "id": "tvinsider:5c0d996b de59 4b89 8042 b6be37ce33b7",
    "show": "tvinsider",
    "kind": "episode",
@@ -7620,8 +7672,8 @@
    "duration": 1213,
    "description": "Notre Dame swept the Eternal City Tip-Off in Rome to open the 2026-27 season: the Irish men erased a 10-point second-half deficit and beat Villanova 74-72 on Logan Duncomb's first career 3-pointer in the final 68 seconds, and Hannah Hidalgo hung 32 points, seven rebounds and eight assists on the Wildcats as the No. 13 Notre Dame women rolled 99-75. Leah Macy added 27 points and 14 rebounds in her Irish debut.\n The men's comeback and the possession game that decided it · Hidalgo's statement night and Macy's debut · What one day in Rome does to the rankings and bracket picture · Monday's 183-game opening day: South Carolina-Maryland in Paris, Florida-Miami, and the Vegas doubleheader\n Part of…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123691/47123691-1793810031202-fcb91e0339a59.jpg",
-   "url": "https://open.spotify.com/episode/7BznQoAu6HN9zFa1sfeCnX",
-   "spotify_url": "https://open.spotify.com/episode/7BznQoAu6HN9zFa1sfeCnX",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2030/episodes/Rome-Sweep-Notre-Dame-Men-Stun-Villanova-Late-and-Hidalgo-Drops-32-in-a-99-75-Rout--Sunday--November-1--2026-e3riqba",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11979a24c/podcast/play/128591658/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-2%2F06e893f3-fd71-1ffd-87dc-d4343423e0db.m4a",
    "number": null
   },
@@ -8015,6 +8067,20 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2083/episodes/Saturday--October-31--2026-e3rfsem",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119606d2c/podcast/play/128495510/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2Fe8039ed4-890d-c4f7-2b51-b96c4e59246a.m4a",
+   "number": null
+  },
+  {
+   "id": "cbbdaily:8fcaf0c0 6883 462d abc7 8c81f44a2cc7",
+   "show": "cbbdaily",
+   "kind": "episode",
+   "title": "Episode 0: What Bracketology Is (and Isn't)",
+   "date": "2026-10-31T12:57:00Z",
+   "duration": 541,
+   "description": "Episode 0 tells you what Bracketology is before the weekly wraps begin: the Curious and Creative Network's national college basketball show, one weekly wrap of men's and women's college basketball together in one show, in proportion to the stories. Synthesis first, sourced throughout, and always closing with the week ahead.\n What it is not: a scoreboard rundown, a single-team show, college football, a betting or bracket-picks show, or a rumor mill. Developing stories are labeled developing, and everything traces to a named source listed in every episode description.\n Timestamps:\n (00:00) Welcome to Bracketology: Episode 0\n (01:05) The show's history and its core idea\n (04:03) How each…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123691/47123691-1796651795746-969f1e7cae1c18.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2030/episodes/Episode-0-What-Bracketology-Is-and-Isnt-e3to126",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/11979a24c/podcast/play/130859526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fc6010ca4-028e-95da-29f0-c6008d45f7a4.m4a",
    "number": null
   },
   {
@@ -13174,7 +13240,7 @@
    "feed": "https://anchor.fm/s/11714b104/podcast/rss",
    "spotify_name": "God is Brazilian",
    "full_catalog": true,
-   "episodes": 48,
+   "episodes": 50,
    "spotify_matches": 1
   },
   "harlem": {
@@ -13198,7 +13264,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 32,
+   "episodes": 33,
    "spotify_matches": 1
   },
   "morningread": {
@@ -13246,7 +13312,7 @@
    "feed": "https://anchor.fm/s/11974f1e8/podcast/rss",
    "spotify_name": "The Columbia Read",
    "full_catalog": true,
-   "episodes": 13,
+   "episodes": 14,
    "spotify_matches": 1
   },
   "airead": {
@@ -13254,7 +13320,7 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 34,
+   "episodes": 35,
    "spotify_matches": 1
   },
   "optionsdesk": {
@@ -13278,7 +13344,7 @@
    "feed": "https://anchor.fm/s/1195dc2c0/podcast/rss",
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
-   "episodes": 13,
+   "episodes": 14,
    "spotify_matches": 1
   },
   "tvinsider": {
@@ -13310,7 +13376,7 @@
    "feed": "https://anchor.fm/s/1198cbdb4/podcast/rss",
    "spotify_name": "The Waiver Wire",
    "full_catalog": true,
-   "episodes": 18,
+   "episodes": 19,
    "spotify_matches": 1
   },
   "celticsdaily": {
@@ -13342,7 +13408,7 @@
    "feed": "https://anchor.fm/s/11979a24c/podcast/rss",
    "spotify_name": "Bracketology",
    "full_catalog": true,
-   "episodes": 2,
+   "episodes": 4,
    "spotify_matches": 1
   },
   "gamecocksdaily": {
@@ -13354,10 +13420,10 @@
    "spotify_matches": 1
   },
   "gamecockshoops": {
-   "ok": true,
+   "ok": false,
    "feed": "https://anchor.fm/s/11979a058/podcast/rss",
    "spotify_name": null,
-   "full_catalog": true,
+   "full_catalog": false,
    "episodes": 3,
    "spotify_matches": 0
   },
