@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:21:46Z",
+ "generated_at": "2026-12-08T13:29:36Z",
  "shows": [
   {
    "key": "ccpod",
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-07T10:39:19Z",
-   "count": 43
+   "latest": "2026-12-08T10:47:32Z",
+   "count": 44
   },
   {
    "key": "ladaily",
@@ -366,8 +366,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
-   "latest": "2026-12-06T10:51:11Z",
-   "count": 38
+   "latest": "2026-12-08T10:41:47Z",
+   "count": 40
   },
   {
    "key": "marketread",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-12-02T13:06:00Z",
    "count": 3
   },
@@ -974,6 +974,48 @@
  ],
  "episodes": [
   {
+   "id": "morningread:0b8bdcf1 d79b 4b75 bafa 3a4311003d45",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Tuesday, December 8, 2026",
+   "date": "2026-12-08T10:47:32Z",
+   "duration": 1278,
+   "description": "Four days before federal funding runs out, the House readies a bare-bones stopgap through March while the Senate pursues a sweeping mega-bill, and the administration threatens to pull support from Ukraine if Congress fails. Plus: the Federal Reserve opens its final meeting of the year with a quarter-point hike all but certain; Tesla and SpaceX call off the largest merger ever attempted; Wall Street falls for a second day, led by the AI trade and the Musk companies; Nvidia drops another six percent ahead of tomorrow's filing; the Siloam Springs tornado survey is in and the governor visits today; Seattle runs over Dallas on Monday night; and the Kennedy Center redesign is, officially, just a…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796726788030-69000347a3f788.jpg",
+   "url": "https://open.spotify.com/episode/1YzOc9Rh5PFKvovuV1Pxf8",
+   "spotify_url": "https://open.spotify.com/episode/1YzOc9Rh5PFKvovuV1Pxf8",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/130929658/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2Fa139e565-0a5d-499a-0705-1ffbe2c73b26.m4a",
+   "number": null
+  },
+  {
+   "id": "globalread:45bbe4d0 fca6 4798 afba 2c82c1701b2f",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "Pakistan Strikes Afghanistan After Reko Diq Attack | Tuesday, December 8, 2026",
+   "date": "2026-12-08T10:41:47Z",
+   "duration": 997,
+   "description": "Pakistan bombs a security outpost inside Afghanistan after the Reko Diq mine attack, and Kabul has yet to answer. In Israel, Eisenkot starts the seven-day clock to a Knesset confidence vote. Ebola deaths hit their highest weekly toll since September, oil falls for a fourth straight day even as tankers burn in Hormuz, Zelenskiy takes his shelter appeal to Finland, the AfD's candidate fails his first ballot in Saxony-Anhalt, a warm winter empties ski slopes in Korea and Japan, the World Bank halves Myanmar's growth forecast, and Kyiv lights its Christmas tree on its own generator.\n Timestamps:\n (00:13) Welcome — Tuesday, December 8\n (01:08) Pakistan strikes Afghanistan after Reko Diq attack\n…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796726491829-427036321056d8.jpg",
+   "url": "https://open.spotify.com/episode/0i172Wgz4Mez1hU6CC8MFG",
+   "spotify_url": "https://open.spotify.com/episode/0i172Wgz4Mez1hU6CC8MFG",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/130929370/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F502ea4cd-d87b-e982-7f85-fd3d65b5468e.m4a",
+   "number": null
+  },
+  {
+   "id": "globalread:e8907c2b b898 4134 85ff 235d29b6c8b8",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "Houthi Drone Strikes Riyadh's Faisaliah Tower | Monday, December 7, 2026",
+   "date": "2026-12-08T10:17:26Z",
+   "duration": 802,
+   "description": "A Houthi drone strikes Riyadh's Faisaliah Tower, the fifth tower hit in the Saudi capital since November. In Israel, Gadi Eisenkot tells President Herzog he has formed a government, hours before his deadline. The Gambia gives Adama Barrow a third term, Nigeria's Plateau State counts eighty dead, Ebola workers are killed in Congo, a two-tonne car bomb halts the Reko Diq mine, power returns to Zaporizhzhia, Brazil's court opens the door to a shorter Bolsonaro sentence, and Manchester City's 958-page ruling is published.\n Timestamps:\n (00:13) Welcome — Monday, December 7\n (00:50) Houthi drone strikes Riyadh's Faisaliah Tower\n (02:17) Eisenkot forms a government in Israel\n (03:43) Barrow wins a…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796725016632-2b51262277aa7.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Houthi-Drone-Strikes-Riyadhs-Faisaliah-Tower--Monday--December-7--2026-e3tq3l0",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/130927712/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F93deb4fb-638d-cfcb-e359-ff80b6d90011.m4a",
+   "number": null
+  },
+  {
    "id": "dominatedconvo:0a14beb8 b3dc 4af3 9cf1 4999e4c483df",
    "show": "dominatedconvo",
    "kind": "episode",
@@ -1038,8 +1080,8 @@
    "duration": 856,
    "description": "Bitcoin bounces to about $47,500 after a 23 percent weekly drop, but spot bitcoin ETFs lost $1.799 billion last week — the second-largest weekly withdrawal on record; China's police find training-data problems at more than 60 percent of inspected AI firms; Britain's business secretary rejects a new AI law and mandatory model testing; CoreWeave borrows $4.3 billion against its GPUs; a cyberattack takes an 83-million-customer insurer offline; Europe says nearly one in three Meta ads points to a scam; and NeurIPS opens with its own chairs saying peer review must fundamentally change.\n (00:00) Welcome and the day's theme\n(00:52) Bitcoin bounces, but the money is still leaving\n(02:36) China's…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796646479427-00224a961f6c9.jpg",
-   "url": "https://open.spotify.com/episode/5drtSnZNE6hOPdxp0PD6cR",
-   "spotify_url": "https://open.spotify.com/episode/5drtSnZNE6hOPdxp0PD6cR",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Monday--December-7--2026-e3tnrs3",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/130854211/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Ffcfa9a13-7aa1-26e1-616f-48490a07bb59.m4a",
    "number": null
   },
@@ -1066,8 +1108,8 @@
    "duration": 1220,
    "description": "In her final week in office, Mayor Karen Bass is honored at a Leimert Park sendoff and says she does not plan to run again; Bass and Mayor-elect Nithya Raman jointly ask Washington for $1.98 billion in Olympic security money while California's delegation seeks $1.54 billion for Olympic transit; an LAFD arson investigator is arrested and placed on leave; Huntington Park City Manager Ricardo Reyes is due in court today; the County Board reorganizes tomorrow; Malibu's beaches stay closed with new water testing today; Santa Ana winds build through Wednesday; and a sea turtle nests in Torrance for the first time in county history.\n Plus the expanded Out and About segment: Isaiah Rashad and…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796640074337-56ac21f4446bb8.jpg",
-   "url": "https://open.spotify.com/episode/2HSzYLt37mu0cnfzaJYWw8",
-   "spotify_url": "https://open.spotify.com/episode/2HSzYLt37mu0cnfzaJYWw8",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Monday--December-7--2026-e3tnmjl",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/130848821/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F00f873f2-c940-875d-6e37-7bf995df4f0a.m4a",
    "number": null
   },
@@ -1080,8 +1122,8 @@
    "duration": 1279,
    "description": "An EF3 tornado tore through Siloam Springs, Arkansas, overnight, injuring dozens and damaging or destroying more than two hundred buildings, with no deaths reported. Plus: Central Command says the F-16 near Hormuz was brought down by incorrect targeting from another American aircraft; the shutdown clock reaches the day the funding text was due; the final College Football Playoff field is set, with Indiana on the road; the Federal Reserve decides this week, then inflation answers; Nvidia's delayed filing and its chief executive's closed-door hearing land a day apart; Sunday football belongs to the underdogs; and the nation marks eighty-five years since Pearl Harbor.\n Timestamps\n0:14 The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796639911354-5c92b8e8c7034.jpg",
-   "url": "https://open.spotify.com/episode/3shSrt48fcCeWem9lQ6paB",
-   "spotify_url": "https://open.spotify.com/episode/3shSrt48fcCeWem9lQ6paB",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Monday--December-7--2026-e3tnmf4",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/130848676/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F67b7a54c-94c3-1a96-0e22-9e0c11f6c200.m4a",
    "number": null
   },
@@ -1094,8 +1136,8 @@
    "duration": 1155,
    "description": "New England stops Josh Allen twice at the 1-yard line to beat Buffalo 26-24 and sweep the Bills, behind Tommy DeVito's 265 yards and two touchdowns and Andy Borregales' four field goals. Plus: Brock Purdy throws four touchdowns as San Francisco reaches 11-1, Justin Jefferson goes for 219 yards, Kedon Slovis leads Arizona's 39-38 comeback in his first start, and Chris Boswell's walk-off kick gives Pittsburgh first place in the AFC North.\n Scores: Patriots 26, Bills 24 | Steelers 13, Texans 10 | 49ers 33, Giants 23 | Bears 27, Jaguars 9 | Broncos 41, Dolphins 10 | Cardinals 39, Eagles 38 | Vikings 30, Panthers 17 | Browns 27, Bengals 10 | Packers 33, Saints 20 | Lions 20, Falcons 12 |…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1796620251857-d281dd24c3318.jpg",
-   "url": "https://open.spotify.com/episode/1wb17KxPstl2mQb1pxBPbD",
-   "spotify_url": "https://open.spotify.com/episode/1wb17KxPstl2mQb1pxBPbD",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Patriots-Stun-the-Bills-at-the-Goal-Line-New-England-Sweeps-Buffalo--Sunday--December-6--2026-e3tn82n",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c5024/podcast/play/130833943/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe7abafc7-6487-cbb3-0960-95c3c7c840b2.m4a",
    "number": null
   },
@@ -1108,8 +1150,8 @@
    "duration": 1091,
    "description": "Franz Wagner scored 37 points — 21 in the fourth quarter — as Orlando won its fourth straight, all on the road, 118-105 in Cleveland, and Anthony Davis had 37 points and a season-high 16 rebounds as Washington beat the defending champion Knicks 115-112 at Madison Square Garden, giving interim coach Adam Caporn his first win and handing New York its fifth straight loss. The Lakers edged the Thunder 117-113 in Oklahoma City on Walker Kessler's layup with 29 seconds left.\n Scores: Houston 121, Phoenix 110 · Utah 136, Milwaukee 109 · Orlando 118, Cleveland 105 · Washington 115, New York 112 · Minnesota 105, LA Clippers 104 · Los Angeles Lakers 117, Oklahoma City 113 · Denver 115, Sacramento…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796619645593-1ff5f423153748.jpg",
-   "url": "https://open.spotify.com/episode/2VahLIi5bzP8QsACyfsaw6",
-   "spotify_url": "https://open.spotify.com/episode/2VahLIi5bzP8QsACyfsaw6",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Wagners-37-Leads-Orlando-in-Cleveland--and-Daviss-37-Stuns-the-Knicks--Sunday--December-6--2026-e3tn7mh",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/130833553/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F2795a497-c5aa-d78c-69f9-ced7884c775c.m4a",
    "number": null
   },
@@ -1178,8 +1220,8 @@
    "duration": 755,
    "description": "At the Reagan National Defense Forum on Saturday, Defense Secretary Pete Hegseth told Congress the Pentagon needs \"a bare minimum\" of $1.5 trillion for fiscal 2027, up from the $901 billion approved for 2026, to refill the munitions, drone, and interceptor stocks drained by the war in Iran, even as Ukraine has waited since August for his sign-off on 60 Patriot interceptors. Back in Washington, Republicans and Democrats spent the weekend negotiating whether the price of keeping the government open past Friday, December 11 is the first statutory limit on that war: fencing Iran funding to defensive weapons in exchange for tens of billions more for the Pentagon. Also today: Mike Waltz is named…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796561219158-26f91ed0cf0938.jpg",
-   "url": "https://open.spotify.com/episode/7E5n81EbUXPNM0uWwMV0Gl",
-   "spotify_url": "https://open.spotify.com/episode/7E5n81EbUXPNM0uWwMV0Gl",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Sunday--December-6--2026-e3tlo5k",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/130784884/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F97f3ba7a-ccbe-8eff-b4c0-3b3a0e0abb04.m4a",
    "number": null
   },
@@ -1206,8 +1248,8 @@
    "duration": 855,
    "description": "Friday's washout left the week essentially flat: the S&P 500 fell 1.47% to 7,297.07, the Nasdaq dropped 2.37%, and the Dow lost 0.77%, with the Federal Reserve backed into a tight corner ahead of its December 8-9 meeting. Tonight at 9 p.m. Eastern, 23/5 round-the-clock trading launches across five exchanges. Nvidia filed a late 10-Q notice after its auditors found material weaknesses in its financial controls (developing). November payrolls fell by 6,000 against roughly 90,000 expected. OpenAI's revenue ran flat near $50 billion annualized while Anthropic hit a record close. Options price a 10.8% move for Broadcom into Wednesday's earnings. Oil slipped and gold rose, and government funding…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796558040616-c400a1b710383.jpg",
-   "url": "https://open.spotify.com/episode/1SIDvdLfznlqBR4Oh26so1",
-   "spotify_url": "https://open.spotify.com/episode/1SIDvdLfznlqBR4Oh26so1",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Sunday--December-6--2026-e3tllp7",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/130782439/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F5e0994d1-899a-fb85-5fb2-a47c1dc2fa0f.m4a",
    "number": null
   },
@@ -1234,8 +1276,8 @@
    "duration": 1163,
    "description": "Israel leads the day: Gadi Eisenkot faces a Sunday-night deadline to build a coalition that could end the Netanyahu era, and Israel says it has killed Hamas's military chief in Gaza. Then Ukraine's toll rises to twelve as the CIA chief says no peace deal is likely until spring; the Reko Diq siege in Balochistan ends with eight hostages and all seven attackers dead; Papua's unrest reaches 62 dead; Admiral Paparo calls China's orbital weapon test brazen; Gambia counts its votes; Australia's teen social-media ban passes 1.5 million accounts; and Gaia delivers a two-billion-star map of the galaxy.\n Timestamps:\n (00:00) Eisenkot's Midnight Deadline in Israel\n (03:37) Hamas Military Chief Killed…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796554240235-626c12fb5e273.jpg",
-   "url": "https://open.spotify.com/episode/4IGGnaBVE6Iodhr8NUlrux",
-   "spotify_url": "https://open.spotify.com/episode/4IGGnaBVE6Iodhr8NUlrux",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Eisenkots-Deadline-to-End-the-Netanyahu-Era--Sunday--December-6--2026-e3tlj9e",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/130779886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F4383e8b2-6c2e-e0ef-f081-b5b482902bba.m4a",
    "number": null
   },
@@ -1584,8 +1626,8 @@
    "duration": 1116,
    "description": "New York records the fewest shootings, shooting victims and murders in its recorded history through eleven months of 2026 — 584 shooting incidents, 706 victims, 253 murders, major crime down 6.2% — with transit crime the one number rising; the Council bans Class 3 e-bikes in a six-bill package with a trade-in program; Albany weighs a new Senate leader after Andrea Stewart-Cousins' sudden death, with Brooklyn's Zellnor Myrie a contender and a December 10 memorial set; Mamdani unveils Open for Production, a $3 million fund for New York filmmakers; City Hall rejects Airbnb's comeback push; a third teenager is charged in the Thanksgiving Eve subway attack; Restler's bills would shrink shelters…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1796384449564-7ba6aef504d198.jpg",
-   "url": "https://open.spotify.com/episode/2YamTf0LxvTpboddeSl1dI",
-   "spotify_url": "https://open.spotify.com/episode/2YamTf0LxvTpboddeSl1dI",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Friday--December-4--2026-e3ti51d",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/130666989/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2Fd7fa74b1-ba20-3cb6-8c99-69fead1ca9bc.m4a",
    "number": null
   },
@@ -4675,7 +4717,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -6893,34 +6935,6 @@
    "number": null
   },
   {
-   "id": "globalread:c073e03e dbc9 49fb be05 fb8d66fb8371",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Friday, November 6, 2026 — AM Edition",
-   "date": "2026-11-06T17:07:03Z",
-   "duration": 1354,
-   "description": "This is the morning AM edition of The Global Read for Friday, November 6, 2026. Wall Street's worst day in nineteen months spreads to Asia as the AI selloff goes global; oil rebounds for a second day while Hormuz flows run below sixty percent of capacity; Paraguay's Senate trial of President Pena opens as the first Ueno depositors are paid; South Africa's count reaches seventy-two percent with the ANC near thirty-two; fire is reported at Russia's Afipsky refinery ahead of the Abu Dhabi talks; Africa CDC warns Congo's Ebola response is losing the tracing race; net-zero pledges hold steady as COP31 host Turkey unveils a five hundred billion dollar energy plan; and France's prime minister…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1793984798811-6a33cc9c7d163.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Friday--November-6--2026--AM-Edition-e3rtdg3",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/128938947/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F47ce02d9-cf26-d78f-4077-c4e80584cf01.m4a",
-   "number": null
-  },
-  {
-   "id": "morningread:0b4c668f 84f5 4e27 a4c5 47b62d553b45",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Friday, November 6, 2026",
-   "date": "2026-11-06T17:06:46Z",
-   "duration": 1350,
-   "description": "Three days after losing Congress, President Trump draws the first lines of divided government — tariffs stay, the veto is ready, and money is the one subject he will discuss — as Wall Street steadies after its worst day in nineteen months and the October jobs report decides whether Thursday's rout was a verdict or a panic. Plus: Mississippi's Senate lead grows while Alaska waits; the lame-duck Congress gets a December 11th deadline; Brent crude pushes back toward a hundred dollars on Hormuz tanker fires; the leadership races take shape; and Airbnb and Live Nation buck the selloff.\n In today's brief:\n • The President Draws His Lines: Tariffs Stay, the Veto Is Ready —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1793984699054-763deb899eb4d.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Friday--November-6--2026-e3rtdbi",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/128938802/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2Fdaf28277-260e-6959-26f8-918bbf138f03.m4a",
-   "number": null
-  },
-  {
    "id": "riff:e885706b cc40 4cab b8d0 ea4e10c36f03",
    "show": "riff",
    "kind": "episode",
@@ -7044,20 +7058,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Bucks-109-102-George-and-White-Close-It-After-the-Lead-Vanishes--Boston-Is-6-2--Thursday--November-5--2026-e3rs878",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/128900776/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2Ff78029f5-d1a9-82cd-f3f7-dfeb1f28912f.m4a",
-   "number": null
-  },
-  {
-   "id": "globalread:0864b1cf f673 4932 8020 7e16d2b23159",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Thursday, November 5, 2026 — AM Edition",
-   "date": "2026-11-06T04:31:29Z",
-   "duration": 972,
-   "description": "A tanker has been struck by two projectiles in the Gulf north of Qatar, with the crew's fate still unknown — the latest attack on shipping in waters where diplomacy has not yet stopped the shooting, even as oil prices fall for a fourth straight day.\n Hormuz and the Gulf: a tanker was struck by two unidentified projectiles about fifty nautical miles north of Qatar; the crew's status is unclear. Brent fell for a fourth straight day, to $93.82. Reuters \n Israel: United Torah Judaism withheld its endorsement from any candidate, and Gadi Eisenkot moved to 56 recommendations against 46 for Netanyahu. DevDiscourse \n China blocks the deal: Beijing stopped SoftBank's $5.4 billion purchase of ABB…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1793996820019-864902cded345.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Thursday--November-5--2026--AM-Edition-e3rs84a",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/128900682/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F0230b5e8-5b5a-d368-6ed9-4b195dd226f6.m4a",
    "number": null
   },
   {
@@ -13272,7 +13272,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 43,
+   "episodes": 44,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -13281,14 +13281,14 @@
    "spotify_name": "The LA Daily",
    "full_catalog": true,
    "episodes": 41,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 38,
+   "episodes": 40,
    "spotify_matches": 1
   },
   "marketread": {
@@ -13297,7 +13297,7 @@
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
    "episodes": 35,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "nyread": {
    "ok": true,
@@ -13305,7 +13305,7 @@
    "spotify_name": "The New York Read",
    "full_catalog": true,
    "episodes": 18,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "columbiaread": {
    "ok": true,
@@ -13321,7 +13321,7 @@
    "spotify_name": "The Tech Read",
    "full_catalog": true,
    "episodes": 35,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "optionsdesk": {
    "ok": false,
@@ -13361,7 +13361,7 @@
    "spotify_name": "The Fast Break",
    "full_catalog": true,
    "episodes": 35,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "blitz": {
    "ok": true,
@@ -13369,7 +13369,7 @@
    "spotify_name": "The Blitz",
    "full_catalog": true,
    "episodes": 20,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "waiverwire": {
    "ok": true,
@@ -13433,7 +13433,7 @@
    "spotify_name": "The Political Read",
    "full_catalog": true,
    "episodes": 30,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cutandsew": {
    "ok": true,
