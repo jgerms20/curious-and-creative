@@ -98,11 +98,43 @@
    "featured": true
   },
   {
+   "id": "fashion-tunnel-shades",
+   "set": "Fashion",
+   "alt": "A woman in tinted sunglasses and a croc-embossed jacket leans against a graffiti tunnel wall.",
+   "src": "assets/photos/fashion-tunnel-shades.jpg",
+   "thumb": "assets/photos/fashion-tunnel-shades-sm.jpg",
+   "featured": false
+  },
+  {
    "id": "portraits-jmg_1763",
    "set": "Portraits",
    "alt": "Two people stand in red and blue light against a wall covered in newspaper pages.",
    "src": "assets/photos/portraits-jmg_1763.jpg",
    "thumb": "assets/photos/portraits-jmg_1763-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "portraits-artist-canvas-floor",
+   "set": "Portraits",
+   "alt": "An artist laughs, sitting on a painted canvas spread across the floor beneath his paintings.",
+   "src": "assets/photos/portraits-artist-canvas-floor.jpg",
+   "thumb": "assets/photos/portraits-artist-canvas-floor-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "portraits-railway-dusk",
+   "set": "Portraits",
+   "alt": "A man in a beanie and gray hoodie stands on railway tracks beneath an overpass at dusk.",
+   "src": "assets/photos/portraits-railway-dusk.jpg",
+   "thumb": "assets/photos/portraits-railway-dusk-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "events-white-dress-guest",
+   "set": "Events & Live",
+   "alt": "A guest in a white off-the-shoulder dress smiles at an evening event.",
+   "src": "assets/photos/events-white-dress-guest.jpg",
+   "thumb": "assets/photos/events-white-dress-guest-sm.jpg",
    "featured": false
   },
   {
@@ -114,11 +146,115 @@
    "featured": false
   },
   {
+   "id": "portraits-jmg_8386",
+   "set": "Portraits",
+   "alt": "Portrait of a woman in warm window light beside a chrome pole.",
+   "src": "assets/photos/portraits-jmg_8386.jpg",
+   "thumb": "assets/photos/portraits-jmg_8386-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "fashion-jmg_8986",
+   "set": "Fashion",
+   "alt": "A couple in dark clothing stands close together before a graffiti-covered wall.",
+   "src": "assets/photos/fashion-jmg_8986.jpg",
+   "thumb": "assets/photos/fashion-jmg_8986-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "portraits-flowers-and-paintings",
+   "set": "Portraits",
+   "alt": "A woman in a patterned shirt stands in front of paintings and a vase of flowers.",
+   "src": "assets/photos/portraits-flowers-and-paintings.jpg",
+   "thumb": "assets/photos/portraits-flowers-and-paintings-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "portraits-cabana-laugh",
+   "set": "Portraits",
+   "alt": "A woman laughs on a cabana daybed beside a resort pool and beach.",
+   "src": "assets/photos/portraits-cabana-laugh.jpg",
+   "thumb": "assets/photos/portraits-cabana-laugh-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "portraits-artist-jacket-wall",
+   "set": "Portraits",
+   "alt": "An artist lies on a painted canvas beneath a wall of hanging denim jackets and knitwear.",
+   "src": "assets/photos/portraits-artist-jacket-wall.jpg",
+   "thumb": "assets/photos/portraits-artist-jacket-wall-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "fashion-pole-duo",
+   "set": "Fashion",
+   "alt": "Two dancers pose back to back around a dance pole in a studio.",
+   "src": "assets/photos/fashion-pole-duo.jpg",
+   "thumb": "assets/photos/fashion-pole-duo-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "fashion-lace-green-backdrop",
+   "set": "Fashion",
+   "alt": "Fashion frame of a lace top, ruffled black skirt and cream leg warmers against a green backdrop.",
+   "src": "assets/photos/fashion-lace-green-backdrop.jpg",
+   "thumb": "assets/photos/fashion-lace-green-backdrop-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "fashion-puffer-amber",
+   "set": "Fashion",
+   "alt": "A man in an oversized black puffer stands in amber light beside a window.",
+   "src": "assets/photos/fashion-puffer-amber.jpg",
+   "thumb": "assets/photos/fashion-puffer-amber-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "fashion-black-tee-studio",
+   "set": "Fashion",
+   "alt": "A model in a black top leans back against a dark studio wall, one hand in her hair.",
+   "src": "assets/photos/fashion-black-tee-studio.jpg",
+   "thumb": "assets/photos/fashion-black-tee-studio-sm.jpg",
+   "featured": false
+  },
+  {
    "id": "fashion-jmg_4379",
    "set": "Fashion",
    "alt": "Fashion portrait of a woman with copper hair seated against a rough concrete wall.",
    "src": "assets/photos/fashion-jmg_4379.jpg",
    "thumb": "assets/photos/fashion-jmg_4379-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "fashion-magenta-studio",
+   "set": "Fashion",
+   "alt": "A woman in a sheer dress sits on the floor in saturated magenta light.",
+   "src": "assets/photos/fashion-magenta-studio.jpg",
+   "thumb": "assets/photos/fashion-magenta-studio-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "events-culinary-crew-bts",
+   "set": "Events & Live",
+   "alt": "A crew laughs on a food shoot as one member spritzes the chef under a large softbox while another runs camera.",
+   "src": "assets/photos/events-culinary-crew-bts.jpg",
+   "thumb": "assets/photos/events-culinary-crew-bts-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "events-saxophone-newsprint",
+   "set": "Events & Live",
+   "alt": "A saxophonist plays in a pool of warm light against a wall papered in newsprint, washed in blue.",
+   "src": "assets/photos/events-saxophone-newsprint.jpg",
+   "thumb": "assets/photos/events-saxophone-newsprint-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "events-studio-bts-review",
+   "set": "Events & Live",
+   "alt": "Black-and-white frame of a photographer showing a model the back of the camera on set.",
+   "src": "assets/photos/events-studio-bts-review.jpg",
+   "thumb": "assets/photos/events-studio-bts-review-sm.jpg",
    "featured": false
   },
   {
@@ -143,62 +279,6 @@
    "alt": "Hands finish a row of carefully plated dishes at an event.",
    "src": "assets/photos/events-jmg_7787.jpg",
    "thumb": "assets/photos/events-jmg_7787-sm.jpg",
-   "featured": false
-  },
-  {
-   "id": "travel-jmg_7419",
-   "set": "Travel",
-   "alt": "Two visitors share a quiet conversation inside an art museum.",
-   "src": "assets/photos/travel-jmg_7419.jpg",
-   "thumb": "assets/photos/travel-jmg_7419-sm.jpg",
-   "featured": false
-  },
-  {
-   "id": "landscape-jmg_6799",
-   "set": "Landscapes",
-   "alt": "A lone walker crosses a mountain overlook as sunlight breaks through cloud.",
-   "src": "assets/photos/landscape-jmg_6799.jpg",
-   "thumb": "assets/photos/landscape-jmg_6799-sm.jpg",
-   "featured": false
-  },
-  {
-   "id": "shop-rio-fog-islands-moon",
-   "set": "Rio de Janeiro",
-   "alt": "A full moon rises over fog-shrouded islands in Guanabara Bay, Rio de Janeiro.",
-   "src": "assets/photos/shop-rio-fog-islands-moon.jpg",
-   "thumb": "assets/photos/shop-rio-fog-islands-moon-sm.jpg",
-   "featured": false
-  },
-  {
-   "id": "shop-rio-two-brothers",
-   "set": "Rio de Janeiro",
-   "alt": "The peak of Dois Irmãos rises over a lagoon and the Rio de Janeiro skyline at dusk.",
-   "src": "assets/photos/shop-rio-two-brothers.jpg",
-   "thumb": "assets/photos/shop-rio-two-brothers-sm.jpg",
-   "featured": false
-  },
-  {
-   "id": "portraits-jmg_8386",
-   "set": "Portraits",
-   "alt": "Portrait of a woman in warm window light beside a chrome pole.",
-   "src": "assets/photos/portraits-jmg_8386.jpg",
-   "thumb": "assets/photos/portraits-jmg_8386-sm.jpg",
-   "featured": false
-  },
-  {
-   "id": "fashion-jmg_3641",
-   "set": "Fashion",
-   "alt": "Fashion portrait of a model seated in a patterned green look and white trousers.",
-   "src": "assets/photos/fashion-jmg_3641.jpg",
-   "thumb": "assets/photos/fashion-jmg_3641-sm.jpg",
-   "featured": false
-  },
-  {
-   "id": "fashion-jmg_8986",
-   "set": "Fashion",
-   "alt": "A couple in dark clothing stands close together before a graffiti-covered wall.",
-   "src": "assets/photos/fashion-jmg_8986.jpg",
-   "thumb": "assets/photos/fashion-jmg_8986-sm.jpg",
    "featured": false
   },
   {
@@ -234,11 +314,51 @@
    "featured": false
   },
   {
-   "id": "landscape-jmg_5693",
+   "id": "events-balloon-festival-colors",
+   "set": "Events & Live",
+   "alt": "Brightly patterned hot-air balloons inflate side by side at a balloon festival.",
+   "src": "assets/photos/events-balloon-festival-colors.jpg",
+   "thumb": "assets/photos/events-balloon-festival-colors-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "events-studio-bts-silhouettes",
+   "set": "Events & Live",
+   "alt": "Behind the scenes in black and white: crew silhouettes frame a photographer and model at the window.",
+   "src": "assets/photos/events-studio-bts-silhouettes.jpg",
+   "thumb": "assets/photos/events-studio-bts-silhouettes-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "travel-jmg_7419",
+   "set": "Travel",
+   "alt": "Two visitors share a quiet conversation inside an art museum.",
+   "src": "assets/photos/travel-jmg_7419.jpg",
+   "thumb": "assets/photos/travel-jmg_7419-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "travel-rooftop-pool-skyline",
+   "set": "Travel",
+   "alt": "Palm trees line a rooftop pool that looks out over a downtown skyline and a lift bridge.",
+   "src": "assets/photos/travel-rooftop-pool-skyline.jpg",
+   "thumb": "assets/photos/travel-rooftop-pool-skyline-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "travel-cn-tower",
+   "set": "Travel",
+   "alt": "Toronto's CN Tower rises into cloud above a glass rooftop.",
+   "src": "assets/photos/travel-cn-tower.jpg",
+   "thumb": "assets/photos/travel-cn-tower-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "landscape-jmg_6799",
    "set": "Landscapes",
-   "alt": "Mist moves through a pine forest and mountain valley.",
-   "src": "assets/photos/landscape-jmg_5693.jpg",
-   "thumb": "assets/photos/landscape-jmg_5693-sm.jpg",
+   "alt": "A lone walker crosses a mountain overlook as sunlight breaks through cloud.",
+   "src": "assets/photos/landscape-jmg_6799.jpg",
+   "thumb": "assets/photos/landscape-jmg_6799-sm.jpg",
    "featured": false
   },
   {
@@ -295,6 +415,86 @@
    "alt": "Two rock formations rise from bright blue water along the coast.",
    "src": "assets/photos/landscape-jmg_5559.jpg",
    "thumb": "assets/photos/landscape-jmg_5559-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "travel-blue-hour-gas-station",
+   "set": "Travel",
+   "alt": "A gas station canopy glows at blue hour beside a parked white minivan.",
+   "src": "assets/photos/travel-blue-hour-gas-station.jpg",
+   "thumb": "assets/photos/travel-blue-hour-gas-station-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "landscape-coastal-hills-mono",
+   "set": "Landscapes",
+   "alt": "Black-and-white view of green hills and a coastal town under low cloud.",
+   "src": "assets/photos/landscape-coastal-hills-mono.jpg",
+   "thumb": "assets/photos/landscape-coastal-hills-mono-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "landscape-red-sun-skyline",
+   "set": "Landscapes",
+   "alt": "A red sun sinks into haze above a city skyline and palm trees.",
+   "src": "assets/photos/landscape-red-sun-skyline.jpg",
+   "thumb": "assets/photos/landscape-red-sun-skyline-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "landscape-pier-steps",
+   "set": "Landscapes",
+   "alt": "Concrete steps lead out to a gated pier under a bright blue sky.",
+   "src": "assets/photos/landscape-pier-steps.jpg",
+   "thumb": "assets/photos/landscape-pier-steps-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "landscape-forest-ridges",
+   "set": "Landscapes",
+   "alt": "Forested mountain ridges fold toward a distant peak under a clear sky.",
+   "src": "assets/photos/landscape-forest-ridges.jpg",
+   "thumb": "assets/photos/landscape-forest-ridges-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "shop-rio-fog-islands-moon",
+   "set": "Rio de Janeiro",
+   "alt": "A full moon rises over fog-shrouded islands in Guanabara Bay, Rio de Janeiro.",
+   "src": "assets/photos/shop-rio-fog-islands-moon.jpg",
+   "thumb": "assets/photos/shop-rio-fog-islands-moon-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "shop-rio-two-brothers",
+   "set": "Rio de Janeiro",
+   "alt": "The peak of Dois Irmãos rises over a lagoon and the Rio de Janeiro skyline at dusk.",
+   "src": "assets/photos/shop-rio-two-brothers.jpg",
+   "thumb": "assets/photos/shop-rio-two-brothers-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "fashion-jmg_3641",
+   "set": "Fashion",
+   "alt": "Fashion portrait of a model seated in a patterned green look and white trousers.",
+   "src": "assets/photos/fashion-jmg_3641.jpg",
+   "thumb": "assets/photos/fashion-jmg_3641-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "events-restaurant-pass",
+   "set": "Events & Live",
+   "alt": "Brass lamps hang over the open kitchen of a restaurant, with a leather banquette and wine on ice in front.",
+   "src": "assets/photos/events-restaurant-pass.jpg",
+   "thumb": "assets/photos/events-restaurant-pass-sm.jpg",
+   "featured": false
+  },
+  {
+   "id": "landscape-jmg_5693",
+   "set": "Landscapes",
+   "alt": "Mist moves through a pine forest and mountain valley.",
+   "src": "assets/photos/landscape-jmg_5693.jpg",
+   "thumb": "assets/photos/landscape-jmg_5693-sm.jpg",
    "featured": false
   }
  ]
