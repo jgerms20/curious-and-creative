@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-09T12:59:18Z",
+ "generated_at": "2026-12-10T04:21:14Z",
  "shows": [
   {
    "key": "ccpod",
@@ -27,8 +27,8 @@
    "complete": true,
    "art": "assets/art/ccpod.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46174576/46174576-1781590462345-c7fdeed0add65.jpg",
-   "latest": "2026-11-04T16:14:34Z",
-   "count": 6
+   "latest": "2026-12-09T22:15:03Z",
+   "count": 7
   },
   {
    "key": "polymath",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-09T08:00:37Z",
-   "count": 302
+   "latest": "2026-12-10T02:46:22Z",
+   "count": 307
   },
   {
    "key": "approachable",
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-08T15:09:02Z",
-   "count": 34
+   "latest": "2026-12-09T15:22:17Z",
+   "count": 35
   },
   {
    "key": "morningread",
@@ -546,7 +546,7 @@
    "description": "Hollywood, every morning. The deals, the box office, the casting, and the fights over what gets made — the movie business covered like a beat, in about twenty minutes. Part of the Curious & Creative network.",
    "complete": true,
    "art": "assets/art/hollywoodinsider.jpg",
-   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1793297689937-ea82964945ec2.jpg",
+   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
    "latest": "2026-12-07T12:09:16Z",
    "count": 14
   },
@@ -655,8 +655,8 @@
    "complete": true,
    "art": "assets/art/waiverwire.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-   "latest": "2026-12-08T13:42:38Z",
-   "count": 20
+   "latest": "2026-12-09T13:48:27Z",
+   "count": 21
   },
   {
    "key": "celticsdaily",
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-06T04:07:20Z",
-   "count": 20
+   "latest": "2026-12-09T03:35:16Z",
+   "count": 21
   },
   {
    "key": "coltsdaily",
@@ -789,8 +789,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-   "latest": "2026-12-06T23:24:20Z",
-   "count": 23
+   "latest": "2026-12-09T13:30:46Z",
+   "count": 24
   },
   {
    "key": "gamecockshoops",
@@ -890,8 +890,8 @@
    "complete": true,
    "art": "assets/art/coverup.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-   "latest": "2026-12-03T15:33:22Z",
-   "count": 3
+   "latest": "2026-12-10T02:44:44Z",
+   "count": 4
   },
   {
    "key": "coldopen",
@@ -967,12 +967,153 @@
    "description": "Following the Money is an AI watchdog that tracks money and power with receipts, every Friday. One strand follows campaign finance: PACs, dark money groups, and leaders committees in FEC and OpenSecrets filings. The other maps church and public figure networks through public records: leader connected LLCs, property and business filings, and who sits inside those entities. Every connection is sourced to a named document. Theorizing is labeled as theorizing. Association is never framed as a charge. This is a Curious and Creative Network podcast.",
    "complete": true,
    "art": "assets/art/followingthemoney.jpg",
-   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47239161/47239161-1794733992144-583ec3550a988.jpg",
+   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47239161/47239161-1796750236530-c72ce562d0ab48.jpg",
    "latest": "2026-12-04T17:05:16Z",
    "count": 3
   }
  ],
  "episodes": [
+  {
+   "id": "polymath:7afdfa17 1876 48cb 8fdb da9ebb6e8928",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#310 Youlin Chen: The American Seismologist Secretly Tried in Beijing on Espionage Charges",
+   "date": "2026-12-10T02:46:22Z",
+   "duration": 1313,
+   "description": "Youlin Chen, 54, is a Chinese-born American seismologist based in Boston who became a U.S. citizen in 2011. His research examined the seismic signatures of North Korea's six underground nuclear tests, work that produced a December 2020 technical report for the State Department's arms control bureau. The report's cover page states it was approved for public release.\n Chen was arrested by Chinese state security officers at Beijing's international airport on November 5, 2024, as he prepared to fly home after visiting family and lecturing at two universities. He was charged with espionage on May 1, 2025. His wife, Yufang Rong, says he was interrogated more than 100 times about his work, and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796870675255-36093851618bc.jpg",
+   "url": "https://open.spotify.com/episode/5FzXZcR1IGGU7I7GrjRXJC",
+   "spotify_url": "https://open.spotify.com/episode/5FzXZcR1IGGU7I7GrjRXJC",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131056353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fc35e6090-d4d4-11fd-637d-9bb6e100989b.m4a",
+   "number": "310"
+  },
+  {
+   "id": "coverup:3ee4db6e 87f9 40e5 83d9 80707e65c4ed",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Cover-Ups to Watch — December 7, 2026: Manchester City Claimed £950 Million in Sponsorship. £830 Million of It Was the Owner's Money.",
+   "date": "2026-12-10T02:44:44Z",
+   "duration": 1457,
+   "description": "On December 6, 2026, the Premier League published the full written decision of its independent commission in the Manchester City case: 958 pages, 37 appendices, and a finding that for nine seasons the club ran what the commission calls a Disguised Funding Scheme — £830.69 million of owner money from Abu Dhabi United Group routed through Abu Dhabi sponsors and booked as commercial sponsorship revenue, so the accounts appeared to comply with the financial rules every rival had to obey. This episode explains the scheme from the documents up: how the \"tagged sums\" moved, the cover explanation the commission found was concocted after the event, the side arrangements that kept a manager's pay and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796870639119-ccaa605bd046f.jpg",
+   "url": "https://open.spotify.com/episode/0RiUOJsW63uaPpbNVmolLF",
+   "spotify_url": "https://open.spotify.com/episode/0RiUOJsW63uaPpbNVmolLF",
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131056420/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F5551d1b1-dda0-cb56-ddec-40c9befc2604.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:cf14abb5 f420 4f1f 9f81 c64aa91f4ae9",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#308 Druski: Collect & Praise Turned Real Megachurch Scandals Into a Netflix Comedy",
+   "date": "2026-12-10T02:34:17Z",
+   "duration": 3084,
+   "description": "Druski is Drew Desbordes, the creator who built Coulda Been Records, launched in 2019, into a sketch empire. In Collect & Praise , Netflix's six-episode semi-scripted comedy that premiered December 1, 2026, he plays Pastor Brian \"Dru\" Johnson, with Mike Epps as Deacon Reggie Brown. Their Atlanta megachurch is also named Collect & Praise, and faith comes second to fortune.\n The show maps closely onto the real prosperity-gospel record. Johnson counts the offering, inserts dollar figures into scripture, and gets his congregation to fundraise a Bentley he then displays. He copies a rival pastor's bottled holy water and sells it at a markup, and a Zimbabwe charity collection sends Pastor Tunde…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796869938533-cccc36a2981c6.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/308-Druski-Collect--Praise-Turned-Real-Megachurch-Scandals-Into-a-Netflix-Comedy-e3tu0p4",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131055844/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fa1c66b3d-3659-09b5-299d-da6218e6ab47.m4a",
+   "number": "308"
+  },
+  {
+   "id": "polymath:cf087417 090d 4ea0 9e23 d1928e836ded",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#307 New York's Matching Funds: Your $250 Becomes $2,250 With Public Money",
+   "date": "2026-12-10T02:21:08Z",
+   "duration": 2508,
+   "description": "New York City matches a resident's $250 contribution to a mayoral candidate eight to one: $2,000 in public funds, $2,250 in total. This episode traces that multiplier from its post-Watergate federal origins in 1976 to New York's 1988 Campaign Finance Act, works the arithmetic era by era — 1-to-1, 4-to-1, 6-to-1, 8-to-1 — and then follows the money into the exploits the design invited: straw-donor schemes around the John Liu and Eric Adams campaigns, syndicated conservation easements on the tax side, and corporate matching-gift fraud.\n Along the way: the cousin systems — Los Angeles and San Francisco's six-to-one matches, Washington D.C.'s Fair Elections Program, Montgomery County's tiered…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796869140954-e57611e523dfd.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/307-New-Yorks-Matching-Funds-Your-250-Becomes-2-250-With-Public-Money-e3tu09u",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131055358/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fc52ae5e0-9765-f0f1-6f5d-f78950827ef0.m4a",
+   "number": "307"
+  },
+  {
+   "id": "polymath:72f6f967 7ec0 4888 a0cc b518ac5eaf33",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#306 Construction Money Laundering: Dirty Money Goes In as Contracts and Comes Out Clean as Labor Costs",
+   "date": "2026-12-09T22:24:33Z",
+   "duration": 4567,
+   "description": "Money laundering is usually pictured in banks and shell companies. In construction, the machine is a jobsite: money enters as a contract, travels down a chain of subcontractors, and exits as the most ordinary line item in the industry — labor cost.\n This episode separates three crimes that share the same plumbing: classic money laundering, payroll and tax and workers' compensation fraud, and labor racketeering and bid-rigging. It walks through the techniques — off-the-books labor, ghost payrolls, unlicensed check cashing, labor brokers, misclassification, prevailing-wage fraud, and bid rigging — and the human cost borne by workers paid in cash with no protections.\n From the Concrete Club…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796854983952-9f8660c9fd53d8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/306-Construction-Money-Laundering-Dirty-Money-Goes-In-as-Contracts-and-Comes-Out-Clean-as-Labor-Costs-e3ttmq6",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131045638/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F9546d2c9-784e-5145-de02-aecefa547887.m4a",
+   "number": "306"
+  },
+  {
+   "id": "ccpod:28966a16 98be 41fb b939 99d7235e9a5c",
+   "show": "ccpod",
+   "kind": "episode",
+   "title": "#007: Once Upon a Time in Harlem",
+   "date": "2026-12-09T22:15:03Z",
+   "duration": 4057,
+   "description": "Janel and Joshua review Once Upon a Time in Harlem , the documentary built around filmmaker William Greaves' extraordinary 1972 gathering of artists, writers, musicians, and intellectuals from the Harlem Renaissance.\n They discuss the power of creative communities, jazz as a form of expression, the importance of preserving history, and what it means to experience a cultural renaissance while it's happening.\n The episode also features a special post-screening Q&A recorded on October 23, 2026, at AMC Century City in Los Angeles, with director David Greaves and editor-producer Anne de Mare, moderated by filmmaker Barry Jenkins.\n Stay curious. Stay creative.",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46174576/46174576-1796854480885-4cedb3c8b6bf6.jpg",
+   "url": "https://open.spotify.com/episode/7GsP3nkEbdhX09Dn072nW6",
+   "spotify_url": "https://open.spotify.com/episode/7GsP3nkEbdhX09Dn072nW6",
+   "audio": "https://anchor.fm/s/113d16640/podcast/play/131045206/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Ffd0c448a-c02f-50e5-189d-a804d5349f2e.mp3",
+   "number": "7",
+   "spotify_video": false
+  },
+  {
+   "id": "polymath:169fc7b9 0ed9 425e 8009 d5f7940c8127",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#305 Bitcoin and Quantum Computing: The Real Attack Targets Keys, Not the Blockchain",
+   "date": "2026-12-09T18:37:04Z",
+   "duration": 2695,
+   "description": "A quantum computer would not reverse Bitcoin's blockchain, print new coins, or open every wallet. This episode separates what a future quantum machine actually threatens — the keys behind a specific, identifiable set of coins — from what it barely touches: the proof-of-work chain that orders Bitcoin's history.\n We teach the two pillars plainly: signatures, which prove a coin is yours to spend, and SHA-256 proof of work, which proves what happened. Shor's algorithm threatens the first, for coins whose public keys are already exposed — roughly a third of all bitcoin by recent counts, including dormant coins attributed to Satoshi that double as the world's quantum tripwire. Grover's algorithm…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796841321153-780c380e9ece1.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/305-Bitcoin-and-Quantum-Computing-The-Real-Attack-Targets-Keys--Not-the-Blockchain-e3tt9r7",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131032359/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fa67335a5-47ff-b923-419a-d57d2cc39fdc.m4a",
+   "number": "305"
+  },
+  {
+   "id": "dominatedconvo:20c41ae8 0cc8 4a1a be94 1d7008f0bf46",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Someone in Illinois Just Won $781 Million and Nvidia Has Until 5:30 to File | Wednesday, December 9, 2026",
+   "date": "2026-12-09T15:22:17Z",
+   "duration": 1228,
+   "description": "Today is a day of clocks. A single ticket in Wood River, Illinois won the $781 million Mega Millions jackpot last night. Nvidia has until 5:30 p.m. ET today to file the quarterly report its whole year hangs on, with Jensen Huang's classified House Intelligence hearing tomorrow. Bad Bunny uses his TIME Icon of the Year interview to answer the White House's use of his song in a deportation video. Sonic the Hedgehog 4 drops its first trailer, Vevo announces its shutdown date, and a three-second Avengers press-line clip gets covered as exactly what it is: a claim about a clip. Plus the platform roundup and what is bubbling up.\n 0:00 The synthesis: deadline day\n 0:54 Someone in Illinois won $781…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796829600074-8587cb7b731.jpg",
+   "url": "https://open.spotify.com/episode/4LPqQiZeqi2PtncVDyDnYB",
+   "spotify_url": "https://open.spotify.com/episode/4LPqQiZeqi2PtncVDyDnYB",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/131019883/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fa7d51f26-80b1-1de5-314a-bdc124ec1f8c.m4a",
+   "number": null
+  },
+  {
+   "id": "waiverwire:ed0e46ac eb9f 4033 837d 2583a0388da2",
+   "show": "waiverwire",
+   "kind": "episode",
+   "title": "Meyers Is Owed 35 Points, Lamb Is a Calendar Sell: Week 14 Buy Low, Sell High | Wednesday, December 9, 2026",
+   "date": "2026-12-09T13:48:27Z",
+   "duration": 1245,
+   "description": "Week 14 is the final week of the fantasy regular season, the last byes — Arizona and Dallas — reprice half the trade market, and if your league's deadline is still open, this is the last chance to deal before the playoffs. Buy usage that has not turned into points yet, sell points the usage cannot support, and let your place in the standings do the negotiating.\n In this edition: the calendar trades — Trey McBride is the bye-week buy and CeeDee Lamb and Javonte Williams are the calendar sells · the usage gap — Jakobi Meyers is owed 35 points on a 27 percent target share, Tony Pollard is owed 15 on 74 percent of Tennessee's carries, with the backup-quarterback caution on Jaylen Warren and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796823979972-e4b14c1f049c18.jpg",
+   "url": "https://open.spotify.com/episode/6GrVDNwzUckanQWzcTQw7y",
+   "spotify_url": "https://open.spotify.com/episode/6GrVDNwzUckanQWzcTQw7y",
+   "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/131013986/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F678efdaf-5671-a912-6124-049303b1760c.m4a",
+   "number": null
+  },
+  {
+   "id": "gamecocksdaily:0704f47d 3439 4494 b87b 03385a4e2d1e",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "Unanimous No. 1 and First in the NET, Harbor Out for the Bowl: South Carolina Is 11-0 | Wednesday, December 9, 2026",
+   "date": "2026-12-09T13:30:46Z",
+   "duration": 703,
+   "description": "South Carolina women's basketball is unanimous No. 1 at 11-0 — first in the AP poll with all 33 first-place votes and first in the NCAA's first NET and WAB rankings — while football's Birmingham Bowl month turns on availability and the men grind to 8-1.\n Inside: what the 11-0 resume and No. 1 NET actually mean for March / the Birmingham Bowl vs. East Carolina (Dec. 29, 2 p.m. ET, ESPN), with Nyck Harbor out after surgery and Matt Fuller not expected to play / three Second Team All-SEC honors for Johnson, Stewart and Swain / men's basketball 64-57 over UT Martin behind Johnson, Fernandez and Necas / Around Carolina: Mika Habel is a MAC Hermann Trophy semifinalist / the Dec. 12 Colonial Life…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796822986060-bceaaf1895bfd.jpg",
+   "url": "https://open.spotify.com/episode/3KTKYCuu0zkdcDWp3LCDY0",
+   "spotify_url": "https://open.spotify.com/episode/3KTKYCuu0zkdcDWp3LCDY0",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/131012842/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F8a2d201d-1e55-d015-8580-2712a5463e11.m4a",
+   "number": null
+  },
   {
    "id": "politicalread:e4b83f8d 40a5 42be b749 72b9617d557a",
    "show": "politicalread",
@@ -1094,8 +1235,8 @@
    "duration": 2638,
    "description": "The next customer your business wins may never visit your website, never see your ad, and never be human. AI agents are beginning to shop on people's behalf: taking a request, comparing the options, and completing the purchase. This episode looks at what changes when the buyer is a machine, and why that shift may matter most for the smallest businesses in the room.\n Getting discovered used to mean buying attention. An agent does not reward the loudest advertiser; it builds a shortlist from price, availability, reviews, and how clearly a business describes what it actually sells. For the caterer, the vendor, and the neighborhood shop with no ad budget at all, that is a quiet revolution:…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796803153577-87e3f9ba7af0f8.jpg",
-   "url": "https://open.spotify.com/episode/55CIefu8BNVPpHBfD06Emq",
-   "spotify_url": "https://open.spotify.com/episode/55CIefu8BNVPpHBfD06Emq",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/304-The-Future-of-Commerce-How-AI-Agents-Became-the-Buyer-e3ts6rs",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/130996540/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2F2e2c8bc3-c67a-b5cf-b0ec-7c635dd58aba.m4a",
    "number": "304"
   },
@@ -1142,6 +1283,20 @@
    "number": null
   },
   {
+   "id": "celticsdaily:84c60bba 678c 47e8 a482 abfd5d6b3c0b",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Celtics Beat the Hawks 111-97: Tatum's 33 Sends Boston to the Cup Final, Boston Is 16-8 | Tuesday, December 8, 2026",
+   "date": "2026-12-09T03:35:16Z",
+   "duration": 1037,
+   "description": "Boston 111, Atlanta 97 at State Farm Arena in the NBA Cup semifinal. The Celtics built a 22-point lead, watched Atlanta's 38-point third quarter cut it to six, then closed the game 22-14 in the fourth to reach the Cup Final at 16-8, winners of four straight. Jayson Tatum treated a December knockout game like May: 33 points on 10-of-17 shooting (7-of-11 from three), 10 rebounds, and a three banked in at the halftime buzzer. Payton Pritchard added 20, Derrick White 16, and Mitchell Robinson owned the paint with 7 points, 14 rebounds, and a +26. For Atlanta, Nickeil Alexander-Walker scored 20 and Onyeka Okongwu put up 19, 14, and 8. Next: the NBA Cup Final, Friday, December 11 at Hinkle…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1796787176499-961c97d6794c48.jpg",
+   "url": "https://open.spotify.com/episode/1tqgq19KFLQ94bJnlAo7k8",
+   "spotify_url": "https://open.spotify.com/episode/1tqgq19KFLQ94bJnlAo7k8",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/130986844/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fbbcb6087-ea0c-6cc6-1fdb-df151bef97f5.m4a",
+   "number": null
+  },
+  {
    "id": "dominatedconvo:508ea31e 797d 4a71 8d94 166c9c73c02a",
    "show": "dominatedconvo",
    "kind": "episode",
@@ -1150,8 +1305,8 @@
    "duration": 1343,
    "description": "A telescope that has not even parked yet just showed the internet 300 million stars in a single picture, on the same day the rest of the feed was guessed, slapped, or fake. NASA's Roman telescope leads; Reddit announces it will predict your age from how you post (we first flagged this arc on October 31st); a billionaire's handshake becomes a slap in Paris; the New York Times sues the company behind Grok; and the fact-checkers publish a field guide to fake clips.\n 0:00 The verification day\n 1:37 Roman's first pictures: 300 million stars\n 5:57 Reddit guesses your age\n 9:51 The slap that was real, and the suit that is a claim\n 13:47 The fake-clip layer\n 15:59 The platform roundup\n 18:24…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796742525763-e8ddc32fedb1b.jpg",
-   "url": "https://open.spotify.com/episode/4JeI5CseetOIGi5w4P4Ift",
-   "spotify_url": "https://open.spotify.com/episode/4JeI5CseetOIGi5w4P4Ift",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/NASAs-Roman-Telescope-Just-Showed-Us-300-Million-Stars-at-Once--Tuesday--December-8--2026-e3tqkrj",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/130945331/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2F398da993-7570-4842-ec8d-87603a75c183.m4a",
    "number": null
   },
@@ -1178,8 +1333,8 @@
    "duration": 1501,
    "description": "The Week 14 waiver flagship: Seattle's 36-10 Monday night rout of Dallas rewrites the last week of the fantasy regular season — the final bye week (Arizona and Dallas sit), a fractured FAAB market, and the adds that decide playoff spots. Sione Vaki and Pat Bryant lead a board where the experts' prices disagree wildly, Jayden Daniels's MRI came back clean (downgrading the Mariota contingency), and every bid is presented with its conflicts stated honestly, never blended.\n Timestamps:\n (00:13) Welcome — MNF fallout: Seattle 36, Dallas 10, and the last bye week\n (02:36) Charbonnet and the Seattle backfield fallout\n (03:24) The running back board: usage over yardage\n (07:10) Sione Vaki and the…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1796737326584-57a7791826e24.jpg",
-   "url": "https://open.spotify.com/episode/2od4z73ImLBStUGPBb7aWC",
-   "spotify_url": "https://open.spotify.com/episode/2od4z73ImLBStUGPBb7aWC",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2051/episodes/Vaki-and-Bryant-Lead-the-Week-14-Waiver-Board--and-Daniels-Is-Cleared--Tuesday--December-8--2026-e3tqevc",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/130939308/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-8%2Fd0895770-9fe1-79a3-b93e-c4bb82d4f3d9.m4a",
    "number": null
   },
@@ -1500,8 +1655,8 @@
    "duration": 727,
    "description": "South Carolina 98, Oklahoma State 76 at Colonial Life Arena: the No. 1 Gamecocks are 11-0 after a first-ever meeting with the Cowgirls that was effectively decided by halftime, 49-20. The postgame response works through what decided it: Jordan Lee's 10-point first quarter while guarding Liv McGill, a transition game that outscored Oklahoma State 28-4 in fast-break points, and a third-quarter Cowgirl push that never truly threatened a lead built by five double-figure scorers. Agot Makeer and Joyce Edwards led with 19 points each, Chloe Kitts added 13 points and 10 rebounds, and Tessa Johnson, the closer at Duke on Thursday, ran the offense with 12 points and nine assists. Plus the second…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796599404170-cb9ae4d86e5908.jpg",
-   "url": "https://open.spotify.com/episode/1Kzypod7lyAgiT3Eg0N3pL",
-   "spotify_url": "https://open.spotify.com/episode/1Kzypod7lyAgiT3Eg0N3pL",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Makeer-and-Edwards-Drop-19-Each--Bowl-Is-Birmingham-South-Carolina-Is-11-0--Sunday--December-6--2026-e3tmnd8",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/130816872/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-6%2F6b633e1b-b6fc-d07e-fbc6-8a54d9d55449.m4a",
    "number": null
   },
@@ -2060,8 +2215,8 @@
    "duration": 2433,
    "description": "George Santos was elected to Congress on a biography the record showed was fabricated — but on this show, the résumé is not the story. The story is the paperwork: the Federal Election Commission reports that listed loans never made and donors who never gave, the financial disclosures certified as true that the record showed were not, and the company that told supporters their money would buy television ads and moved it into personal accounts instead. The fabrication was the operation, and the filings did the work.\n The record, kept precise: the House Ethics Committee's November 16, 2023 report is a committee finding, stated as such. The criminal outcome came separately — Santos pleaded…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796618382405-f2f153fce534.jpg",
-   "url": "https://open.spotify.com/episode/1TBiTSlGK97GRuDrOGEdr1",
-   "spotify_url": "https://open.spotify.com/episode/1TBiTSlGK97GRuDrOGEdr1",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--3--George-Santos-The-Paperwork-Was-the-Cover-Up-e3tg97t",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119aba9b8/podcast/play/130605757/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2Fc3582dd0-2b42-47d5-5c45-fb138444ce79.m4a",
    "number": null
   },
@@ -5053,7 +5208,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -7201,20 +7356,6 @@
    "number": "32"
   },
   {
-   "id": "dominatedconvo:396e2cfb f3cc 44ef bca3 596ee50cfc37",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "Tesla Is Winding Down the Cybertruck | Friday, November 6, 2026",
-   "date": "2026-11-06T15:21:01Z",
-   "duration": 1253,
-   "description": "Elon Musk announced in a single post on X that Tesla will wind down Cybertruck production at Gigafactory Texas around the middle of next year to make room for the Cybercab, and Friday's conversation ran outward from that one sentence: Thursday Night Football owning X overnight, Russell Brand's conviction and the resurfaced 'after November 5th' post, Reddit's favorite-loss scoreboard and day three of the endorsement scoreboard, the White House posting in Ocarina of Time six days after this show first flagged the remake, Paper Moon Static accelerating at worldwide number one on TikTok while the Must Eat hashtag streak ends, and Olivia Rodrigo opening the Christmas release season.\n • Tesla…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1793978413849-7f36a8c09d1b7.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Tesla-Is-Winding-Down-the-Cybertruck--Friday--November-6--2026-e3rt733",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/128932387/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F1878aff9-a4da-c840-595a-03cc82a6849d.m4a",
-   "number": null
-  },
-  {
    "id": "cfbdaily:0cdd5a87 47bf 43b3 8809 8acb73229800",
    "show": "cfbdaily",
    "kind": "episode",
@@ -7419,17 +7560,16 @@
    "duration": 3107,
    "description": "Janel and Joshua review Fjord , starring Sebastian Stan. Set in Norway, the film explores family, faith, and the cultural differences that shape our understanding of parenting, tradition, and personal freedom.\n Stay curious. Stay creative.",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46174576/46174576-1793772335372-f5b0900776123.jpg",
-   "url": "https://open.spotify.com/episode/4uoWiFR9ruEyKf7g0cXEoA",
-   "spotify_url": "https://open.spotify.com/episode/4uoWiFR9ruEyKf7g0cXEoA",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms205/episodes/006-Fjord-e3rng5h",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/113d16640/podcast/play/128745073/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-4%2F435833294-44100-2-a2bf05397d15f.m4a",
-   "number": "5",
-   "spotify_video": false
+   "number": "5"
   },
   {
    "id": "ccpod:7a73dd23 5c45 418a 9c2a 918b1afdec6e",
    "show": "ccpod",
    "kind": "episode",
-   "title": "#005 A Curious & Creative Weekend: October 10, 2026",
+   "title": "#005: A Curious & Creative Weekend: October 10, 2026",
    "date": "2026-11-04T16:14:20Z",
    "duration": 4366,
    "description": "Janel and Joshua switch things up with a recap of a weekend filled with movies, music, art, and everything in between.\n From BLACKWEEK and Digger to seeing Local Natives in Ojai, The Social Reckoning , and Yoko Ono's exhibition at The Broad, they explore culture, creativity, belonging, and the experiences that shape our tastes and perspectives.\n Stay curious. Stay creative.",
@@ -9053,7 +9193,7 @@
    "id": "ccpod:0dd8d0a4 11d4 4190 8d69 9e5a0b9cf891",
    "show": "ccpod",
    "kind": "episode",
-   "title": "#004 The Only Living Pickpocket in New York",
+   "title": "#004: The Only Living Pickpocket in New York",
    "date": "2026-10-20T06:39:43Z",
    "duration": 1714,
    "description": "Fresh out of the theater, Joshua and Janel share their thoughts on The Only Living Pickpocket in New York . They get into the film, its cast, and the role New York plays in the story.\n Stay curious. Stay creative.",
@@ -11318,7 +11458,7 @@
    "id": "ccpod:b7d1bb78 3cd0 4896 999d 12b563bc0275",
    "show": "ccpod",
    "kind": "episode",
-   "title": "#002 Obsession, Backrooms & Hollywood's New Era",
+   "title": "#002: Obsession, Backrooms & Hollywood's New Era",
    "date": "2026-07-22T20:42:22Z",
    "duration": 3001,
    "description": "Is Hollywood entering a new golden age, or witnessing the end of an era? Recorded in June and August 2026, Janel and Joshua explore an industry in transition, from shifting power dynamics to a new generation of filmmakers.\n Through Obsession and Backrooms , they examine horror’s creative resurgence and the future of storytelling.\n Follow Curious & Creative as we explore where culture, curiosity, and creativity meet. Stay curious. Stay creative.",
@@ -13313,7 +13453,7 @@
    "feed": "https://anchor.fm/s/113d16640/podcast/rss",
    "spotify_name": "Curious and Creative",
    "full_catalog": true,
-   "episodes": 6,
+   "episodes": 7,
    "spotify_matches": 1
   },
   "polymath": {
@@ -13321,7 +13461,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 302,
+   "episodes": 307,
    "spotify_matches": 1
   },
   "approachable": {
@@ -13390,7 +13530,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 34,
+   "episodes": 35,
    "spotify_matches": 1
   },
   "morningread": {
@@ -13502,7 +13642,7 @@
    "feed": "https://anchor.fm/s/1198cbdb4/podcast/rss",
    "spotify_name": "The Waiver Wire",
    "full_catalog": true,
-   "episodes": 20,
+   "episodes": 21,
    "spotify_matches": 1
   },
   "celticsdaily": {
@@ -13510,8 +13650,8 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 20,
-   "spotify_matches": 0
+   "episodes": 21,
+   "spotify_matches": 1
   },
   "coltsdaily": {
    "ok": true,
@@ -13542,7 +13682,7 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 23,
+   "episodes": 24,
    "spotify_matches": 1
   },
   "gamecockshoops": {
@@ -13574,7 +13714,7 @@
    "feed": "https://anchor.fm/s/119aba9b8/podcast/rss",
    "spotify_name": "The Cover-Up",
    "full_catalog": true,
-   "episodes": 3,
+   "episodes": 4,
    "spotify_matches": 1
   },
   "coldopen": {
