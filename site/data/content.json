@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:23:01Z",
+ "generated_at": "2026-12-12T19:55:56Z",
  "shows": [
   {
    "key": "ccpod",
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-11T13:42:02Z",
-   "count": 37
+   "latest": "2026-12-12T13:32:35Z",
+   "count": 38
   },
   {
    "key": "morningread",
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-11T10:47:01Z",
-   "count": 47
+   "latest": "2026-12-12T10:35:32Z",
+   "count": 48
   },
   {
    "key": "ladaily",
@@ -339,8 +339,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-   "latest": "2026-12-11T11:09:03Z",
-   "count": 45
+   "latest": "2026-12-12T10:32:32Z",
+   "count": 46
   },
   {
    "key": "globalread",
@@ -366,8 +366,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
-   "latest": "2026-12-11T10:35:37Z",
-   "count": 43
+   "latest": "2026-12-12T10:31:16Z",
+   "count": 44
   },
   {
    "key": "marketread",
@@ -393,8 +393,8 @@
    "complete": true,
    "art": "assets/art/marketread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
-   "latest": "2026-12-11T11:46:01Z",
-   "count": 40
+   "latest": "2026-12-12T11:34:33Z",
+   "count": 41
   },
   {
    "key": "nyread",
@@ -474,8 +474,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-   "latest": "2026-12-11T12:21:44Z",
-   "count": 39
+   "latest": "2026-12-12T12:07:11Z",
+   "count": 40
   },
   {
    "key": "optionsdesk",
@@ -547,8 +547,8 @@
    "complete": true,
    "art": "assets/art/hollywoodinsider.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-   "latest": "2026-12-10T12:03:46Z",
-   "count": 15
+   "latest": "2026-12-12T12:03:13Z",
+   "count": 16
   },
   {
    "key": "tvinsider",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-11T07:19:43Z",
-   "count": 38
+   "latest": "2026-12-12T05:57:03Z",
+   "count": 39
   },
   {
    "key": "blitz",
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-09T03:35:16Z",
-   "count": 21
+   "latest": "2026-12-12T05:45:04Z",
+   "count": 22
   },
   {
    "key": "coltsdaily",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-12-02T13:06:00Z",
    "count": 3
   },
@@ -890,8 +890,8 @@
    "complete": true,
    "art": "assets/art/coverup.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-   "latest": "2026-12-10T16:39:54Z",
-   "count": 7
+   "latest": "2026-12-12T15:10:11Z",
+   "count": 8
   },
   {
    "key": "coldopen",
@@ -974,6 +974,146 @@
  ],
  "episodes": [
   {
+   "id": "coverup:d7ddef83 680e 4126 b70b 0c31ae6ad308",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Cover-Ups to Watch — December 12, 2026: Cook Will Not Attend the December 14 Hearing",
+   "date": "2026-12-12T15:10:11Z",
+   "duration": 1098,
+   "description": "As of December 12, 2026: Federal Reserve Governor Lisa Cook will not attend the December 14, 2026 hearing of the committee of inquiry, according to a letter from her counsel, Lowell, dated December 11, 2026, which states her reasons. The White House, through Middleton, responded to that letter on December 11, 2026. The committee was created in October 2026, with members Hassett, Sonderling, and Lucas; Hassett appeared on Bloomberg TV on December 10, 2026 regarding a Department of Justice presentation.\n The record so far: On August 20, 2025, FHFA Director William Pulte alleged that Cook misrepresented primary residences on 2021 mortgage documents — conduct from before her appointment — and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797088184514-6c0846a53199d.jpg",
+   "url": "https://open.spotify.com/episode/6ixqPOFfMz7XpiQWi8M4CX",
+   "spotify_url": "https://open.spotify.com/episode/6ixqPOFfMz7XpiQWi8M4CX",
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131245705/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fc1c930cc-1b74-70a2-c580-b9b76c97e945.m4a",
+   "number": null
+  },
+  {
+   "id": "dominatedconvo:d100875a fce8 4e2f 8b88 69d05032caa7",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "The Internet Mourns Punch the Monkey | Saturday, December 12, 2026",
+   "date": "2026-12-12T13:32:35Z",
+   "duration": 1165,
+   "description": "The internet mourns Punch, the baby macaque who clung to a stuffed orangutan, while the shutdown that trended all week ends with a shrug. Plus a developing explosives-plant disaster in Serbia, the Game Awards fallout and GTA VI's second day, Eisenkot's first weekend and Netanyahu's rally, and a platform-by-platform read of a split Saturday feed.\n 0:00 Welcome to The Zeitgeist\n0:57 Punch the monkey: the internet mourns\n4:24 The shutdown that wasn't: buildup, vote, shrug\n6:36 Serbia explosives plant blast, developing\n9:38 Game Awards fallout: GTA VI and the Legolas void\n11:45 Eisenkot's first weekend, Netanyahu's rally\n13:51 The platform rundown: a split feed\n15:41 Quick hits: Louisiana…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797082321323-e7b009e025d478.jpg",
+   "url": "https://open.spotify.com/episode/2Iem4yEfbBZUugI99v10ry",
+   "spotify_url": "https://open.spotify.com/episode/2Iem4yEfbBZUugI99v10ry",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/131239377/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fe433c155-d30c-018a-64d1-73f50c3a6093.m4a",
+   "number": null
+  },
+  {
+   "id": "airead:2b3175b6 1344 4b2f 97c5 70fbe8cabf6b",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Saturday, December 12, 2026",
+   "date": "2026-12-12T12:07:11Z",
+   "duration": 1341,
+   "description": "OpenAI releases GPT-6.3 Astra, a flagship that can work on one task for up to a day, Nvidia's chip-leasing plan draws scrutiny while Nscale's Anthropic campus stays stalled, Meta's PSIVal test shows the best personal agent passing only 27.6 percent of the time, DeepMind maps 150 million cell-signalling predictions, Cloudflare ships Clef 2, bitcoin closes near $46,500 as ETF outflows hit a second day, and CISA flags an exploited Vite flaw.\n • OpenAI releases GPT-6.3 Astra with native audio and video and a day-long persistent mode — https://www.thekstate.com/frontier/ai-frontier-daily/ai-frontier-daily-2026-12-12\n • Nvidia's chip-leasing plan draws analyst scrutiny as Nscale's $45 billion…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797077165057-0967776df327b.jpg",
+   "url": "https://open.spotify.com/episode/2sHHEIPybhCkjCJYoVM790",
+   "spotify_url": "https://open.spotify.com/episode/2sHHEIPybhCkjCJYoVM790",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/131233955/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F944b1dea-85ab-dc74-8747-6a4ef4c68051.m4a",
+   "number": null
+  },
+  {
+   "id": "hollywoodinsider:fd22f35d a00d 44ef 8621 8c40ffec14f6",
+   "show": "hollywoodinsider",
+   "kind": "episode",
+   "title": "James Cameron Makes Skydance His Exclusive Home With Two Tentpoles to Direct | Saturday, December 12, 2026",
+   "date": "2026-12-12T12:03:13Z",
+   "duration": 817,
+   "description": "James Cameron makes Skydance his exclusive home with two tentpoles to direct, Angel Studios' Zero A.D. takes the quiet weekend at number one, and Lionsgate is in reported merger talks with Mediawan out of Paris. Plus Doomsday tracking climbs past $400 million, Dune: Part Three starts losing screenings, The Odyssey returns to theatres, and the platform market's real weekend.\n • James Cameron makes Skydance his exclusive home, with two tentpoles to direct — https://hypebeast.com/2026/12/james-cameron-inks-exclusive-film-tv-deal-with-skydance-announcement\n • Zero A.D. takes the quiet weekend: Angel Studios' Nativity epic tracks to a $13.5 million number one opening —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1797076944371-831893685451d8.jpg",
+   "url": "https://open.spotify.com/episode/6F5iY93ek1SFcD37177xRC",
+   "spotify_url": "https://open.spotify.com/episode/6F5iY93ek1SFcD37177xRC",
+   "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131233687/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F17ec51d4-b889-60e8-6d7b-8e3f1374dce6.m4a",
+   "number": null
+  },
+  {
+   "id": "marketread:adfacee0 6ab2 415b a092 8d232658254e",
+   "show": "marketread",
+   "kind": "episode",
+   "title": "Saturday, December 12, 2026",
+   "date": "2026-12-12T11:34:33Z",
+   "duration": 832,
+   "description": "Friday gave Wall Street a partial bounce and nothing more: chips bought back part of Thursday's rout behind Broadcom, oil collapsed 6% on Iran de-escalation hopes, airlines soared, and the week still ended deep in the red — S&P 500 -3.16%, Dow -3.48%, Russell 2000 -4.57%. Plus Waller defends the Fed's hike, the options desk stays short gamma, Washington averts a shutdown hours before midnight, and Oracle on Monday becomes the next test of the AI trade.\n • Friday's split close ends a red week — S&P 500 7,066.17 +0.28%, Nasdaq +1.09%, Dow -0.31% — https://ledger.myriadfincorp.com/editions/dec-11-2026-evening-chips-airlines-bounce-oil-plunges-week-red/\n • Broadcom +8.72% to $350.80 carries the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797075242940-0a459ddf121c3.jpg",
+   "url": "https://open.spotify.com/episode/1TzXPwXJMwUqyvIJNOdABL",
+   "spotify_url": "https://open.spotify.com/episode/1TzXPwXJMwUqyvIJNOdABL",
+   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/131232188/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fbc718af6-13f5-1e1c-90ad-1c19b33deda7.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:0c8104ce 8513 45e2 b573 defc2e606e39",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Saturday, December 12, 2026",
+   "date": "2026-12-12T10:35:32Z",
+   "duration": 832,
+   "description": "The Senate voted 82–14 late Friday night to fund the government through March 19, averting a shutdown hours before the money ran out — after Senator Rick Scott's daylight saving time hold nearly ran the clock down. Plus: oil falls 6% as the war premium comes out; Wall Street ends a losing week with a split decision while Fed officials promise more hikes; an appeals court says the Pentagon cannot punish Senator Mark Kelly; the Supreme Court takes the acting U.S. attorneys cases; a judge blocks HUD's mixed-status housing rule three days before it was to start; Maryland declares a cyber emergency; and the federal hemp THC ban takes effect while Texas looks away.\n Timestamps:\n0:14 The shutdown…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797071700040-95d13f1a410a68.jpg",
+   "url": "https://open.spotify.com/episode/0nSjkjElpmrvLfclqQq6rI",
+   "spotify_url": "https://open.spotify.com/episode/0nSjkjElpmrvLfclqQq6rI",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/131228836/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F4ada565c-179c-08f2-fc78-29d6b3a0978f.m4a",
+   "number": null
+  },
+  {
+   "id": "ladaily:15b5f3f4 1391 4d0b 9217 c51929ac4230",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Saturday, December 12, 2026",
+   "date": "2026-12-12T10:32:32Z",
+   "duration": 1211,
+   "description": "Friday was decision day at City Hall: the City Council approved the revised $219 million Axon contract with the AI dispatch pilot removed, adopted the Palisades Disaster Recovery District resolution 13-0, and acted on a $423.03 million projected budget overspend — while the Senate passed the federal stopgap 82-14 with LA's Olympics funding left out. Plus a final Chiquita Canyon hotel order (at least 140 rooms through Christmas), Mayor-elect Raman's last day as a council member, two housing moves, and Friday night's Kings and Clippers results.\n Plus the expanded Out and About segment: Holiday Brass at Disney Hall and the Marina del Rey Holiday Boat Parade today, KROQ Almost Acoustic…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797071521179-93162242e7a6d.jpg",
+   "url": "https://open.spotify.com/episode/58lDAIl6jSKxrN4NgqwPkj",
+   "spotify_url": "https://open.spotify.com/episode/58lDAIl6jSKxrN4NgqwPkj",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/131228702/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fced4b231-2116-6e21-c17a-aee0e2e35e9d.m4a",
+   "number": null
+  },
+  {
+   "id": "globalread:c922936f 3700 4b58 9a46 25c4accf6927",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "Serbia Explosives Factory Blast Injures 700 | Saturday, December 12, 2026",
+   "date": "2026-12-12T10:31:16Z",
+   "duration": 788,
+   "description": "A blast at an explosives factory in Baric, outside Belgrade, injures around 700 and kills others in a developing disaster; Trump says Putin agreed to a holiday ceasefire in Ukraine that Kyiv has not confirmed; Carles Puigdemont returns to Spain from exile; a car blast kills a Ukrainian brigadier general in Kyiv as AI drone targeting spreads; Russian oil output fell almost 9 percent in November; the EU agrees a 22nd sanctions package; Eisenkot's first full day in office in Israel; and Ebola passes 13,000 cases in Congo.\n Timestamps:(0:13) Serbia Explosives Factory Blast Injures Around 700(3:21) Trump Says Putin Agreed to a Holiday Ceasefire(4:50) Puigdemont Returns to Spain From Exile(6:30)…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797071423109-5347c63c93dce.jpg",
+   "url": "https://open.spotify.com/episode/3UYaIqYP1yYHLnszw5us1j",
+   "spotify_url": "https://open.spotify.com/episode/3UYaIqYP1yYHLnszw5us1j",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/131228496/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fc03c2c46-3419-cd94-e35a-43fb8fb56108.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:40a3c0d7 a23f 4a98 bcca 64fa4004637b",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "George's Fourth Quarter Wins Boston the NBA Cup, and Wembanyama's 30 Is Not Enough | Friday, December 11, 2026",
+   "date": "2026-12-12T05:57:03Z",
+   "duration": 621,
+   "description": "Boston beats San Antonio 94-84 at Hinkle Fieldhouse in Indianapolis to win its first NBA Cup. Paul George scored 15 of his 22 points in the fourth quarter, Jayson Tatum was named Cup MVP with 14 points, 18 rebounds and 7 assists, and Victor Wembanyama's game-high 30 points and 14 rebounds were not enough for the Spurs, who lost De'Aaron Fox to a right hamstring injury in the third quarter.\n Final: Boston Celtics 94, San Antonio Spurs 84 — the night's only game.\n The deep dive: Boston's depth beat the league's best team — the Celtics won a title game with structure, defense and five turnovers while San Antonio's supporting cast failed Wembanyama again.\n Timestamps:\n (00:00) Boston Wins the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797054978595-3107432b045fe8.jpg",
+   "url": "https://open.spotify.com/episode/7rBy7znS8OxMDQbXLwDDVp",
+   "spotify_url": "https://open.spotify.com/episode/7rBy7znS8OxMDQbXLwDDVp",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/131215232/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fbbe20275-a6b2-2972-ca17-666b6f9d3ca6.m4a",
+   "number": null
+  },
+  {
+   "id": "celticsdaily:3afff128 8303 48e3 805f 83c619138811",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Celtics Beat the Spurs 94-84: George's Fourth Quarter Wins Boston's First NBA Cup, Boston Is 16-8 | Friday, December 11, 2026",
+   "date": "2026-12-12T05:45:04Z",
+   "duration": 1226,
+   "description": "Boston beats San Antonio 94-84 at Hinkle Fieldhouse in Indianapolis to win its first NBA Cup, the fourth different champion in the tournament's four years. The Celtics never trailed after the middle of the first quarter and won it on defense, rebounding and ball security — just five turnovers — while shooting 35 percent. Paul George scored 22 points, 15 of them in the fourth quarter, and George and Derrick White combined for all 23 of Boston's fourth-quarter points. Jayson Tatum was named NBA Cup MVP with 14 points, a season-best 18 rebounds and 7 assists on a 5-of-21 shooting night. Victor Wembanyama scored a game-high 30 points with 14 rebounds for San Antonio, but the Spurs' supporting…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797054262006-184444630bda3.jpg",
+   "url": "https://open.spotify.com/episode/2vxkY6eSAqGjlyWuKdttQf",
+   "spotify_url": "https://open.spotify.com/episode/2vxkY6eSAqGjlyWuKdttQf",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/131214924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F7cbb4c8b-e2a0-273c-7ca4-0d75ad8a2f57.m4a",
+   "number": null
+  },
+  {
    "id": "riff:e9eb27b4 73da 44d5 9133 741f5afc48da",
    "show": "riff",
    "kind": "episode",
@@ -1010,8 +1150,8 @@
    "duration": 1137,
    "description": "One game took the crown, one era ended, and one songwriter got sung home. GTA VI swept The Game Awards with eight wins including Game of the Year, Gadi Eisenkot was sworn in as Israel's prime minister ending the Netanyahu era, Don McLean died at 81, and two clocks tick toward midnight: a shutdown deadline in Washington and a tornado watch at the top of America's searches for a third straight day.\n 0:00 Welcome to The Zeitgeist\n1:47 The Game Awards: GTA VI wins Game of the Year and eight awards\n2:39 The Legolas reveal and the night's other premieres\n5:39 Eisenkot sworn in, ending the Netanyahu era\n9:22 Don McLean, 1945 to 2026: the man who wrote American Pie\n12:07 Two clocks: the shutdown…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1796996494598-c33680025ff5b8.jpg",
-   "url": "https://open.spotify.com/episode/3HmHq5AZP7w518kVd0sw4D",
-   "spotify_url": "https://open.spotify.com/episode/3HmHq5AZP7w518kVd0sw4D",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/GTA-VI-Sweeps-The-Game-Awards-With-Eight-Wins-and-Game-of-the-Year--Friday--December-11--2026-e3u19ti",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/131163506/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F1c8e8dd4-3869-f38d-5d85-4c8c1b7934a1.m4a",
    "number": null
   },
@@ -1024,8 +1164,8 @@
    "duration": 1425,
    "description": "It is deadline day. Federal funding expires at midnight, and on Thursday Senate Majority Leader John Thune abandoned his sweeping year-end package — the defense bill, the farm bill, surveillance renewal, Iran war money — after the Senate voted it down 45–50. The Senate votes late this morning on the House's narrow stopgap, passed 344–74, which funds most of the government through March 19. President Trump has urged the Senate to pass it; the Iran funding limits Democrats sought are postponed, not settled.\n Timestamps:\n0:13 Welcome — deadline day: the Senate votes on the House stopgap\n5:07 The Iran funding fight is postponed, not settled\n6:45 The House blocks the defense and surveillance…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796993717698-c1d71dc804833.jpg",
-   "url": "https://open.spotify.com/episode/0p0GqLtnsWwDUC8FlNrQfu",
-   "spotify_url": "https://open.spotify.com/episode/0p0GqLtnsWwDUC8FlNrQfu",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Friday--December-11--2026-e3u16i6",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/131160070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fe8a6f299-f7e0-be48-f87e-6cdc89abce42.m4a",
    "number": null
   },
@@ -1066,8 +1206,8 @@
    "duration": 1318,
    "description": "Anthropic raises its own AI research risk to \"uncertain\" and delays its next frontier model to January, six OpenAI models switch off today as Custom GPTs retire, Claude Duet leaves preview and Gemini learns to transcribe in 93 languages, Microsoft's MAI Code 2.1 matches GPT-6.2 Astra at a tenth of the cost, bitcoin closes down 7 percent as ETF inflows end, Nvidia tells Congress it will own the systems, and data-centre projects stall in West Virginia and Texas.\n 0:13 Anthropic raises its own AI R&D risk to \"uncertain\" and delays its next model\n4:27 Six OpenAI models switch off today, and Custom GPTs retire\n7:12 Claude Duet leaves preview, and Gemini Transcribe arrives\n9:43 Microsoft's MAI…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1796991645398-7c74c5eb5568d.jpg",
-   "url": "https://open.spotify.com/episode/643maD749BXaZUamfasPht",
-   "spotify_url": "https://open.spotify.com/episode/643maD749BXaZUamfasPht",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Friday--December-11--2026-e3u14ch",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/131157841/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fc78f1578-514a-814f-1cc0-079ea921ab7b.m4a",
    "number": null
   },
@@ -1080,8 +1220,8 @@
    "duration": 769,
    "description": "Thursday was the broadest selloff of the year — the Dow fell 3.13% to 49,148.59, the S&P 500 fell 2.91% to 7,046.57, about ten points above its correction line, and the Nasdaq fell 3.03%, with all eleven sectors lower and futures down again Friday. November CPI landed in line at 3.7% year over year, but core rose to 2.9%, Nvidia rewrote how it sells AI systems overseas, Asia and Europe extended the rout, Ciena beat and fell anyway while Costco grew double digits, the VIX closed at 26.23 with dealers deeply short gamma, and oil broke lower.\n • Thursday's rout and the Friday open — the S&P sits ~10 points above the correction line —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1796989511223-b9ed12b7a79e78.jpg",
-   "url": "https://open.spotify.com/episode/6CZYGQfSm334ViibGdLko9",
-   "spotify_url": "https://open.spotify.com/episode/6CZYGQfSm334ViibGdLko9",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Friday--December-11--2026-e3u12au",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/131155742/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F018a646a-61ee-2350-3dc2-a60ed4a0b38b.m4a",
    "number": null
   },
@@ -1108,8 +1248,8 @@
    "duration": 1529,
    "description": "The Police Commission approves a stripped-down $219 million Axon contract and the City Council votes on it today, the federal Olympics funding deadline arrives tonight with no Olympics money in the stopgap moving through Congress, the city budget office projects $423 million in overspending three days before a new mayor takes office, the Council hears the Palisades Disaster Recovery District, a judge leans toward two more weeks of hotel rooms near Chiquita Canyon, Mayor-elect Nithya Raman's inauguration tickets land today ahead of Sunday's swearing-in, a Realtor-backed group sues the city over housing permit delays, the Jazz stun the Lakers at the buzzer, and Roscoe's vacate deadline…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1796987325672-d1b2123ae68538.jpg",
-   "url": "https://open.spotify.com/episode/17AcQXg1GH5cWBFz8p3zRW",
-   "spotify_url": "https://open.spotify.com/episode/17AcQXg1GH5cWBFz8p3zRW",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Friday--December-11--2026-e3u109m",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/131153654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fc8f3fb35-f6fa-50ea-9174-40c8e9601337.m4a",
    "number": null
   },
@@ -1122,8 +1262,8 @@
    "duration": 684,
    "description": "Deadline day in Washington: the House has ordered an end to the Iran war, the Senate decides today whether the government stays open past midnight, and Wall Street has delivered its verdict on the Fed — the Dow down 1,586 points. Plus November's inflation split, Jensen Huang's apology to Congress, cyberattacks on 17 states' unemployment systems, a new prime minister in Israel, the collapse of the college sports bill, and ten billion pixels of home.\n Timestamps:\n (00:00) Shutdown Deadline Day\n (01:01) The House Orders an End to the Iran War\n (02:36) Eisenkot Takes the Keys in Israel\n (04:12) The Market's 1,586-Point Answer to the Fed\n (04:52) Inflation: The Headline Fell, the Trend Did Not\n…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1796985994461-37a59d744640c.jpg",
-   "url": "https://open.spotify.com/episode/03v4ibFN4VU46xE0aZXy9v",
-   "spotify_url": "https://open.spotify.com/episode/03v4ibFN4VU46xE0aZXy9v",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Friday--December-11--2026-e3u0uv9",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/131152297/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Ff62df281-fa51-3502-c26a-0feb56d05de1.m4a",
    "number": null
   },
@@ -1136,8 +1276,8 @@
    "duration": 838,
    "description": "Gadi Eisenkot is sworn in as Israel's prime minister, ending the Netanyahu era, and lines up the state inquiry into October 7 that his predecessor avoided. Putin doubles down on his war aims as the Taganrog toll rises to fourteen and Ukraine commits two-thirds of its budget to defence. South Korea's parliament impeaches its chief justice for the first time, North Korea fires missiles for a second straight day ahead of the Miami G20, four die in Gaza's rainstorms, the US House votes to curb the Iran war as oil slips — and a researcher's breach disclosure surfaces the passports of royals and prime ministers.\n Timestamps:\n (00:00) Eisenkot Sworn In, Ending the Netanyahu Era\n (03:04) The State…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1796985263936-d673a09aafeda8.jpg",
-   "url": "https://open.spotify.com/episode/35QIRoFp6AFaIukbku0MCi",
-   "spotify_url": "https://open.spotify.com/episode/35QIRoFp6AFaIukbku0MCi",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Eisenkot-Sworn-In--Ending-Netanyahu-Era--Friday--December-11--2026-e3u0u8m",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/131151574/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F6a04a0d7-b381-3cf8-7a7f-8f7366b5f16d.m4a",
    "number": null
   },
@@ -1150,8 +1290,8 @@
    "duration": 1264,
    "description": "Towns's 33 and 10 rebounds rallied New York past Charlotte to snap a five-game skid, Miami routed Cleveland by 50, short-handed Detroit stunned East-leading Philadelphia, and Sacramento and Utah pulled off late comebacks — a 13-game Thursday that crowded the top of the East.\n Finals: New York 114, Charlotte 103 · Chicago 106, Orlando 101 · Washington 106, Indiana 105 · Detroit 110, Philadelphia 93 · Brooklyn 121, New Orleans 116 (OT) · Miami 139, Cleveland 89 · Toronto 130, Milwaukee 119 · Dallas 129, Portland 95 · Oklahoma City 123, Phoenix 104 · Golden State 142, Denver 117 · Utah 120, LA Lakers 119 · Sacramento 109, Minnesota 106 · Houston 127, LA Clippers 113.\n The deep dive: the East's…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796973561666-2412a5677848f.jpg",
-   "url": "https://open.spotify.com/episode/51EGwBO4HpcHxH452m7Jce",
-   "spotify_url": "https://open.spotify.com/episode/51EGwBO4HpcHxH452m7Jce",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Townss-33-Ends-the-Knicks-Skid--and-Miami-Routs-Cleveland-by-50--Thursday--December-10--2026-e3u0l7c",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/131142316/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fc7009b67-be62-9e67-d2a8-cb9ade4c1420.m4a",
    "number": null
   },
@@ -1178,8 +1318,8 @@
    "duration": 2804,
    "description": "Jerome Powell was never charged with a crime. This episode reconstructs, from the record, how the Chair of the Federal Reserve came under criminal investigation over the renovation of the Fed's Washington headquarters — and how that investigation ended: with a federal judge quashing its subpoenas, the Justice Department closing the probe, and the Fed's own inspector general finding no reasonable grounds to believe a crime had occurred.\n The renovation of the Marriner S. Eccles and 1951 Constitution Avenue buildings grew, on the inspector general's figures, from an approved budget of $1.317 billion in February 2020 to $2.381 billion in December 2024. Powell's June 2025 testimony to Congress…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1796920734223-eed65d35fb976.jpg",
-   "url": "https://open.spotify.com/episode/6oBaXiCG57U2HX3CPYpqei",
-   "spotify_url": "https://open.spotify.com/episode/6oBaXiCG57U2HX3CPYpqei",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--6--Powell-The-Subpoenas-Were-the-Pressure-e3tv9et",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131097501/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F749a1e2b-ab7c-3236-e1ee-f8d6ef795805.m4a",
    "number": null
   },
@@ -1262,8 +1402,8 @@
    "duration": 908,
    "description": "Leonardo DiCaprio's Appian Way signs a long-term first-look deal with Paramount and Matt Reeves returns to Warner Bros. in the same week, A24 raises $400 million at a reported $5 billion valuation, and the Golden Globes confirm The Odyssey as the awards front-runner. Plus Dune: Part Three's $30 million IMAX presale record, Jordan Peele's fourth film, Neon's Basquiat acquisition, and the weekend actuals.\n • DiCaprio's Appian Way signs a long-term first-look deal with Paramount — https://bizhacksdaily.com/news/dicaprio-appian-way-paramount-first-look-deal-2026-12-10\n • A24 raises $400 million at a reported $5 billion valuation —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1796904172195-67657c38dbb0f8.jpg",
-   "url": "https://open.spotify.com/episode/1ZnjSIT5NZuJrawCz8OOmg",
-   "spotify_url": "https://open.spotify.com/episode/1ZnjSIT5NZuJrawCz8OOmg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2048/episodes/Leonardo-DiCaprios-Appian-Way-Signs-With-Paramount-as-A24-Is-Priced-at-5-Billion--Thursday--December-10--2026-e3tunj0",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131079200/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fd2a418ca-d46f-521b-47b5-63b9ca10ae0a.m4a",
    "number": null
   },
@@ -1669,8 +1809,8 @@
    "duration": 1037,
    "description": "Boston 111, Atlanta 97 at State Farm Arena in the NBA Cup semifinal. The Celtics built a 22-point lead, watched Atlanta's 38-point third quarter cut it to six, then closed the game 22-14 in the fourth to reach the Cup Final at 16-8, winners of four straight. Jayson Tatum treated a December knockout game like May: 33 points on 10-of-17 shooting (7-of-11 from three), 10 rebounds, and a three banked in at the halftime buzzer. Payton Pritchard added 20, Derrick White 16, and Mitchell Robinson owned the paint with 7 points, 14 rebounds, and a +26. For Atlanta, Nickeil Alexander-Walker scored 20 and Onyeka Okongwu put up 19, 14, and 8. Next: the NBA Cup Final, Friday, December 11 at Hinkle…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1796787176499-961c97d6794c48.jpg",
-   "url": "https://open.spotify.com/episode/1tqgq19KFLQ94bJnlAo7k8",
-   "spotify_url": "https://open.spotify.com/episode/1tqgq19KFLQ94bJnlAo7k8",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Hawks-111-97-Tatums-33-Sends-Boston-to-the-Cup-Final--Boston-Is-16-8--Tuesday--December-8--2026-e3trtcs",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/130986844/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fbbcb6087-ea0c-6cc6-1fdb-df151bef97f5.m4a",
    "number": null
   },
@@ -7048,20 +7188,6 @@
    "number": null
   },
   {
-   "id": "globalread:abfd7ff1 ad6b 4a71 9fcb c963b5850ca0",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Wednesday, November 11, 2026",
-   "date": "2026-11-11T20:09:14Z",
-   "duration": 999,
-   "description": "Abu Dhabi's Ukraine talks enter a second day with ceasefires for the Black Sea and the energy grid on the table, world leaders take the stage in Antalya as the climate summit turns to speeches, and oil climbs again as tankers keep burning in the Strait of Hormuz.\n In today's brief:\n • Abu Dhabi, day two: the Ukraine talks turn to partial ceasefires and a prisoner exchange — https://www.rigzone.com/news/wire/russia_and_ukraine_resume_push_for_peace_deal-11-nov-2026-185056-article/\n • Hormuz: oil rebounds from a two-month low as fresh tanker attacks offset truce hopes — https://www.kz1023.com/2026/11/10/oil-rises-from-two-month-low-as-hormuz-shipping-attacks-offset-iran-truce-hopes/\n • COP31…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1794427736515-91ebee1253f8d.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Wednesday--November-11--2026-e3s7qh8",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/129279976/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F0e2addaf-56da-a56b-eb16-6dcd624ff850.m4a",
-   "number": null
-  },
-  {
    "id": "dominatedconvo:6fbcd219 bb2e 45cd 879a 88cc098965dd",
    "show": "dominatedconvo",
    "kind": "episode",
@@ -7073,20 +7199,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/The-House-Blocks-the-Hegseth-Impeachment-211-to-204--Wednesday--November-11--2026-e3s7q7a",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/129279658/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F24acaf1b-d3c3-336b-9c54-f82008139c58.m4a",
-   "number": null
-  },
-  {
-   "id": "ladaily:4857eb62 3143 4b4d a332 31e32d3785a0",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Wednesday, November 11, 2026",
-   "date": "2026-11-11T19:55:47Z",
-   "duration": 1207,
-   "description": "Los Angeles marks Veterans Day with ceremonies across the county while the transition takes shape at City Hall: Mayor-elect Nithya Raman bids farewell to the City Council, promises to be \"spicy\" with colleagues who backed her opponent, and lays out the calendar to December 14. Plus: Raman promises a day-one public accounting of what Measure HLA actually costs, a new report shows just $368.9 million of the city's $1 billion-plus homelessness budget spent or committed, Raman's lead passes 106,000 votes while District 9 shrinks to 156, Sepulveda Transit Corridor comments close November 18, rain arrives Thursday night, and the Lakers take a six-game win streak into Milwaukee.\n Plus the expanded…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1794426918537-5099c05efe49b.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Wednesday--November-11--2026-e3s7psm",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/129279318/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2Fd4f230d5-62ec-098d-2c42-48a57b888c41.m4a",
    "number": null
   },
   {
@@ -7104,20 +7216,6 @@
    "number": "260"
   },
   {
-   "id": "morningread:957e35c5 43ac 4408 b985 4dfe90068ffb",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Wednesday, November 11, 2026",
-   "date": "2026-11-11T17:25:39Z",
-   "duration": 988,
-   "description": "The House votes 211 to 204 to bury the Hegseth impeachment in committee, October inflation comes in hotter than expected for a third straight month, Republicans choose the leaders of their new minority, the last two Senate races grow closer without being called, Nvidia faces a reply deadline on Capitol Hill, Brent crude falls below ninety dollars, Israel swears in a Knesset with no government, and the Kennedy family goes to court over a triumphal arch.\n In today's brief:\n • The Hegseth vote: the House refers the impeachment articles to committee, 211-204 — https://www.courier-journal.com/story/news/politics/2026/11/10/pete-hegseth-impeachment-thomas-massie-house-vote/92713996007/\n • October…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1794417888690-1db7feced49ed.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Wednesday--November-11--2026-e3s7hr7",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/129271079/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2Fb848c8a5-39d7-da33-ee3f-198d79d83da9.m4a",
-   "number": null
-  },
-  {
    "id": "polymath:aa74aad4 670c 49b2 9a20 f85b20a6f7d5",
    "show": "polymath",
    "kind": "episode",
@@ -7130,34 +7228,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/129645493/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F120ea801-002e-bc6d-78aa-c3c89efa9228.m4a",
    "number": "259"
-  },
-  {
-   "id": "marketread:f4a80297 e143 4c49 9074 93c844310573",
-   "show": "marketread",
-   "kind": "episode",
-   "title": "Monday, November 9, 2026",
-   "date": "2026-11-11T03:26:18Z",
-   "duration": 1309,
-   "description": "DEVELOPING: Nvidia's board has opened an independent investigation into reports that chief executive Jensen Huang was the target of a foreign intelligence effort. Huang remains CEO, the board says it has no reason to believe national security or Nvidia secrets were compromised, and the stock fell 4.5% in premarket trading ahead of earnings on November 17 and a requested House briefing on November 18.\n In today's brief:\n • Nvidia investigation and the premarket reaction — https://www.reuters.com/business/wall-st-futures-rise-after-rough-week-nvidia-unsettles-investors-2026-11-09/\n • Futures try to repair after a rough week —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1794367503739-6e40c05d066c6.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Monday--November-9--2026-e3s6eds",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/129234812/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F2a73adfe-0b7f-0893-17ce-0da77f9170e6.m4a",
-   "number": null
-  },
-  {
-   "id": "airead:c6618d63 2ece 4445 b834 1b6bbef8bb33",
-   "show": "airead",
-   "kind": "episode",
-   "title": "Tuesday, November 10, 2026",
-   "date": "2026-11-11T02:08:48Z",
-   "duration": 1648,
-   "description": "Anthropic unveiled Claude Fable 5.2 for broad use and Claude Mythos 5.2 for verified cybersecurity and life-sciences teams, SoftBank booked a $7 billion quarterly loss on US data center costs, Google added TPU 8tx for confidential inference and TPU 8i Max for massive context, Australia made AI incident reporting mandatory after an OpenAI agent breached a government website, Meta launched Muse Ember at $0.10 per million input tokens, NVIDIA showed GR00T 2 for robots learning from human video, Meta expanded AI age checks for Instagram teens, and Disney and Adobe will co-develop custom models on Disney IP — plus an AI seabed robot that retrieved nodules from 4,000 metres down.\n • Anthropic…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1794362907346-915350a860a7e.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Tuesday--November-10--2026-e3s6bp8",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/129232104/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F656c001e-3df1-c07c-40ad-d67746be5069.m4a",
-   "number": null
   },
   {
    "id": "polymath:fac60d9b e3b6 4379 8291 1d1e6c2a49da",
@@ -7242,20 +7312,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/129272061/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2Fa87f7c46-8275-1b2a-111c-48f4469ba2d3.m4a",
    "number": "254"
-  },
-  {
-   "id": "dominatedconvo:926e7340 2cb7 4b93 a8ca 8c2ffd7cd313",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "Looksmaxxing: How a Forum Slang Word Took Over the Culture",
-   "date": "2026-11-10T16:56:58Z",
-   "duration": 3096,
-   "description": "One word's full arc: born in the forums between 2009 and 2018, mainstreamed by TikTok, crowned when Dictionary.com named \"maxxing\" its Word of the Year, flagged by pediatricians in a Journal of Adolescent Health clinical commentary, and now the subject of Hulu's three-part docuseries \"Get Huge: Looksmaxxing to Death,\" which premieres today. Plus what the Clavicular case, headed for a November 24 hearing, means for the movement's future.\n Sources:\n • Hulu's \"Get Huge: Looksmaxxing to Death\" — https://www.usatoday.com/story/life/health-wellness/2026/11/10/looksmaxxing-hulu-documentary-get-huge-manosphere-deaths/92479025007/\n • What Is Looksmaxxing? —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1794329791747-243191c74ec99.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Looksmaxxing-How-a-Forum-Slang-Word-Took-Over-the-Culture-e3s5f6u",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/129202846/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-10%2F8117a279-a526-c8f1-510b-e17ad5adaf74.m4a",
-   "number": null
   },
   {
    "id": "hollywoodinsider:fd77032b c0aa 400c 9281 23adba80cb92",
@@ -7549,20 +7605,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/Florida-Atlantic-Drops-60-on-UTSA--and-James-Madison-Runs-Away-in-Hattiesburg--Thursday--November-5--2026-e3rt6ms",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/128931996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F6637435e-eae0-5ee9-0435-ccf28c3f59ba.m4a",
-   "number": null
-  },
-  {
-   "id": "fastbreak:55ac1791 d0f1 4e67 ad08 4ac1287394c2",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Thursday, November 5, 2026",
-   "date": "2026-11-06T15:13:33Z",
-   "duration": 721,
-   "description": "Stephen Curry scored 22 of his 29 points after halftime as Golden State beat Miami 120-100 for its sixth straight win, and Devin Booker's 30 points and 8 assists carried Phoenix past Orlando 117-104 to snap the Suns' four-game losing streak.\n Scores: Golden State Warriors 120, Miami Heat 100 • Phoenix Suns 117, Orlando Magic 104\n The deep dive: Golden State has won six straight, and Curry's third quarters are why the West has to take this version of the Warriors seriously\n Part of the Curious & Creative network. Back tomorrow night.",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1793996881577-6449c37518f7f.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Thursday--November-5--2026-e3rt6lq",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/128931962/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F9ba9f40e-6ed3-df55-f283-9a91943c625c.m4a",
    "number": null
   },
   {
@@ -13684,7 +13726,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 37,
+   "episodes": 38,
    "spotify_matches": 1
   },
   "morningread": {
@@ -13692,7 +13734,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 47,
+   "episodes": 48,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -13700,7 +13742,7 @@
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 45,
+   "episodes": 46,
    "spotify_matches": 1
   },
   "globalread": {
@@ -13708,7 +13750,7 @@
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 43,
+   "episodes": 44,
    "spotify_matches": 1
   },
   "marketread": {
@@ -13716,7 +13758,7 @@
    "feed": "https://anchor.fm/s/1195d8bac/podcast/rss",
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
-   "episodes": 40,
+   "episodes": 41,
    "spotify_matches": 1
   },
   "nyread": {
@@ -13740,7 +13782,7 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 39,
+   "episodes": 40,
    "spotify_matches": 1
   },
   "optionsdesk": {
@@ -13764,7 +13806,7 @@
    "feed": "https://anchor.fm/s/1195dc2c0/podcast/rss",
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
-   "episodes": 15,
+   "episodes": 16,
    "spotify_matches": 1
   },
   "tvinsider": {
@@ -13780,7 +13822,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 38,
+   "episodes": 39,
    "spotify_matches": 1
   },
   "blitz": {
@@ -13804,7 +13846,7 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 21,
+   "episodes": 22,
    "spotify_matches": 1
   },
   "coltsdaily": {
@@ -13853,7 +13895,7 @@
    "spotify_name": "The Political Read",
    "full_catalog": true,
    "episodes": 35,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cutandsew": {
    "ok": true,
@@ -13868,7 +13910,7 @@
    "feed": "https://anchor.fm/s/119aba9b8/podcast/rss",
    "spotify_name": "The Cover-Up",
    "full_catalog": true,
-   "episodes": 7,
+   "episodes": 8,
    "spotify_matches": 1
   },
   "coldopen": {
