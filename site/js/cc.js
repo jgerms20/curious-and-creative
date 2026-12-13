@@ -45,16 +45,16 @@
   const PAGES = [
     { label: "Home", href: "index.html", footer: false, words: "home front page latest" },
     { label: "About", href: "pages/about.html", nav: true, words: "about our story who joshua janel founders co-founders team company" },
+    { label: "Our Standards", href: "pages/manifesto.html", nav: true, words: "our standards manifesto mission ai-native ai native taste standards accuracy journalism principles corrections request a show ideas" },
     { label: "Network", full: "Curious & Creative Network", group: "cc", href: "pages/shows.html", nav: true, menu: "shows", words: "the network media network shows podcasts social channels hosts curious + creative network listen episodes spotify apple youtube flagship regular culture news reads sports industry jazz riff morning read la daily global read business of hollywood fast break gamecocks daily columbia zeitgeist opening bell tech read primetime political read bracketology cut and sew cover-up cold open cooked books following the money investigative journalism" },
     { label: "Productions", full: "Curious & Creative Productions", group: "cc", href: "pages/studio.html", nav: true, words: "productions curious and creative productions events event planning event production event coverage packages branding brand identity content the studio production photography event coverage events videography video editing podcast production websites website build hire work with us" },
     { label: "Strategy", full: "Curious & Creative Strategy", group: "cc", href: "pages/consultancy.html", nav: true, words: "strategy consulting consultancy research data polling surveys forecasting forecast trends audience campaign brand strategy cultural strategy culture audience content systems podcast strategy ai workflow ai enablement training gen alpha intelligence lab research cultural opportunity sprint ai workflow audit podcast strategy sprint fractional creative strategy" },
-    { label: "Our Standards", href: "pages/manifesto.html", nav: true, words: "our standards manifesto mission ai-native ai native taste standards accuracy journalism principles corrections request a show ideas" },
+    { label: "Shop", nav: true, href: "pages/shop.html", words: "shop store buy order prints art artwork janel joshua" },
     { label: "Contact", href: "pages/contact.html", nav: true, words: "contact email inquiry hello hire work with us pitch guest press request a show" },
-    { label: "Podcast Services", href: "pages/podcast-services.html", words: "podcast services start a podcast podcast production company show development end-to-end production video production strategy marketing audience growth production management training consulting workshops partner hire" },
-    { label: "Shop", href: "pages/shop.html", words: "shop store buy order prints art artwork janel joshua" },
-    { label: "Archive", href: "pages/archive.html", words: "archive every episode all back catalog history" },
-    { label: "Videos", href: "pages/videos.html", words: "videos youtube watch approachable ai video episodes" },
-    { label: "Writing", href: "pages/writing.html", words: "writing substack essays newsletter posts" },
+    { label: "Podcast Services", footer: false, href: "pages/podcast-services.html", words: "podcast services start a podcast podcast production company show development end-to-end production video production strategy marketing audience growth production management training consulting workshops partner hire" },
+    { label: "Archive", footer: false, href: "pages/archive.html", words: "archive every episode all back catalog history" },
+    { label: "Videos", footer: false, href: "pages/videos.html", words: "videos youtube watch approachable ai video episodes" },
+    { label: "Writing", footer: false, href: "pages/writing.html", words: "writing substack essays newsletter posts" },
     { label: "Photography", href: "pages/studio.html#photography", footer: false, words: "photography photos gallery portraits fashion events rio landscapes travel views by germ" },
   ];
   CC.PAGES = PAGES;
@@ -72,7 +72,7 @@
 
   /* ---------------- chrome: header / drawer / search / footer ---------------- */
   const navLink = (href, label) => {
-    const here = page && (href === `pages/${page}.html` || (page === "index" && href === "index.html") || (page === "podcast-services" && href === "pages/studio.html"));
+    const here = page && (href === `pages/${page}.html` || (page === "index" && href === "index.html") || (page === "podcast-services" && href === "pages/studio.html") || ((page === "writing" || page === "videos") && href === "pages/consultancy.html") || (page === "archive" && href === "pages/shows.html"));
     return `<a href="${url(href)}"${here ? ' aria-current="page"' : ""}>${label}</a>`;
   };
   // a nav item with a dropdown panel (filled once the data loads); opens on hover or keyboard focus
@@ -81,10 +81,31 @@
       ${navLink(p.href, p.label).replace("<a ", '<a aria-haspopup="true" aria-expanded="false" ')}
       <div class="hdr__menu" data-nav-menu="${p.menu}">
         <div class="hdr__menu-list"></div>
-        <p class="hdr__menu-foot"><a href="${url("pages/manifesto.html")}">Our Standards →</a><a href="${url(p.href + "#network")}">The network map →</a><a href="${url(p.href)}">All shows →</a><a href="${url("pages/archive.html")}">Every episode →</a></p>
+        <p class="hdr__menu-foot"><a href="${url(p.href + "#network")}">The network map →</a><a href="${url(p.href)}">All shows →</a></p>
       </div>
     </div>`);
 
+
+  // the hamburger drawer: seven sections, each folding in its sub-pages (Nov 13 consolidation)
+  const MENU = [
+    { label: "About", href: "pages/about.html", kids: [["Our story", "pages/about.html#about-story-h"], ["The team", "pages/about.html#team"], ["Founders' experience", "pages/about.html#about-xp-h"]] },
+    { label: "Our Standards", href: "pages/manifesto.html", kids: [["The manifesto", "pages/manifesto.html"], ["How the Network holds to it", "pages/manifesto.html#standards"], ["Request a show", "pages/manifesto.html#request"]] },
+    { label: "Curious & Creative Network", href: "pages/shows.html", shows: true, kids: [["All shows", "pages/shows.html#shows-list"], ["Network map", "pages/shows.html#network"], ["Newsletter", "pages/shows.html#newsletter"]] },
+    { label: "Productions", href: "pages/studio.html", kids: [["Events", "pages/studio.html#events"], ["Photography", "pages/studio.html#photography"], ["Editing & post", "pages/studio.html#editing"], ["Podcast services", "pages/podcast-services.html"], ["Websites & branding", "pages/studio.html#websites"], ["Packages", "pages/studio.html#packages"]] },
+    { label: "Strategy", href: "pages/consultancy.html", kids: [["What we do", "pages/consultancy.html#offers"], ["Research we build", "pages/consultancy.html#lab"], ["How we work", "pages/consultancy.html#engage"]], pov: [["Writing", "pages/writing.html"], ["Videos", "pages/videos.html"]] },
+    { label: "Shop", href: "pages/shop.html", note: "Prints and art" },
+    { label: "Contact", href: "pages/contact.html", note: "admin@curiousandcreative.co" },
+  ];
+  const drawerNav = () => MENU.map((m, i) => {
+    const amp = (s) => s.replace(/&(?!amp;)/g, "&amp;");
+    const kids = (m.kids || []).map(([l, h]) => `<a href="${url(h)}">${amp(l)}</a>`).join("")
+      + (m.shows ? `<div class="dmenu__shows" data-drawer-shows></div>` : "")
+      + (m.pov ? `<span class="dmenu__k">Our POV</span>${m.pov.map(([l, h]) => `<a href="${url(h)}">${amp(l)}</a>`).join("")}` : "");
+    return `<div class="dmenu${kids ? "" : " dmenu--plain"}">
+      <div class="dmenu__row"><a class="dmenu__top" href="${url(m.href)}">${amp(m.label)}</a>${kids ? `<button class="dmenu__tog" type="button" aria-expanded="false" aria-controls="dm${i}" aria-label="Show ${amp(m.label)} pages"><span aria-hidden="true"></span></button>` : (m.note ? `<span class="dmenu__note">${amp(m.note)}</span>` : "")}</div>
+      ${kids ? `<div class="dmenu__kids" id="dm${i}" hidden>${kids}</div>` : ""}
+    </div>`;
+  }).join("");
   const navHTML = () => PAGES.filter((p) => p.nav).map(navItem).join("");
   const fullName = (p) => (p.full || p.label).replace(/&(?!amp;)/g, "&amp;");
 
@@ -105,7 +126,7 @@
     <footer class="ftr wrap">
       <div class="ftr__bar">
         <a class="wordmark" href="${url("index.html")}"><span class="the">The</span><span class="g">Curious</span><span class="a">&amp;</span><span class="p">Creative</span><span class="co">Co.</span></a>
-        <nav class="ftr__links" aria-label="Footer">${PAGES.filter((p) => p.footer !== false).map((p) => `<a href="${url(p.href)}">${fullName(p)}</a>`).join("")}</nav>
+        <nav class="ftr__links" aria-label="Footer">${PAGES.filter((p) => p.footer !== false).map((p) => `<a href="${url(p.href)}">${fullName({ label: p.label })}</a>`).join("")}</nav>
         <p class="ftr__copy">© ${new Date().getFullYear()} The Curious &amp; Creative Company</p>
       </div>
       <p class="ftr__sign">Built curious. Made creative. · <a href="${url("backstage/")}" style="opacity:.7">Team</a></p>
@@ -118,14 +139,12 @@
         <a class="wordmark" href="${url("index.html")}"><span class="the" style="color:#fff">The</span><span class="g" style="color:#5BD36B">Curious</span><span class="a">&amp;</span><span class="p" style="color:#FF6FB0">Creative</span><span class="co">Co.</span></a>
         <button class="icon-btn" type="button" data-close-drawer aria-label="Close menu">${icon.close}</button>
       </div>
-      <nav class="drawer__nav" aria-label="Menu">${PAGES.map((p) => `<a href="${url(p.href)}">${fullName(p)}</a>`).join("")}</nav>
-      <div><h3>Our shows</h3><div class="drawer__shows" data-drawer-shows></div></div>
-      <div><h3>Find us</h3><div class="drawer__social">
-        <a href="mailto:admin@curiousandcreative.co">admin@curiousandcreative.co</a>
+      <nav class="drawer__nav" aria-label="Menu">${drawerNav()}</nav>
+      <div class="drawer__social">
+        <a href="mailto:admin@curiousandcreative.co">Email us</a>
         <a href="${url("index.html#newsletter")}">Newsletter</a>
-        <a href="https://www.youtube.com/@Approachable.A.I" target="_blank" rel="noopener">Approachable AI on YouTube</a>
         <a href="https://joshuamgerman.com" target="_blank" rel="noopener">joshuamgerman.com</a>
-      </div></div>
+      </div>
     </aside>
     <div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
       <div class="search__in">
@@ -190,6 +209,12 @@
     dd.addEventListener("focusout", (e) => { if (!dd.contains(e.relatedTarget)) set(false); });
     dd.addEventListener("keydown", (e) => { if (e.key === "Escape" && dd.classList.contains("is-open")) { set(false); hush = document.activeElement !== trigger; trigger.focus(); } });
   });
+  // drawer sections: one open at a time
+  drawerEl.querySelectorAll(".dmenu__tog").forEach((btn) => btn.addEventListener("click", () => {
+    const open = btn.getAttribute("aria-expanded") !== "true";
+    drawerEl.querySelectorAll(".dmenu__tog").forEach((o) => { o.setAttribute("aria-expanded", "false"); document.getElementById(o.getAttribute("aria-controls")).hidden = true; o.closest(".dmenu").classList.remove("is-open"); });
+    btn.setAttribute("aria-expanded", String(open)); document.getElementById(btn.getAttribute("aria-controls")).hidden = !open; btn.closest(".dmenu").classList.toggle("is-open", open);
+  }));
   const closeDrawer = () => { scrim.classList.remove("is-open"); closeLayer(drawerEl); document.querySelectorAll("[data-open-drawer]").forEach((b) => b.setAttribute("aria-expanded", "false")); };
   CC.openSearch = (q) => {
     if (drawerEl.classList.contains("is-open")) closeDrawer();
@@ -458,7 +483,12 @@
       <span class="ph">${catCount[k]}</span><span><b>${esc(CC.categories[k] || "More shows")}</b><small>${catCount[k]} shows on the network</small></span></a>`).join("");
 
     const ds = document.querySelector("[data-drawer-shows]");
-    if (ds) ds.innerHTML = data.shows.map((s) => `<a href="${CC.showHref(s)}" data-show="${s.key}">${s.art ? `<img src="${CC.art(s)}" alt="" loading="lazy">` : '<span class="ph"></span>'}${esc(s.name)}</a>`).join("");
+    if (ds) {
+      const flag = data.shows.filter((s) => s.tier !== "secondary");
+      const groups = [["Flagships", flag, "pages/shows.html#shows-list"]].concat(Object.keys(CC.categories).map((k) => [CC.categories[k], data.shows.filter((s) => s.tier === "secondary" && s.category === k), `pages/shows.html#cat-${k}`]));
+      ds.innerHTML = groups.filter(([, l]) => l.length).map(([label, l, h]) => `<details class="dshows"><summary>${esc(label)} <small>${l.length}</small></summary>
+        <div>${l.map((s) => `<a href="${CC.showHref(s)}"><img src="${esc(CC.art(s))}" alt="" loading="lazy" width="28" height="28">${esc(s.name)}</a>`).join("")}<a class="dshows__all" href="${url(h)}">See ${esc(label.toLowerCase())} →</a></div></details>`).join("");
+    }
     if (input.value) runSearch();
     const qp = new URLSearchParams(location.search).get("q");
     if (qp && page !== "archive") CC.openSearch(qp);
