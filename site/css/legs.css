@@ -314,3 +314,13 @@
 .ps-steps span { color: var(--ink-soft); }
 @media (max-width: 860px) { .ps-start { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .ps-slate a { transition: none; } }
+
+/* Strategy: Our POV (writing + videos) */
+.pov__grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+.pov__card { display: grid; gap: .5rem; padding: clamp(1.1rem, 3vw, 1.6rem); border-radius: var(--card-r); background: var(--c); color: var(--t); transition: transform var(--speed) var(--ease); }
+.pov__card:hover { transform: translateY(-3px); }
+.pov__card .eyebrow { color: inherit; opacity: .75; }
+.pov__card b { font-size: clamp(1.3rem, 2.6vw, 1.9rem); font-weight: 900; font-stretch: 80%; line-height: 1.05; text-transform: uppercase; }
+.pov__go { font-weight: 850; }
+@media (max-width: 640px) { .pov__grid { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { .pov__card { transition: none; } }
