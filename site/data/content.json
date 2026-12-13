@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:55:56Z",
+ "generated_at": "2026-12-13T08:47:11Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-10T02:46:22Z",
-   "count": 307
+   "latest": "2026-12-12T21:43:56Z",
+   "count": 308
   },
   {
    "key": "approachable",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -736,8 +736,8 @@
    "complete": true,
    "art": "assets/art/cfbdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
-   "latest": "2026-12-09T06:48:38Z",
-   "count": 23
+   "latest": "2026-12-13T00:54:43Z",
+   "count": 24
   },
   {
    "key": "cbbdaily",
@@ -789,8 +789,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-   "latest": "2026-12-11T13:45:32Z",
-   "count": 25
+   "latest": "2026-12-12T20:23:09Z",
+   "count": 26
   },
   {
    "key": "gamecockshoops",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-11T12:56:46Z",
-   "count": 35
+   "latest": "2026-12-12T12:38:40Z",
+   "count": 36
   },
   {
    "key": "cutandsew",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-12-02T13:06:00Z",
    "count": 3
   },
@@ -974,6 +974,48 @@
  ],
  "episodes": [
   {
+   "id": "cfbdaily:b98825f6 3dc6 4f12 b176 2cd683518c15",
+   "show": "cfbdaily",
+   "kind": "episode",
+   "title": "Army Rallies Past Navy in a Fourth-Quarter Classic, and the Heisman Stage Is Set in New York | Saturday, December 12, 2026",
+   "date": "2026-12-13T00:54:43Z",
+   "duration": 1288,
+   "description": "Army scored 10 unanswered points in the fourth quarter to beat Navy 27-24 in the 127th Army-Navy Game at MetLife Stadium — Bryson Luter ran for 188 yards and converted two late fourth-and-1s, Noah Dolbin's one-handed catch tied it, Jack Bousum's strip sack set up the winning field goal, and Navy's season ended one win short of a bowl. Plus Prairie View A&M's Celebration Bowl championship, the FCS quarterfinal picture, and a Heisman preview on the night the trophy is awarded in New York.\n Segments: the synthesis — what a standalone Army-Navy Saturday meant; key results and what they mean; the awards watch — Smith, Dampier, Lopez, Mensah; the playoff picture with the field set; first-round…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1797123248490-fd25e43ced087.jpg",
+   "url": "https://open.spotify.com/episode/1ZEQfOetzk5xoGydEATCEf",
+   "spotify_url": "https://open.spotify.com/episode/1ZEQfOetzk5xoGydEATCEf",
+   "audio": "https://anchor.fm/s/119609a7c/podcast/play/131270280/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F6f781dec-4212-060e-167d-6b8f8b6acf52.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:708ddbd8 728f 42bf 82e0 54b2c1936025",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#314 Raman's First Seven: The Women Who Will Run Los Angeles City Hall",
+   "date": "2026-12-12T21:43:56Z",
+   "duration": 2796,
+   "description": "Mayor-elect Nithya Raman stood at City Hall on December 11, 2026, and introduced the first seven senior leaders of her administration. All seven are women. Together they will run her office, shape her policy agenda, and lead Los Angeles through homelessness, housing, and a difficult budget.\n Andrea Campbell Conant will serve as chief of staff. Amanda Daflos will serve as interim chief operating officer. Tessa Wick, Anna Hovasapian, Lauren Perez-Rangel, Mashael Majid, and Sarah Solon will lead external strategy, policy advocacy, public engagement, the new HOPE housing office, and social services.\n This episode follows each woman's path to City Hall, explains what each appointment controls on…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797111650077-c0e040a13612a8.jpg",
+   "url": "https://open.spotify.com/episode/1Y2ITx88u8DwUSzhVA4CFl",
+   "spotify_url": "https://open.spotify.com/episode/1Y2ITx88u8DwUSzhVA4CFl",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131262930/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F4e4dd581-b554-7d3d-53ea-d08c5b59ce40.m4a",
+   "number": "314"
+  },
+  {
+   "id": "gamecocksdaily:48334b4e c44c 41ce ac2d 48f21053b93a",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "Tournebize Dunks, Seven in Double Figures: South Carolina Is 12-0 | Saturday, December 12, 2026",
+   "date": "2026-12-12T20:23:09Z",
+   "duration": 585,
+   "description": "No. 1 South Carolina 116, Wofford 49 at Colonial Life Arena: the Gamecocks are 12-0 after a wire-to-wire rout — 31-10 after one quarter, 61-22 at halftime, and a program-history dunk in the third.\n Inside: what decided it (Wofford held to 21.0% shooting, 23 turnovers, outrebounded 54-28 and outscored 44-12 in the paint) / Alicia Tournebize's two-handed dunk — only the second dunk in program history, after Ashlyn Watkins / seven Gamecocks in double figures, led by Jerzy Robinson's 17 and Joyce Edwards' 16 in 15 minutes / Kelsi Andrews back on the floor in limited minutes (DEVELOPING) / what 12-0 means, and the look ahead to UAlbany on Dec. 16 and the Las Vegas weekend against UCLA and Notre…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797106942194-ee63c4d68ba9d.jpg",
+   "url": "https://open.spotify.com/episode/1HU1tmRmgMFP9HOy8kGQT7",
+   "spotify_url": "https://open.spotify.com/episode/1HU1tmRmgMFP9HOy8kGQT7",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/131260200/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fc0e423bb-aa55-b925-740f-599b0408aa9e.m4a",
+   "number": null
+  },
+  {
    "id": "coverup:d7ddef83 680e 4126 b70b 0c31ae6ad308",
    "show": "coverup",
    "kind": "episode",
@@ -999,6 +1041,20 @@
    "url": "https://open.spotify.com/episode/2Iem4yEfbBZUugI99v10ry",
    "spotify_url": "https://open.spotify.com/episode/2Iem4yEfbBZUugI99v10ry",
    "audio": "https://anchor.fm/s/119799630/podcast/play/131239377/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fe433c155-d30c-018a-64d1-73f50c3a6093.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:d9f9d0fe 20da 4226 ad45 eb126d6c3f33",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Saturday, December 12, 2026",
+   "date": "2026-12-12T12:38:40Z",
+   "duration": 1478,
+   "description": "The government will not shut down this weekend. The Senate passed the House's narrow funding bill 82-14 on Friday night, hours before the midnight deadline — after Senator Rick Scott's daylight-saving hold nearly derailed it and President Trump personally nudged him to stand down. The bill funds most agencies through March 19, when Democrats will control both chambers, and it postpones every big fight — Iran money, defense money, oversight — into a Congress with different owners. Today, Louisiana voters decide the final two House seats of the 2026 election.\n 0:13 Welcome — a twilight Congress in one day\n3:00 The lead: the Senate passes the stopgap, 82-14, with hours to spare\n4:03 The Scott…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797079090241-99ef14b914e83.jpg",
+   "url": "https://open.spotify.com/episode/6wr5WYJcEkpsK13vpSjHvW",
+   "spotify_url": "https://open.spotify.com/episode/6wr5WYJcEkpsK13vpSjHvW",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/131235859/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F442ba72b-3c72-d1c6-2793-f625b1c3a6ce.m4a",
    "number": null
   },
   {
@@ -1094,8 +1150,8 @@
    "duration": 621,
    "description": "Boston beats San Antonio 94-84 at Hinkle Fieldhouse in Indianapolis to win its first NBA Cup. Paul George scored 15 of his 22 points in the fourth quarter, Jayson Tatum was named Cup MVP with 14 points, 18 rebounds and 7 assists, and Victor Wembanyama's game-high 30 points and 14 rebounds were not enough for the Spurs, who lost De'Aaron Fox to a right hamstring injury in the third quarter.\n Final: Boston Celtics 94, San Antonio Spurs 84 — the night's only game.\n The deep dive: Boston's depth beat the league's best team — the Celtics won a title game with structure, defense and five turnovers while San Antonio's supporting cast failed Wembanyama again.\n Timestamps:\n (00:00) Boston Wins the…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797054978595-3107432b045fe8.jpg",
-   "url": "https://open.spotify.com/episode/7rBy7znS8OxMDQbXLwDDVp",
-   "spotify_url": "https://open.spotify.com/episode/7rBy7znS8OxMDQbXLwDDVp",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Georges-Fourth-Quarter-Wins-Boston-the-NBA-Cup--and-Wembanyamas-30-Is-Not-Enough--Friday--December-11--2026-e3u2se0",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/131215232/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2Fbbe20275-a6b2-2972-ca17-666b6f9d3ca6.m4a",
    "number": null
   },
@@ -1136,8 +1192,8 @@
    "duration": 658,
    "description": "No. 1 South Carolina women's basketball returns from exam week to host Wofford on Saturday, football's Dylan Stewart declares for the 2027 NFL Draft and skips the bowl, and the 8-1 men host Youngstown State in the second half of a Colonial Life Arena doubleheader.\n Timestamps:\n (00:00) Welcome to Gamecocks Daily\n (00:18) Women's Basketball: The Wofford Prep\n (04:05) Football: Dylan Stewart Declares for the NFL Draft\n (06:58) Men's Basketball: Youngstown State and the Repeatable Formula\n (08:23) Around Carolina: Mika Habel, First Team All-American\n (09:44) Look Forward\n Unofficial and independent; not affiliated with the University of South Carolina or the SEC.\n Part of the Curious &…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1796996708245-c3c070b1d9f8d.jpg",
-   "url": "https://open.spotify.com/episode/4X9wvY8AsNEH9V8VSQNDRK",
-   "spotify_url": "https://open.spotify.com/episode/4X9wvY8AsNEH9V8VSQNDRK",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/No--1-Returns-Against-Wofford--Stewart-Heads-to-the-NFL-South-Carolina-Is-11-0--Friday--December-11--2026-e3u1a5h",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/131163761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F7421df5c-ef50-0764-f6ba-802eebf27bdc.m4a",
    "number": null
   },
@@ -1497,12 +1553,12 @@
    "kind": "episode",
    "title": "#310 Youlin Chen: The American Seismologist Secretly Tried in Beijing on Espionage Charges",
    "date": "2026-12-10T02:46:22Z",
-   "duration": 1313,
+   "duration": 2976,
    "description": "Youlin Chen, 54, is a Chinese-born American seismologist based in Boston who became a U.S. citizen in 2011. His research examined the seismic signatures of North Korea's six underground nuclear tests, work that produced a December 2020 technical report for the State Department's arms control bureau. The report's cover page states it was approved for public release.\n Chen was arrested by Chinese state security officers at Beijing's international airport on November 5, 2024, as he prepared to fly home after visiting family and lecturing at two universities. He was charged with espionage on May 1, 2025. His wife, Yufang Rong, says he was interrogated more than 100 times about his work, and…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1796870675255-36093851618bc.jpg",
-   "url": "https://open.spotify.com/episode/5FzXZcR1IGGU7I7GrjRXJC",
-   "spotify_url": "https://open.spotify.com/episode/5FzXZcR1IGGU7I7GrjRXJC",
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131056353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2Fc35e6090-d4d4-11fd-637d-9bb6e100989b.m4a",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/310-Youlin-Chen-The-American-Seismologist-Secretly-Tried-in-Beijing-on-Espionage-Charges-e3tu191",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131056353/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F777f4dce-d3ef-c288-5162-a91c5f771257.m4a",
    "number": "310"
   },
   {
@@ -1781,8 +1837,8 @@
    "duration": 949,
    "description": "The final College Football Playoff rankings are out and the field is set: Georgia, Utah, Notre Dame and Wake Forest take the byes, Texas, Tennessee, Miami and BYU host first-round games, and unranked Boise State takes the No. 12 seed while No. 12 USC stays home. We break down what the committee signaled, the seeding fight that sent Big Ten champion Indiana on the road to Provo and drew a \"corrupted and rigged\" response, the four Heisman finalists, South Carolina's Birmingham Bowl date with East Carolina, Michigan's firing of Kyle Whittingham, and our first-round picks.\n Segments: The Final Rankings • Synthesis: What the Board Tells Us • The Playoff Picture and the Boise State Footnote • The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1796798835037-0c4e5e60315b78.jpg",
-   "url": "https://open.spotify.com/episode/0gIRbopNwdaNBrJYtpISfL",
-   "spotify_url": "https://open.spotify.com/episode/0gIRbopNwdaNBrJYtpISfL",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/The-Field-Is-Set--Indiana-Is-Furious--and-Boise-State-Is-In-Without-a-Ranking--Tuesday--December-8--2026-e3ts4e8",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/130994056/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-9%2Fcfff576d-b197-77ca-bb15-594a61552bd5.m4a",
    "number": null
   },
@@ -2970,7 +3026,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -4215,7 +4271,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7171,20 +7227,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Wednesday--November-11--2026-e3s7r4v",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/129280607/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2F3af2ba6a-2cc1-e9da-8e84-2a22d641007b.m4a",
-   "number": null
-  },
-  {
-   "id": "politicalread:8c6866c4 060f 42ce 9f81 c2c47981b3d1",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Wednesday, November 11, 2026",
-   "date": "2026-11-11T20:16:05Z",
-   "duration": 792,
-   "description": "The Republican House used one of its last acts in the majority to protect the Pentagon chief its own voters blamed for the midterm wipeout, voting 211 to 204 to bury the Hegseth impeachment resolution in committee, on the same day both parties began remaking the leadership that will run the next Congress.\n In today's brief:\n • The Hegseth vote: the House refers the impeachment articles to committee, 211-204 — https://www.courier-journal.com/story/news/politics/2026/11/10/pete-hegseth-impeachment-thomas-massie-house-vote/92713996007/\n • House Republicans choose their next leader as the minority era begins —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1794428147470-ac9ddb355f3f5.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Wednesday--November-11--2026-e3s7qrq",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/129280314/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2Faf29c046-5ce4-dc43-1d1f-0e4cf29289c4.m4a",
    "number": null
   },
   {
@@ -11645,7 +11687,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -13647,7 +13689,7 @@
   "ccpod": {
    "ok": true,
    "feed": "https://anchor.fm/s/113d16640/podcast/rss",
-   "spotify_name": "Curious and Creative",
+   "spotify_name": "Curious and Creative with Janel Moore and Joshua German",
    "full_catalog": true,
    "episodes": 7,
    "spotify_matches": 1
@@ -13657,7 +13699,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 307,
+   "episodes": 308,
    "spotify_matches": 1
   },
   "approachable": {
@@ -13823,7 +13865,7 @@
    "spotify_name": "The Fast Break",
    "full_catalog": true,
    "episodes": 39,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "blitz": {
    "ok": true,
@@ -13862,7 +13904,7 @@
    "feed": "https://anchor.fm/s/119609a7c/podcast/rss",
    "spotify_name": "College Football Daily",
    "full_catalog": true,
-   "episodes": 23,
+   "episodes": 24,
    "spotify_matches": 1
   },
   "cbbdaily": {
@@ -13878,7 +13920,7 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 25,
+   "episodes": 26,
    "spotify_matches": 1
   },
   "gamecockshoops": {
@@ -13894,8 +13936,8 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 35,
-   "spotify_matches": 0
+   "episodes": 36,
+   "spotify_matches": 1
   },
   "cutandsew": {
    "ok": true,
