@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T01:10:50Z",
+ "generated_at": "2026-12-14T15:53:52Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-13T10:54:28Z",
-   "count": 49
+   "latest": "2026-12-14T11:24:26Z",
+   "count": 50
   },
   {
    "key": "ladaily",
@@ -393,8 +393,8 @@
    "complete": true,
    "art": "assets/art/marketread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
-   "latest": "2026-12-13T11:44:50Z",
-   "count": 42
+   "latest": "2026-12-14T11:48:22Z",
+   "count": 43
   },
   {
    "key": "nyread",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-13T07:38:26Z",
-   "count": 40
+   "latest": "2026-12-14T08:00:30Z",
+   "count": 41
   },
   {
    "key": "blitz",
@@ -627,8 +627,8 @@
    "complete": true,
    "art": "assets/art/blitz.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
-   "latest": "2026-12-11T04:48:03Z",
-   "count": 22
+   "latest": "2026-12-14T07:59:51Z",
+   "count": 23
   },
   {
    "key": "waiverwire",
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-14T00:19:46Z",
-   "count": 23
+   "latest": "2026-12-12T05:45:04Z",
+   "count": 22
   },
   {
    "key": "coltsdaily",
@@ -860,9 +860,9 @@
    "cadence": "Wed",
    "spotify": "6nwdYn042ClFOjyTc2cA3K",
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
-   "feed_title": "Cut & Sew",
+   "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-02T13:06:00Z",
    "count": 3
   },
@@ -974,17 +974,59 @@
  ],
  "episodes": [
   {
-   "id": "celticsdaily:a67ca921 9cea 4a8c b189 a4bddf7828d9",
-   "show": "celticsdaily",
+   "id": "marketread:547e7dae ade0 43f9 971c 2b54c049b83e",
+   "show": "marketread",
    "kind": "episode",
-   "title": "Celtics Beat the Nets 115-105: Tatum's 36 and a 44-Point Third Quarter, Boston Is 17-8 | Sunday, December 13, 2026",
-   "date": "2026-12-14T00:19:46Z",
-   "duration": 911,
-   "description": "The Boston Celtics beat the Brooklyn Nets 115-105 at Barclays Center, trailing by eight at halftime before a 44-point third quarter — 20 of them from Jayson Tatum — blew the game open for Boston's sixth straight win. Tatum finished with 36 points, 11 assists and six rebounds; Derrick White added 22; Sam Hauser scored 16 off the bench, including back-to-back threes after Brooklyn cut the lead to three late; and Boston is 17-8, alone in second place in the East.\n Segments: the two games inside this one; the third-quarter detonation; Tatum's two-way week, from Cup MVP hub to closer; the bench closing it out; what Brooklyn showed; and what it means with Washington coming Monday.\n Unofficial and…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797207540284-6a948cb25d02e8.jpg",
-   "url": "https://open.spotify.com/episode/3CZI3UNuUYKh7GutZbRj2S",
-   "spotify_url": "https://open.spotify.com/episode/3CZI3UNuUYKh7GutZbRj2S",
-   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/131328086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F04285910-6f86-e7a8-02a3-f0ae959a2426.m4a",
+   "title": "Monday, December 14, 2026",
+   "date": "2026-12-14T11:48:22Z",
+   "duration": 705,
+   "description": "Futures rebound into the last full trading week of 2026: S&P 500 futures +0.56% after the Dow's worst week since November 20. Oracle reports after the close tonight in the AI financing test, Asian chips bounce, Nvidia's next catalyst is Lutnick's closed-door Senate testimony on Thursday, the ECB, Bank of England and Bank of Japan are all expected to hike, oil steadies in the mid-$80s, dealers stay short gamma into Friday's quarterly expiry, and Anthropic's first research ratings land today ahead of Tuesday's 303-million-share lock-up release.\n • Futures rebound into the week's first test — S&P futures 7,108.50 +0.56%, Dow futures +262, Nasdaq-100 +0.40% at 1:17 a.m. ET —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797248701492-2cc67027a20138.jpg",
+   "url": "https://open.spotify.com/episode/7vgm3e3Uh0z0O0HmYkb21d",
+   "spotify_url": "https://open.spotify.com/episode/7vgm3e3Uh0z0O0HmYkb21d",
+   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/131360257/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F176ea452-7fe7-4df9-7d14-a42baede8847.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:41582a8f fd64 47b0 a345 8b086d5db201",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Monday, December 14, 2026",
+   "date": "2026-12-14T11:24:26Z",
+   "duration": 1168,
+   "description": "The G20 opens at the president's own Florida golf resort, with China's president in town and a Vietnam deal to sign. A Republican senator says the Commerce Secretary should lose his job over Nvidia chips reaching China. Oracle's earnings test the market's faith in AI debt after the bell. The state cyberattacks spread to Mississippi. Milwaukee's community comes back after Friday's attack. The House reopens the farm bill it just passed. Los Angeles swears in its new mayor, Democrats choose Philadelphia for 2028, and the Bengals knock off the Chiefs.\n Timestamps:\n (00:00) Welcome to The Morning Read\n (01:33) The G20 opens at Trump National Doral\n (03:31) A Republican senator says the Commerce…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797247329272-bebd84123f078.jpg",
+   "url": "https://open.spotify.com/episode/7LLoYUBTSsNIi1Rdzp3WSD",
+   "spotify_url": "https://open.spotify.com/episode/7LLoYUBTSsNIi1Rdzp3WSD",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/131358959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F68bde69d-3507-d64b-b05e-179cd73a2f71.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:cba26f16 b176 431f 93dd e9fab5ba8a0e",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Wembanyama's 46 Drags San Antonio Back From 24 Down in Overtime, and Tatum's 36 Lifts Boston in Brooklyn | Sunday, December 13, 2026",
+   "date": "2026-12-14T08:00:30Z",
+   "duration": 1168,
+   "description": "Wembanyama's 46 points, 15 rebounds and 8 assists lead San Antonio back from 24 down to an overtime win over the Clippers on the day Fox's three-week hamstring absence was announced; Tatum's 36 with 20 in the third quarter lifts Boston in Brooklyn; SGA's 32 leads Oklahoma City past Toronto; Indiana beats Detroit behind Nesmith's 32 and Zubac's 28 and 16; Chicago snaps Houston's seven-game winning streak; New Orleans wins in Sacramento behind Porter Jr.'s 28 in his debut.\n Finals: Boston Celtics 115, Brooklyn Nets 105; Oklahoma City Thunder 116, Toronto Raptors 110; Indiana Pacers 122, Detroit Pistons 108; Chicago Bulls 115, Houston Rockets 107; San Antonio Spurs 111, LA Clippers 106 (OT);…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797235195685-cdd5672af44e58.jpg",
+   "url": "https://open.spotify.com/episode/5ysIAivbuDW2f7slqUoZVn",
+   "spotify_url": "https://open.spotify.com/episode/5ysIAivbuDW2f7slqUoZVn",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/131348735/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F13d5b138-1e60-275a-b68d-4960d8fbfeb5.m4a",
+   "number": null
+  },
+  {
+   "id": "blitz:d3a30da7 1d9e 47d3 9651 f6be12385809",
+   "show": "blitz",
+   "kind": "episode",
+   "title": "Allen's Five Touchdowns Stun Green Bay: Bills Rally From 17 Down to Win 40-37 at Lambeau | Sunday, December 13, 2026",
+   "date": "2026-12-14T07:59:51Z",
+   "duration": 1201,
+   "description": "Josh Allen accounted for five touchdowns and scored the game-winning 1-yard sneak with 21 seconds left as Buffalo rallied from 17 down to beat Green Bay 40-37 at Lambeau Field on Sunday Night Football. Allen's first two touchdown passes tied and then passed Jim Kelly's franchise record, James Cook ran his rushing-touchdown streak to 12 straight games, Cincinnati picked off Patrick Mahomes in the end zone to beat Kansas City 30-20, San Francisco clinched the NFC West at 12-1, Carolina tied its franchise record with 52 points against New Orleans, and Indianapolis shut out Philadelphia 27-0.\n Scores: Buffalo 40, Green Bay 37; Cincinnati 30, Kansas City 20; Carolina 52, New Orleans 35;…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1797235173991-1034b35175bde.jpg",
+   "url": "https://open.spotify.com/episode/7eGGy8uL8wlTilemfjbAkS",
+   "spotify_url": "https://open.spotify.com/episode/7eGGy8uL8wlTilemfjbAkS",
+   "audio": "https://anchor.fm/s/1196c5024/podcast/play/131348737/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F7244b1ca-e265-743d-244d-a3b471c3dc71.m4a",
    "number": null
   },
   {
@@ -1010,8 +1052,8 @@
    "duration": 950,
    "description": "Hundreds queue with flowers to say goodbye to Punch, while the most-watched premiere of the year is a show nobody has seen yet. Plus the internet reviews its year before it ends, the Game Awards refuse to leave, the platforms argue about who is real and who is old enough, and a plain read of a split Sunday feed.\n 0:00 Welcome to The Zeitgeist\n0:19 Punch's memorial, day two: the queue at Ichikawa\n6:03 The Harry Potter premiere runway: anticipation as content\n8:09 Year in Search and goodbye 2026: retrospection starts early\n9:54 The Game Awards afterlife: GTA VI and the edit economy\n11:10 The feed's machinery: Tastebuds, likeness detection, the Texas age label\n12:43 The platform rundown:…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797170192451-c05a9c201c7b9.jpg",
-   "url": "https://open.spotify.com/episode/1yVqtgBgpI7vUw10Mjsgav",
-   "spotify_url": "https://open.spotify.com/episode/1yVqtgBgpI7vUw10Mjsgav",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Hundreds-Bring-Flowers-for-Punch--Sunday--December-13--2026-e3u5crm",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/131297590/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F3a2ec50c-7da7-f1a6-da44-2571981288df.m4a",
    "number": null
   },
@@ -1080,8 +1122,8 @@
    "duration": 1319,
    "description": "A quiet weekend after a brutal week: Friday's chip-led bounce narrowed the damage but the S&P 500 still lost 3.16% for the week after the Fed's hike. Oracle on Monday is the AI financing test, Nvidia's legal inquiry widens, January hike odds hit 80.4%, oil sits at its lowest since August while Hormuz stays effectively closed, dealers stay short gamma into quadruple witching, and Anthropic's first lock-up release collides with index buying.\n • The quiet weekend and Friday's scorecard — S&P 500 7,066.17 +0.28%, Nasdaq +1.09%, Dow 48,993.88 near its correction line — https://unhidea.com/en/articles/us-brief-2026-12-13-0900-en\n • Oracle on Monday — the AI financing test: consensus $1.89 on…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797162263011-9c479e72aef788.jpg",
-   "url": "https://open.spotify.com/episode/0S8KhqJvQsSksRK03TENYo",
-   "spotify_url": "https://open.spotify.com/episode/0S8KhqJvQsSksRK03TENYo",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Sunday--December-13--2026-e3u57eg",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/131292048/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2Fd8d163a0-f32c-d73a-41fe-4eb361efd7cb.m4a",
    "number": null
   },
@@ -1094,8 +1136,8 @@
    "duration": 977,
    "description": "The world's leaders begin arriving in Florida today for the first G20 summit held in the United States in seventeen years — at Trump National Doral, a resort owned by the president hosting it, with China's President Xi Jinping at the top of the guest list and a trade truce running out on January 10. Plus: President Trump signs the funding bill and declares \"there'll be no shutdown\"; the Social Security Administration cuts its computer connections to state unemployment systems amid the cyberattacks; Republicans win the last two House seats in Louisiana, finalising a 260–175 Democratic majority; Milwaukee identifies the mosque gunman as the community rallies; Iran shuts down nationwide for…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797159231437-dd93b6faea8588.jpg",
-   "url": "https://open.spotify.com/episode/1ofQzv4B3w3VgGDpgwQXyW",
-   "spotify_url": "https://open.spotify.com/episode/1ofQzv4B3w3VgGDpgwQXyW",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Sunday--December-13--2026-e3u558m",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/131289814/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F9d706552-69d5-df9b-7515-20de199b9ac6.m4a",
    "number": null
   },
@@ -1108,8 +1150,8 @@
    "duration": 1276,
    "description": "Los Angeles changes mayors today: Nithya Raman is sworn in as the city's 44th mayor on the Spring Street steps of City Hall, and she arrives with a newly named all-women senior team and two new offices. Plus: Traci Park becomes caretaker of Raman's District 4 with a June 8 special election planned, licensed cannabis shops make their first ask of the new administration, Metro's December service changes take effect today, LADWP opens a temporary bill-pay portal while its main site stays offline, a fatal Sylmar house fire is under investigation, and the Kings drop another late one.\n Plus our expanded Out and About segment: the inauguration itself, the Rose Bowl Flea Market, the Venice Canals…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797158461641-d3a19c98d9372.jpg",
-   "url": "https://open.spotify.com/episode/2NS18c4H2dVh4n6wPRLb5G",
-   "spotify_url": "https://open.spotify.com/episode/2NS18c4H2dVh4n6wPRLb5G",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Sunday--December-13--2026-e3u54lh",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/131289201/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2Fd0aeb06a-3156-a589-5094-9e4d9e502599.m4a",
    "number": null
   },
@@ -1122,8 +1164,8 @@
    "duration": 938,
    "description": "Serbia confirms the Baric explosives plant toll at 11 dead and more than 1,700 injured as its National Security Council meets; G20 leaders gather in Miami with a Trump-Xi dinner set for Tuesday; Russia says it struck three cargo ships near Odesa while Ukraine holds its strongest line in years; Houthi media claim 55 killed in Saudi strikes on Saada; Haiti evacuates Carrefour by boat; Peru votes to end informal mining; Uganda ends its Somalia deployment; and AI models redraw mathematics.\n • Serbia confirms blast toll: 11 dead, more than 1,700 injured in Baric — https://www.reuters.com/world/europe/serbia-seeks-cause-blasts-explosives-plant-residents-sift-rubble-2026-12-13/\n • G20 leaders…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797158188239-c7ba2e4de3fcf8.jpg",
-   "url": "https://open.spotify.com/episode/5G6ZLVMT29uK0y1rKmsM20",
-   "spotify_url": "https://open.spotify.com/episode/5G6ZLVMT29uK0y1rKmsM20",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Serbia-Blast-Toll-Confirmed-11-Dead--1-700-Hurt--Sunday--December-13--2026-e3u54ff",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/131289007/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F11527f81-2b93-9a45-3840-84507ca70d81.m4a",
    "number": null
   },
@@ -1136,8 +1178,8 @@
    "duration": 1403,
    "description": "Golden State rallies from 13 down to beat Cleveland 116-106 behind rookie Yaxel Lendeborg's 27 points and 24 apiece from Stephen Curry and Brandin Podziemski, despite Donovan Mitchell's 38. Orlando wins wire-to-wire at East-leading Philadelphia 118-100, Memphis routs Milwaukee by 33, Miami holds off New York, and Minnesota, Denver and Atlanta also win on an eight-game Saturday night.\n Finals: Memphis Grizzlies 136, Milwaukee Bucks 103; Charlotte Hornets 96, Washington Wizards 90; Orlando Magic 118, Philadelphia 76ers 100; Golden State Warriors 116, Cleveland Cavaliers 106; Miami Heat 104, New York Knicks 98; Minnesota Timberwolves 131, Phoenix Suns 119; Denver Nuggets 137, Utah Jazz 123;…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797147451600-2003d3f65fff58.jpg",
-   "url": "https://open.spotify.com/episode/0cZfIzMlMMJa1BRekxe6wE",
-   "spotify_url": "https://open.spotify.com/episode/0cZfIzMlMMJa1BRekxe6wE",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Mitchells-38-Is-Not-Enough-in-Cleveland--and-Orlando-Routs-East-Leading-Philadelphia--Saturday--December-12--2026-e3u4tv7",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/131282343/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F2b4366e4-27d5-3a25-73e6-9bce3c14c64e.m4a",
    "number": null
   },
@@ -1164,8 +1206,8 @@
    "duration": 2796,
    "description": "Mayor-elect Nithya Raman stood at City Hall on December 11, 2026, and introduced the first seven senior leaders of her administration. All seven are women. Together they will run her office, shape her policy agenda, and lead Los Angeles through homelessness, housing, and a difficult budget.\n Andrea Campbell Conant will serve as chief of staff. Amanda Daflos will serve as interim chief operating officer. Tessa Wick, Anna Hovasapian, Lauren Perez-Rangel, Mashael Majid, and Sarah Solon will lead external strategy, policy advocacy, public engagement, the new HOPE housing office, and social services.\n This episode follows each woman's path to City Hall, explains what each appointment controls on…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797111650077-c0e040a13612a8.jpg",
-   "url": "https://open.spotify.com/episode/1Y2ITx88u8DwUSzhVA4CFl",
-   "spotify_url": "https://open.spotify.com/episode/1Y2ITx88u8DwUSzhVA4CFl",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/314-Ramans-First-Seven-The-Women-Who-Will-Run-Los-Angeles-City-Hall-e3u4b0i",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/131262930/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F4e4dd581-b554-7d3d-53ea-d08c5b59ce40.m4a",
    "number": "314"
   },
@@ -1458,8 +1500,8 @@
    "duration": 1278,
    "description": "Good morning, New York — Friday, December 11th. Attorney General Todd Blanche offers federal agents and National Guard troops for all 472 subway stations and Mayor Mamdani tells the president directly the city does not need them, Congress hits its midnight funding deadline with $265 million a year of MTA money riding on today's Senate vote, a Brooklyn family court judge decides the Liang case timeline at 2:30 p.m., the city unveils its $162 million A Place Inside homelessness plan, Fifth Avenue gets wider sidewalks, two bus lanes and a protected bike lane, the Council's Amazon delivery deal heads to a December 17 vote, faster environmental reviews have sped up 4,400 homes, and former Mayor…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1796989176260-609b890898d228.jpg",
-   "url": "https://open.spotify.com/episode/5bH9f18YynkuMWIfCuzegU",
-   "spotify_url": "https://open.spotify.com/episode/5bH9f18YynkuMWIfCuzegU",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Friday--December-11--2026-e3u122d",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/131155469/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F273c253e-f797-c979-cce0-0aff2caec579.m4a",
    "number": null
   },
@@ -1528,8 +1570,8 @@
    "duration": 717,
    "description": "One touchdown was enough in Foxborough. The Minnesota Vikings beat the New England Patriots 10-9 to open Week 14 — a night of five turnovers, thirteen punts, and two of the longest field goals of the season, as Minnesota moved to 10-3 and New England fell out of the AFC's final playoff spot.\n Kirk Cousins threw two interceptions and lost a fumble, then led the only touchdown drive of the night. Andy Borregales scored all nine of New England's points, including a Gillette Stadium-record 60-yarder — and it still wasn't enough once Will Reichard answered from 57. Plus: the Patriots' offensive line collapse, the wild-card math in both conferences, and why Drake Maye's leg now decides New…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1796964439693-bb497bbf1b4368.jpg",
-   "url": "https://open.spotify.com/episode/6PNztBf9IVxAmZjiwP9o5X",
-   "spotify_url": "https://open.spotify.com/episode/6PNztBf9IVxAmZjiwP9o5X",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Vikings-Survive-a-Kickers-Duel-in-Foxborough-Minnesota-Edges-New-England-10-9--Thursday--December-10--2026-e3u0flg",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c5024/podcast/play/131136624/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2Fa879dd55-427f-c5ff-0f4f-ae8cd3ff21c5.m4a",
    "number": null
   },
@@ -3194,7 +3236,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -4439,7 +4481,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -6964,20 +7006,6 @@
    "number": null
   },
   {
-   "id": "morningread:e1858b93 e691 4f89 8703 a6dd93f118c9",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Saturday, November 14, 2026",
-   "date": "2026-11-14T20:50:24Z",
-   "duration": 1279,
-   "description": "The United States grounded every departing flight for more than four hours on Friday after a telecommunications failure hit air traffic control, and the airlines are still digging out. Plus: Van Hollen challenges Schumer for Senate majority leader; the Nvidia fight becomes a public cabinet argument over the Megaspeed blacklist; Iran and Washington trade incompatible claims over Bahrain and Hormuz; producer inflation runs at 6.5 percent as chips sell off; Alaska's last Senate race widens; Microsoft closes out the week the email stopped; and Johnny Depp's Scrooge tops the Friday box office.\n In today's brief:\n • The Ground Stop: America Stops Flying —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1794689366623-c5ae03814d95d.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Saturday--November-14--2026-e3scr6h",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/129444497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-14%2F94cc1a35-031d-0900-797a-4bc54949cc0f.m4a",
-   "number": null
-  },
-  {
    "id": "fastbreak:917fa07c 6252 4d34 92f6 b28e2f23da7a",
    "show": "fastbreak",
    "kind": "episode",
@@ -7101,20 +7129,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Friday--November-13--2026-e3sb4hh",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/129388529/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F459501fc-b130-2962-d14c-ba6a4e065be7.m4a",
-   "number": null
-  },
-  {
-   "id": "marketread:caecf069 dc53 4870 ba76 7fdb3e029aed",
-   "show": "marketread",
-   "kind": "episode",
-   "title": "Friday, November 13, 2026",
-   "date": "2026-11-13T16:04:54Z",
-   "duration": 1308,
-   "description": "Jensen Huang is out at Nvidia after 33 years and Colette Kress steps in as interim CEO five days before earnings; futures dip and the ten-year yield holds above 5 percent; Cisco and Applied Materials beat and raise their forecasts; a Microsoft outage ripples worldwide; Nebius guides to the low end; Richemont and Generali lead Europe; and options traders brace for Tuesday's Nvidia print.\n • Huang Out at Nvidia: Kress Takes Over as Interim CEO — https://nicanews.online/2026/11/13/nvidia-ceo-jensen-huang-resigns-cfo-colette-kress-named-interim-chief/\n • Thursday's Close: Breadth, the 5 Percent Yield, Claims and Home Sales —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1794585836779-c73a48a4baadd.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Friday--November-13--2026-e3sb3uk",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/129387924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F19eaa81e-3efd-4ba5-248f-fdc7ab472010.m4a",
    "number": null
   },
   {
@@ -7368,20 +7382,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/129272427/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2Fe424f3bd-3fd2-5f43-a3b4-a87a877d82c8.m4a",
    "number": "257"
-  },
-  {
-   "id": "fastbreak:9ab9cca3 7f4a 4f9e 96dc edda33c3251b",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Monday, November 9, 2026",
-   "date": "2026-11-11T00:27:01Z",
-   "duration": 1123,
-   "description": "The league's next era arrived on the same night: Cooper Flagg scored 30 of his season-high 43 after halftime as Dallas came back to beat Indiana, and Victor Wembanyama put up 40 points and 8 blocks in 25 minutes at Phoenix. Plus Anthony Davis's 44 in a losing cause, a 51-point Warriors rout, and the Lakers' sixth straight win.\n • Los Angeles Lakers 124, Atlanta Hawks 114\n • Charlotte Hornets 124, Cleveland Cavaliers 112\n • Detroit Pistons 122, Washington Wizards 111\n • Memphis Grizzlies 118, Toronto Raptors 102\n • Dallas Mavericks 125, Indiana Pacers 122\n • Houston Rockets 110, Denver Nuggets 100\n • San Antonio Spurs 122, Phoenix Suns 96\n • Golden State Warriors 138, New Orleans Pelicans…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1794357596660-e58c6f597118e.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Monday--November-9--2026-e3s68eq",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/129228698/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-11%2Fb69a6e9e-eb50-81bd-9682-1404e100b294.m4a",
-   "number": null
   },
   {
    "id": "polymath:87c9deb5 8b62 4ea0 a104 f8d470288925",
@@ -13756,7 +13756,7 @@
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
    "episodes": 308,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "approachable": {
    "ok": true,
@@ -13825,14 +13825,14 @@
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
    "episodes": 39,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "morningread": {
    "ok": true,
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 49,
+   "episodes": 50,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -13841,7 +13841,7 @@
    "spotify_name": "The LA Daily",
    "full_catalog": true,
    "episodes": 47,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
@@ -13849,14 +13849,14 @@
    "spotify_name": "The Global Read",
    "full_catalog": true,
    "episodes": 45,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "marketread": {
    "ok": true,
    "feed": "https://anchor.fm/s/1195d8bac/podcast/rss",
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
-   "episodes": 42,
+   "episodes": 43,
    "spotify_matches": 1
   },
   "nyread": {
@@ -13865,7 +13865,7 @@
    "spotify_name": "The New York Read",
    "full_catalog": true,
    "episodes": 21,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "columbiaread": {
    "ok": true,
@@ -13920,7 +13920,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 40,
+   "episodes": 41,
    "spotify_matches": 1
   },
   "blitz": {
@@ -13928,7 +13928,7 @@
    "feed": "https://anchor.fm/s/1196c5024/podcast/rss",
    "spotify_name": "The Blitz",
    "full_catalog": true,
-   "episodes": 22,
+   "episodes": 23,
    "spotify_matches": 1
   },
   "waiverwire": {
@@ -13944,8 +13944,8 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 23,
-   "spotify_matches": 1
+   "episodes": 22,
+   "spotify_matches": 0
   },
   "coltsdaily": {
    "ok": true,
@@ -13998,7 +13998,7 @@
   "cutandsew": {
    "ok": true,
    "feed": null,
-   "spotify_name": "Cut & Sew",
+   "spotify_name": "The Business of Fashion",
    "full_catalog": false,
    "episodes": 3,
    "spotify_matches": 3
