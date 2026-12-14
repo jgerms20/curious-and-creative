@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-13T19:14:22Z",
+ "generated_at": "2026-12-14T01:10:50Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-12T05:45:04Z",
-   "count": 22
+   "latest": "2026-12-14T00:19:46Z",
+   "count": 23
   },
   {
    "key": "coltsdaily",
@@ -709,8 +709,8 @@
    "complete": true,
    "art": "assets/art/coltsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-   "latest": "2026-12-10T13:34:30Z",
-   "count": 19
+   "latest": "2026-12-13T22:13:55Z",
+   "count": 20
   },
   {
    "key": "cfbdaily",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-12T12:38:40Z",
-   "count": 36
+   "latest": "2026-12-13T12:33:37Z",
+   "count": 37
   },
   {
    "key": "cutandsew",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "Cut & Sew",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a085c9a890f0aad96bade0680",
    "latest": "2026-12-02T13:06:00Z",
    "count": 3
   },
@@ -974,6 +974,34 @@
  ],
  "episodes": [
   {
+   "id": "celticsdaily:a67ca921 9cea 4a8c b189 a4bddf7828d9",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Celtics Beat the Nets 115-105: Tatum's 36 and a 44-Point Third Quarter, Boston Is 17-8 | Sunday, December 13, 2026",
+   "date": "2026-12-14T00:19:46Z",
+   "duration": 911,
+   "description": "The Boston Celtics beat the Brooklyn Nets 115-105 at Barclays Center, trailing by eight at halftime before a 44-point third quarter — 20 of them from Jayson Tatum — blew the game open for Boston's sixth straight win. Tatum finished with 36 points, 11 assists and six rebounds; Derrick White added 22; Sam Hauser scored 16 off the bench, including back-to-back threes after Brooklyn cut the lead to three late; and Boston is 17-8, alone in second place in the East.\n Segments: the two games inside this one; the third-quarter detonation; Tatum's two-way week, from Cup MVP hub to closer; the bench closing it out; what Brooklyn showed; and what it means with Washington coming Monday.\n Unofficial and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797207540284-6a948cb25d02e8.jpg",
+   "url": "https://open.spotify.com/episode/3CZI3UNuUYKh7GutZbRj2S",
+   "spotify_url": "https://open.spotify.com/episode/3CZI3UNuUYKh7GutZbRj2S",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/131328086/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-14%2F04285910-6f86-e7a8-02a3-f0ae959a2426.m4a",
+   "number": null
+  },
+  {
+   "id": "coltsdaily:c6d03c39 63b2 4fed 8c3a 18723c344ec2",
+   "show": "coltsdaily",
+   "kind": "episode",
+   "title": "27-0 in Philadelphia: Richardson's Best Game, Taylor's 31 Carries and a Shutout, Indianapolis Is 4-9 | Sunday, December 13, 2026",
+   "date": "2026-12-13T22:13:55Z",
+   "duration": 1064,
+   "description": "The Indianapolis Colts shut out the Philadelphia Eagles 27-0 at Lincoln Financial Field. Anthony Richardson played the best game of his professional career — 19 of 31 for 210 yards, three touchdowns and no interceptions, plus 61 rushing yards — Jonathan Taylor carried 31 times for 107 yards and caught a touchdown, and a defense that entered allowing 27.6 points a game held Philadelphia to 168 total yards, forced two takeaways, recorded four sacks, and never let the Eagles convert a third or fourth down.\n Segments: the recap in depth, how the 27-0 shutout was built quarter by quarter; Richardson and Taylor together, and what the quarterback's clean game did for the run game; the defense's…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797200010688-6866ce44a9077.jpg",
+   "url": "https://open.spotify.com/episode/05ZQwUQKs68jeX5h7qWmvf",
+   "spotify_url": "https://open.spotify.com/episode/05ZQwUQKs68jeX5h7qWmvf",
+   "audio": "https://anchor.fm/s/119609694/podcast/play/131322274/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F0562a5df-46ef-78e3-4632-4ada81904c4f.m4a",
+   "number": null
+  },
+  {
    "id": "dominatedconvo:0647cf75 90cb 4dec a831 796ad1d69e16",
    "show": "dominatedconvo",
    "kind": "episode",
@@ -1013,6 +1041,20 @@
    "url": "https://open.spotify.com/episode/01KwnPWOuMUVeRmajiu88k",
    "spotify_url": "https://open.spotify.com/episode/01KwnPWOuMUVeRmajiu88k",
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/131296239/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F01657661-1bfb-9382-24ac-692409abf498.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:9f01d1de a548 4ead 9120 eab8871147ef",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Sunday, December 13, 2026",
+   "date": "2026-12-13T12:33:37Z",
+   "duration": 1281,
+   "description": "A weakened President Trump opens the G20 summit at his own Doral golf resort on Monday looking for a win: a Vietnam trade signing is planned, an India deal is possible, and Tuesday's dinner with China's Xi Jinping carries the January 10 trade-truce deadline — with officials saying no China announcement is expected. Meanwhile, Louisiana's runoffs closed the 2026 midterms for good, and the president signed the funding bill that sets up a March 19 showdown with a Democratic Congress.\n 0:13 The lame-duck lens: a transition of power already shaping every room\n1:34 The lead: Trump hosts the G20 at Doral, the Xi dinner, and the China truce clock\n8:04 The midterms are over: Louisiana settles the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797165192162-052cc7f39a4d3.jpg",
+   "url": "https://open.spotify.com/episode/1qaFq58LBJRrGhoXX8DPll",
+   "spotify_url": "https://open.spotify.com/episode/1qaFq58LBJRrGhoXX8DPll",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/131294026/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F282bc58d-d356-f66b-6757-7d907e990f32.m4a",
    "number": null
   },
   {
@@ -1290,8 +1332,8 @@
    "duration": 1226,
    "description": "Boston beats San Antonio 94-84 at Hinkle Fieldhouse in Indianapolis to win its first NBA Cup, the fourth different champion in the tournament's four years. The Celtics never trailed after the middle of the first quarter and won it on defense, rebounding and ball security — just five turnovers — while shooting 35 percent. Paul George scored 22 points, 15 of them in the fourth quarter, and George and Derrick White combined for all 23 of Boston's fourth-quarter points. Jayson Tatum was named NBA Cup MVP with 14 points, a season-best 18 rebounds and 7 assists on a 5-of-21 shooting night. Victor Wembanyama scored a game-high 30 points with 14 rebounds for San Antonio, but the Spurs' supporting…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797054262006-184444630bda3.jpg",
-   "url": "https://open.spotify.com/episode/2vxkY6eSAqGjlyWuKdttQf",
-   "spotify_url": "https://open.spotify.com/episode/2vxkY6eSAqGjlyWuKdttQf",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Spurs-94-84-Georges-Fourth-Quarter-Wins-Bostons-First-NBA-Cup--Boston-Is-16-8--Friday--December-11--2026-e3u2s4c",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/131214924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-12%2F7cbb4c8b-e2a0-273c-7ca4-0d75ad8a2f57.m4a",
    "number": null
   },
@@ -1542,8 +1584,8 @@
    "duration": 1043,
    "description": "The first Week 14 injury reports flipped the usual script: Indianapolis came out of its bye getting starters back, with Charvarius Ward Sr., Jalen Travis, and Jerry Tillery all full participants and only eight names on the list, while Philadelphia listed twenty-six players, including three cornerbacks out of practice entirely. This edition covers both reports, the roster moves, the betting line sliding from Eagles minus four to minus two and a half, and why Shane Steichen's stated plan to stretch the field vertically meets the most depleted cornerback room left on the Colts' schedule on Sunday.\n 0:13 — Welcome: Richardson's closing run starts on the road\n1:26 — The top story: the health gap…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1796910512296-c7d84b2cc48b98.jpg",
-   "url": "https://open.spotify.com/episode/3Hq6AgR7mb1M4FCbRlPiyz",
-   "spotify_url": "https://open.spotify.com/episode/3Hq6AgR7mb1M4FCbRlPiyz",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/Ward-and-Travis-Are-Back--the-Eagles-Listed-26-Richardsons-Vertical-Test-in-Philadelphia--Indianapolis-Is-3-9--Thursday--December-10--2026-e3tusef",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609694/podcast/play/131084175/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F5ab1819f-6877-1246-2c11-6909a84bab8f.m4a",
    "number": null
   },
@@ -3152,7 +3194,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -4397,7 +4439,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -5908,7 +5950,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -7073,20 +7115,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Friday--November-13--2026-e3sb3uk",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/129387924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F19eaa81e-3efd-4ba5-248f-fdc7ab472010.m4a",
-   "number": null
-  },
-  {
-   "id": "politicalread:e7ef4309 d02d 465f 958e bc4d33291646",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Friday, November 13, 2026",
-   "date": "2026-11-13T15:58:01Z",
-   "duration": 703,
-   "description": "The new Democratic Congress takes shape: Brian Schatz puts a ban on congressional stock trading in the must-pass top three, Democrats prepare a barrage of probes as Republicans harden their ranks, ending the Iran war becomes the first funding fight, Kansas elects Cindy Holscher governor in its closest race since 1974, Alaska's Senate race is still counting with Mary Peltola ahead, Mississippi certifies Scott Colom's Senate win today, the US is revealed to have handled $12 billion of Venezuela's oil revenues, and the White House asks Congress for $30.1 billion for aviation reform.\n • The 2027 Agenda: Democrats Plot Their Must-Have Victories, Stock Ban First —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1794585451931-3adf040c2f97a.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Friday--November-13--2026-e3sb39s",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/129387260/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-13%2F2650487b-064a-ed14-b20f-6cc036db4d39.m4a",
    "number": null
   },
   {
@@ -11715,7 +11743,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -13916,7 +13944,7 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 22,
+   "episodes": 23,
    "spotify_matches": 1
   },
   "coltsdaily": {
@@ -13924,7 +13952,7 @@
    "feed": "https://anchor.fm/s/119609694/podcast/rss",
    "spotify_name": "Colts Daily",
    "full_catalog": true,
-   "episodes": 19,
+   "episodes": 20,
    "spotify_matches": 1
   },
   "cfbdaily": {
@@ -13964,8 +13992,8 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 36,
-   "spotify_matches": 0
+   "episodes": 37,
+   "spotify_matches": 1
   },
   "cutandsew": {
    "ok": true,
