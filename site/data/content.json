@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T00:45:19Z",
+ "generated_at": "2026-12-19T06:32:26Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-19T00:07:12Z",
-   "count": 319
+   "latest": "2026-12-19T02:02:46Z",
+   "count": 323
   },
   {
    "key": "approachable",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-17T06:03:57Z",
-   "count": 44
+   "latest": "2026-12-19T04:35:32Z",
+   "count": 45
   },
   {
    "key": "blitz",
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-17T03:44:25Z",
-   "count": 25
+   "latest": "2026-12-19T05:04:47Z",
+   "count": 26
   },
   {
    "key": "coltsdaily",
@@ -974,16 +974,100 @@
  ],
  "episodes": [
   {
+   "id": "celticsdaily:b8a45ae0 aac7 4813 b027 51bdd8be7f5a",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Celtics Beat the Jazz 144-129: Tatum's 35 and 28 Threes Bury Utah, Boston Is 20-8 | Friday, December 18, 2026",
+   "date": "2026-12-19T05:04:47Z",
+   "duration": 636,
+   "description": "The Boston Celtics beat the Utah Jazz 144-129 at TD Garden on Friday night, burying a season-high 28 three-pointers, one shy of the NBA record, on 28-of-57 shooting from deep. Jayson Tatum scored 35 points with 11 assists and six rebounds in just 30 minutes and sat the entire fourth quarter. Paul George returned from knee stiffness with 23 points and a plus-34, Payton Pritchard came back with 16 points and six assists, and Boston piled up 35 assists against seven turnovers. Brice Sensabaugh led Utah with 20 points. The one concern: Neemias Queta left in the third quarter with a right knee contusion. Boston is 20-8, best in the East, winners of eight straight.\n Inside: the 13-0 first-quarter…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797656663744-d64824dfba398.jpg",
+   "url": "https://open.spotify.com/episode/7x1Xaw9paI08MS3oOu19Fp",
+   "spotify_url": "https://open.spotify.com/episode/7x1Xaw9paI08MS3oOu19Fp",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/131740304/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F16dce1fc-2260-6c93-cb39-eec01f811cd5.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:09ee61e2 969c 4013 a455 37970565bf64",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Suggs's Career-High 45 Lifts Orlando in Brooklyn, and Doncic's 42 Leads the Lakers in Minnesota | Friday, December 18, 2026",
+   "date": "2026-12-19T04:35:32Z",
+   "duration": 720,
+   "description": "Jalen Suggs scored a career-high 45 points to lift a shorthanded Orlando team in Brooklyn, Luka Doncic's 42 and Austin Reaves's 35 gave the Lakers a second win in Minnesota in three nights, Jayson Tatum's 35 and Boston's season-high 28 three-pointers made it eight straight for the Celtics, and Chicago ended San Antonio's six-game winning streak. Twelve games, one Friday night, and the standings moved.\n Scores: Charlotte 121, Oklahoma City 109; Washington 108, New York 105; Toronto 115, Golden State 112; Boston 144, Utah 129; Orlando 101, Brooklyn 97; Detroit 118, Cleveland 109; Miami 117, LA Clippers 106; Houston 131, Memphis 104; Phoenix 119, Milwaukee 113; Los Angeles Lakers 131,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797654893395-d4ce68b8e840a.jpg",
+   "url": "https://open.spotify.com/episode/2N7PWiXPS7o3pVbg6mhN4I",
+   "spotify_url": "https://open.spotify.com/episode/2N7PWiXPS7o3pVbg6mhN4I",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/131738458/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F649c258f-f887-6c82-5997-d82a01562326.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:08885eeb d818 487e b8a5 a07b4733faa9",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#325 Hollywood’s Golden Age: How the Studios Owned Everything and Made Moviegoing a Weekly Habit",
+   "date": "2026-12-19T02:02:46Z",
+   "duration": 3385,
+   "description": "Picture a Friday night in 1938. In a town you have never heard of, almost everyone you know is doing the same thing: walking into the same ornate building, sitting in the same dark, next to the steelworker and the bank manager alike, for a newsreel, a cartoon, and a feature, all for about a quarter. For roughly two decades, that was not a special occasion. That was the week.\n This episode explains the machine that made it normal. The major studios owned the talent under seven-year contracts they could suspend but the talent could not escape, owned or controlled the screens through block booking and their own theater chains, and owned the pipeline in between. Owning everything turned…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797645095919-58b0ef27fe97b8.jpg",
+   "url": "https://open.spotify.com/episode/770txssGpDXwUn0ZMO67yG",
+   "spotify_url": "https://open.spotify.com/episode/770txssGpDXwUn0ZMO67yG",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131729514/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F5c08b5ea-f48c-05fc-6dbb-2d27cfd6c04f.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:c764df82 5908 4055 ad43 393cae28e0b5",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#324 The Dogon Tribe and the Dolphin: What Do We Do With Knowledge We Can Detect but Never Translate?",
+   "date": "2026-12-19T01:41:49Z",
+   "duration": 2888,
+   "description": "On a cliff in Mali, an elder is said to describe a star no human eye can see: a small, impossibly heavy companion orbiting Sirius on a fifty-year cycle, knowledge his people are said to have held for centuries. In the ocean, a dolphin whistles a sound it invented for itself as a name, and another dolphin, years later, answers to it. Two signals, arriving from two very different worlds, that we can detect clearly and translate not at all.\n This episode works both stories with the same discipline. The Dogon claim gets its full hearing, and then gets the skeptical record: what Western astronomy actually knew about Sirius B and when, how the claim reached print, and what happened when an…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797644418133-253887ae85d0b.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/324-The-Dogon-Tribe-and-the-Dolphin-What-Do-We-Do-With-Knowledge-We-Can-Detect-but-Never-Translate-e3uii3t",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131728957/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fe2964347-0ea9-5eed-5bf5-9e9aae5467f4.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:5cc2e6d6 bd0b 4089 b20b 46e3485bfe36",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#323 Claus Luthe: How One Designer Quietly Shaped the BMW E28, E30 and E32",
+   "date": "2026-12-19T01:28:46Z",
+   "duration": 3913,
+   "description": "Somewhere in Los Angeles there is a gray BMW with no badges on it. No roundel doing the talking, no model name on the trunk. Just the shape. And the shape is enough, because the man who refined that shape spent a career proving that a car does not need to announce itself to be unforgettable.\n That man is Claus Luthe. At NSU he designed the Ro80, a rotary-engined sedan so far ahead of its time that it won European Car of the Year and helped bankrupt the company that built it. At BMW he carried the same discipline through three generations that defined the modern German sedan: the E28 5 Series, the E30 3 Series, and the E32 7 Series. His philosophy was evolution, not revolution: never throw…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797643623351-47c813074568a8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/323-Claus-Luthe-How-One-Designer-Quietly-Shaped-the-BMW-E28--E30-and-E32-e3uihe6",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131728262/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F572f45e8-36a6-fc3d-0569-50b0e2020754.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:563790a1 5685 4e80 8939 bf253bae88bd",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#322 The Aerospace Industry: How a Bicycle Shop Turned Into the Largest IPO in History",
+   "date": "2026-12-19T01:05:53Z",
+   "duration": 3501,
+   "description": "How does a bicycle shop become the largest IPO in history? That is the arc of this episode: an industry born in a Dayton bike shop became the defining force of a century, lost the crown, and in October 2025 came back to claim it.\n The story runs in acts. Bicycle mechanics in Dayton solve flight and then nearly strangle it with a patent. Barnstormers turn war-surplus planes into America's first air shows. The Second World War makes the industry the arsenal of democracy, and the jet age that follows puts ordinary families in the sky. Then comes the long slide: cancelled Moon missions, consolidation into a handful of giants, and two shuttle disasters. The crown passes to Silicon Valley.\n And…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797642244595-b99874539fdd5.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/322-The-Aerospace-Industry-How-a-Bicycle-Shop-Turned-Into-the-Largest-IPO-in-History-e3uigaj",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131727123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F506bd7cb-aa44-816a-c2ae-a7974103788f.m4a",
+   "number": null
+  },
+  {
    "id": "polymath:48f3bd93 b219 447d a8ab 3ade595e55c6",
    "show": "polymath",
    "kind": "episode",
-   "title": "#321 Yeezy the Design Company: How Did a Studio That Made Clothes End Up Redesigning Houses, Devices, and Whole Cities?",
+   "title": "#321 Yeezy: The Design Company: How a Studio That Made Clothes Ended Up Redesigning Houses, Devices, and Whole Cities",
    "date": "2026-12-19T00:07:12Z",
    "duration": 3164,
-   "description": "Yeezy was never only a clothing label, and this episode treats it as a design operation and a design worldview: a studio that kept reaching past garments into products, buildings, and systems. From DONDA, the creative studio Ye founded, to an architecture division, housing prototypes, and a handheld music device, the through line is the conviction that everything around us was designed by someone, and could be designed better.\n The people web carries that worldview outward. Virgil Abloh worked through DONDA and the Yeezy orbit before founding Off-White and leading menswear at Louis Vuitton, arguing that you can change the world through design and describing his own approach of shifting an…",
+   "description": "What if Yeezy was never a fashion label at all? What if the clothes were just the first draft of something much bigger: a design company that intended to redesign houses, devices, and whole cities, and got treated like a trespasser for trying?\n This episode follows that argument all the way through. From DONDA, the creative studio Ye founded, to an architecture division, housing prototypes, and a handheld music device, the through line is a conviction that everything around us was designed by someone, and could be designed better. Apple, IKEA, Dyson, and Braun run the same cross-category playbook and get called visionaries. Yeezy ran it and hit a wall of gatekeepers. This is the story of…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797638687779-2f37554ffb6e4.jpg",
-   "url": "https://open.spotify.com/episode/7Mm7j7f5HvF8dgsG7idx7e",
-   "spotify_url": "https://open.spotify.com/episode/7Mm7j7f5HvF8dgsG7idx7e",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/321-Yeezy-The-Design-Company-How-a-Studio-That-Made-Clothes-Ended-Up-Redesigning-Houses--Devices--and-Whole-Cities-e3uid56",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/131723878/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F3a4b1619-b5ab-513c-a255-ed777e9deb7d.m4a",
    "number": null
   },
@@ -1332,8 +1416,8 @@
    "duration": 1381,
    "description": "Doncic's 42 in his return and Reaves's 35 lift the Lakers past Minnesota 121-118, Booker's 40 through three quarters leads Phoenix in Detroit, Tatum's go-ahead three with 22.7 seconds left extends Boston's winning streak to eight, and Wembanyama's 26 points, 16 rebounds and eight blocks power San Antonio's sixth straight win, on a 13-game night that reshuffled both conferences.\n Finals: Boston 119, Washington 114; Charlotte 109, LA Clippers 86; Phoenix 120, Detroit 108; Indiana 129, Golden State 106; Cleveland 130, Orlando 112; Dallas 124, Brooklyn 118; San Antonio 106, Toronto 93; Chicago 131, Utah 96; Memphis 113, Miami 106; New York 114, New Orleans 113; Oklahoma City 113, Sacramento…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797487402583-a2a8ee0445c938.jpg",
-   "url": "https://open.spotify.com/episode/59iwEJOQ3GuC2gwegD9MVs",
-   "spotify_url": "https://open.spotify.com/episode/59iwEJOQ3GuC2gwegD9MVs",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Doncics-42-and-Reavess-35-Lift-the-Lakers-in-Minnesota--and-Bookers-40-Leads-Phoenix-in-Detroit--Wednesday--December-16--2026-e3uec16",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/131591654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2Fbe391eeb-22c3-5773-9503-c979d122058d.m4a",
    "number": null
   },
@@ -1346,8 +1430,8 @@
    "duration": 1205,
    "description": "The Boston Celtics beat the Washington Wizards 119-114 at TD Garden on Wednesday night, two nights after routing the same team by 31 in the same building. Jayson Tatum returned from a rest night with 36 points, seven rebounds, and six assists in 40 minutes, including the go-ahead three with 22 seconds left after Mike Conley's steal. Neemias Queta added 18 points, 11 rebounds, six assists, and four blocks, and Boston survived 21 turnovers and a 28-foul Wizards game plan built on sending Mitchell Robinson to the line. Anthony Davis led Washington with 31 points and 19 rebounds. Boston is 19-8, winners of eight straight.\n Inside: why the rematch was nothing like Monday, the free throw grind,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797479035702-c8af85c738297.jpg",
-   "url": "https://open.spotify.com/episode/1zPl5mxtPPDr0V6b4noh3n",
-   "spotify_url": "https://open.spotify.com/episode/1zPl5mxtPPDr0V6b4noh3n",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Wizards-119-114-Tatums-36-and-the-Last-Minute-Steal--Boston-Is-19-8--Wednesday--December-16--2026-e3ue6ah",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/131585809/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-17%2F3e7e3d4e-0d8b-d780-5477-bcd835e35ed0.m4a",
    "number": null
   },
@@ -1415,7 +1499,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -7097,7 +7181,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -7338,20 +7422,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Hornets-119-80-Tatum-Drops-34-in-a-39-Point-Rout--Boston-Is-7-2--Friday--November-6--2026-e3shjv6",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/129600934/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F2cd38cd6-e2ff-1de0-2d04-ad91af23f9d1.m4a",
-   "number": null
-  },
-  {
-   "id": "fastbreak:28e3aeaf 59c1 43d4 8c5a 07dd3edd9605",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Monday, November 16, 2026",
-   "date": "2026-11-17T05:23:04Z",
-   "duration": 908,
-   "description": "Joel Embiid scored a season-high 37 points and Philadelphia moved into first place in the East at 12-3 with a 135-123 win in Brooklyn, while Donovan Mitchell scored a season-high 39 for Cleveland and Orlando snapped Boston's six-game winning streak with its first home loss.\n Scores: Magic 115, Celtics 105 · Cavaliers 126, Bulls 115 · Grizzlies 136, Wizards 120 · 76ers 135, Nets 123 · Heat 128, Rockets 110 · Timberwolves 106, Trail Blazers 98 · Pelicans 115, Warriors 94 · Suns 117, Nuggets 105.\n The deep dive: First place changes hands in the East — Philadelphia at 12-3 without LeBron, Boston's first home loss to a surging Orlando, Miami's five straight, and a West second tier that is now…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1794892946016-6fb0f874b5efd.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Monday--November-16--2026-e3shh1u",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/129597950/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-17%2F1f2b0230-0c54-bb76-74c9-ec73adea0411.m4a",
    "number": null
   },
   {
@@ -14286,7 +14356,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 319,
+   "episodes": 323,
    "spotify_matches": 1
   },
   "approachable": {
@@ -14451,7 +14521,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 44,
+   "episodes": 45,
    "spotify_matches": 1
   },
   "blitz": {
@@ -14475,7 +14545,7 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 25,
+   "episodes": 26,
    "spotify_matches": 1
   },
   "coltsdaily": {
