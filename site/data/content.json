@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T13:26:49Z",
+ "generated_at": "2026-12-19T18:38:55Z",
  "shows": [
   {
    "key": "ccpod",
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-18T15:23:05Z",
-   "count": 44
+   "latest": "2026-12-19T15:14:28Z",
+   "count": 45
   },
   {
    "key": "morningread",
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-18T13:32:57Z",
-   "count": 54
+   "latest": "2026-12-19T13:32:25Z",
+   "count": 55
   },
   {
    "key": "ladaily",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-18T13:09:08Z",
-   "count": 42
+   "latest": "2026-12-19T12:36:54Z",
+   "count": 43
   },
   {
    "key": "cutandsew",
@@ -973,6 +973,48 @@
   }
  ],
  "episodes": [
+  {
+   "id": "dominatedconvo:4923c449 f7c5 4f10 8e72 f313db3c1c37",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Doomsday Is Chasing the Biggest Opening Ever With a B CinemaScore | Saturday, December 19, 2026",
+   "date": "2026-12-19T15:14:28Z",
+   "duration": 1218,
+   "description": "Doomsday is chasing the biggest opening weekend in North American history ($360-380M estimated) with a B CinemaScore, the weakest goodwill Marvel has ever carried at this scale, while Dune: Part Three takes the audience verdict on a fraction of the money. Plus Luigi Mangione's 35-year federal sentence, the Epstein Act II Christmas Eve clock, BYU's \"Google us\" playoff moment, and Jason Momoa's Fallon bells outperforming his own film's marketing.\n 0:00 The split screen: record scale, weak feeling\n 1:28 Dunesday by the numbers: the record chase and the B\n 5:49 Luigi Mangione sentenced to 35 years and five months\n 8:53 Epstein Act II: law, lawsuits, and a Christmas Eve deadline\n 11:27 Platform…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797693240224-a88add90d5b9c.jpg",
+   "url": "https://open.spotify.com/episode/2zWQ3xtdykeU6HBwVte4Lg",
+   "spotify_url": "https://open.spotify.com/episode/2zWQ3xtdykeU6HBwVte4Lg",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/131767763/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F3e28116a-70ae-1586-4948-2f6dfcd2a3f1.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:c20ce082 1e68 46d7 8b43 3a7d0e8a581e",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Saturday, December 19, 2026",
+   "date": "2026-12-19T13:32:25Z",
+   "duration": 1297,
+   "description": "Eight years after the last one, Congress has passed a farm bill, the Senate voting eighty-eight to nine to send the first full five-year settlement of farm and food policy since 2018 to President Trump's desk. Plus: the president tells South Korea to pay more or the troops leave; the defence bill's rescue turns skinny; a judge vacates the Guantanamo detention policy; the Ethics Committee refers a sitting member to the Justice Department; Wall Street posts a third straight big day while Micron slides; Anthropic crosses two trillion dollars; and the Christmas storms begin arriving.\n In today's brief:\n • The Farm Bill Is Done, Eighty-Eight to Nine —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797687096976-d3e82c79c998e8.jpg",
+   "url": "https://open.spotify.com/episode/2cKjkRv1a7egQJNbz3wjAz",
+   "spotify_url": "https://open.spotify.com/episode/2cKjkRv1a7egQJNbz3wjAz",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/131762860/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F28d7e1b1-b05a-7f1b-78f8-e923083181d0.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:1de72fe2 f758 4372 8ebd a4017b24de05",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Saturday, December 19, 2026",
+   "date": "2026-12-19T12:36:54Z",
+   "duration": 1183,
+   "description": "Senator Chris Coons, who takes the Senate Foreign Relations Committee gavel on January 3, says one of his first acts will be a hard look at how President Trump took the United States to war with Iran — an origins hearing backed by the power of the purse. Plus: Trump insists from Mar-a-Lago that he has never been more popular a day after the veto override, and warns South Korea that U.S. troops could leave over trade; the Senate passes the farm bill 88–9 and confirms three more district judges; a skinny NDAA gains ground as the 65-year streak hangs in the balance; and a federal judge rules the administration has no legal authority to hold immigration detainees at Guantanamo Bay.\n 0:13 Coons:…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797683772833-9b5caa029d656.jpg",
+   "url": "https://open.spotify.com/episode/2fV1NOUrAKQJKkxy9YorXm",
+   "spotify_url": "https://open.spotify.com/episode/2fV1NOUrAKQJKkxy9YorXm",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/131760472/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fbdb497ad-6935-4ccb-70dc-c3f833b37dd9.m4a",
+   "number": null
+  },
   {
    "id": "celticsdaily:b8a45ae0 aac7 4813 b027 51bdd8be7f5a",
    "show": "celticsdaily",
@@ -1108,8 +1150,8 @@
    "duration": 1328,
    "description": "Dunesday is here: Avengers: Doomsday opens with the worst reviews in Marvel history (42% critics) and the biggest preview night ever ($72M+), while Dune: Part Three takes the critics at 77%. Plus the debunked \"6 million refunds\" hoax, yesterday's veto override becoming law, and what is bubbling up.\n 0:00 Dunesday: the critics and the crowd vote opposite ways\n 5:38 The post-credits scene driving the searches\n 7:12 The 6 million refunds hoax, debunked\n 10:39 The override, resolved: the Epstein files bill is law\n 13:25 Platform roundup: X, Reddit, TikTok, Instagram\n 18:02 Bubbling up: Eye Trend, Evil Gotham Chess, robot videos\n 20:26 The close: searches are not refunds\n • Doomsday 42% / Dune…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797607302246-96c4d73f3df68.jpg",
-   "url": "https://open.spotify.com/episode/71qJNAmYMFbqbtCMuCAiwx",
-   "spotify_url": "https://open.spotify.com/episode/71qJNAmYMFbqbtCMuCAiwx",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Dunesday-Is-Here-Doomsday-Has-the-Worst-Marvel-Reviews-Ever-and-the-Biggest-Preview-Night-Ever--Friday--December-18--2026-e3uhfsi",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/131693906/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F989e5c38-4c37-57f9-67ba-7d4a6fd37afe.m4a",
    "number": null
   },
@@ -1136,8 +1178,8 @@
    "duration": 912,
    "description": "Iran hits at least eight oil tankers in a single day in a record-breaking wave of strikes, Ukraine launches a fresh attack on the Crimean bridge, and the Philippines faces a political upheaval after Sara Duterte's impeachment — plus divergent central bank moves in Europe and space-brewed beer in orbit.\n In today's brief:\n • Iran hits at least eight oil tankers in one day — https://www.reuters.com/world/middle-east/iran-hits-least-eight-oil-tankers-one-day-record-wave-strikes-2026-12-18/\n • Tankers at anchor in Gulf; Iran war raises oil price outlook — https://www.reuters.com/business/energy/tankers-anchor-gulf-iran-war-raises-oil-price-outlook-2026-12-18/\n • Ukraine launches fresh attack on…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797601804870-aba4220d2565c.jpg",
-   "url": "https://open.spotify.com/episode/5RP3QBMe1MqzFgpp2lArGJ",
-   "spotify_url": "https://open.spotify.com/episode/5RP3QBMe1MqzFgpp2lArGJ",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Iran-Hits-Eight-Oil-Tankers-in-One-Day--Friday--December-18--2026-e3uhav2",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/131688866/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Fd0077fb3-961c-130b-d85d-273faf0b2446.m4a",
    "number": null
   },
@@ -1150,8 +1192,8 @@
    "duration": 1155,
    "description": "Wall Street faces a turbulent Friday after a massive semiconductor-driven surge: futures dip as Micron and Nike slide after results, the ECB hikes while the Bank of England holds, the Bank of Japan raises rates to a thirty-one-year high, and quadruple witching brings a huge options expiry.\n In today's brief:\n • Futures dip, chip rally pauses, Micron and Nike slide after results — https://www.reuters.com/business/us-stock-futures-dip-chip-rally-pauses-micron-nike-slide-after-results-2026-12-18/\n • Thursday's close: Wall Street's semiconductor-led surge — https://portfolio-terminal.com/markets/stock-market-close/december-17-2026\n • Micron results: revenue growth soars, buyback boosted —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797601410373-fe43ec6b80f0c8.jpg",
-   "url": "https://open.spotify.com/episode/3xBmgMUCsHECmJbBe3aQyn",
-   "spotify_url": "https://open.spotify.com/episode/3xBmgMUCsHECmJbBe3aQyn",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Friday--December-18--2026-e3uhakl",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/131688533/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F5a201f90-2c3c-ef97-1ea2-2bd144b18834.m4a",
    "number": null
   },
@@ -1164,8 +1206,8 @@
    "duration": 1171,
    "description": "Three Pasadena men are arrested in Hollywood Hills home invasion robberies, Governor Newsom moves to commute 166 death sentences, and a billion-dollar Pier 300 expansion is announced at the Port of Los Angeles — plus Glendale speed cameras, housing, sports, weather, and a full weekend events rundown.\n This weekend in LA: Nutcracker productions in Pasadena and at the Dolby Theatre, Las Posadas on Olvera Street, Gracie Abrams at the Kia Forum, Stevie Wonder at Intuit Dome, the L.A. County Holiday Celebration, and Rams vs. Cowboys at SoFi.\n In today's brief:\n • Three Pasadena men arrested in Hollywood Hills home invasion robberies —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797601166435-fc14a197bf892.jpg",
-   "url": "https://open.spotify.com/episode/236md5rg1bQkOatSpE7vIf",
-   "spotify_url": "https://open.spotify.com/episode/236md5rg1bQkOatSpE7vIf",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Friday--December-18--2026-e3uhacr",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/131688283/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F08aa5b29-b735-86a6-683a-c6bdf61cd3f4.m4a",
    "number": null
   },
@@ -1178,8 +1220,8 @@
    "duration": 1348,
    "description": "Congress overrides President Trump's veto of the Epstein Files Transparency Act, the Senate advances a five-year farm bill while the House fails the defense bill for a third time, and a technology-led rally gives Wall Street its biggest day — plus Micron's earnings, a stormy Christmas travel week ahead, and a record-breaking box office preview.\n In today's brief:\n • Congress overrides Trump's veto of the Epstein Files Transparency Act — https://www.wsj.com/politics/policy/trump-vetoes-new-epstein-bill-ac1ad9d1\n • Senate advances five-year farm bill in a 92-7 vote — https://www.dailypress.senate.gov/thursday-december-17-2026/\n • Defense authorization bill fails in the House for a third time…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797600719527-eb2b446c4c9978.jpg",
-   "url": "https://open.spotify.com/episode/1dYNj3ce1uBwtZPNophjV3",
-   "spotify_url": "https://open.spotify.com/episode/1dYNj3ce1uBwtZPNophjV3",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Friday--December-18--2026-e3uh9vn",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/131687863/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2Fea675674-6637-6bd4-4d10-2b2000576a29.m4a",
    "number": null
   },
@@ -1206,8 +1248,8 @@
    "duration": 1446,
    "description": "Physical Intelligence ships Pi One, a robot model that holds a task for nearly seven minutes, after a reported $1.5 billion raise, Micron posts a record $63.61 billion quarter and falls anyway, Mistral's small open-weight models beat its own flagship, OpenAI releases GPT-6.3 Astra, Washington drafts a chip location-tracking and shutdown rule, attackers exploit a critical ServiceNow AI Platform flaw before the patch, and bitcoin ETF outflows reach a sixth straight day.\n • Physical Intelligence ships Pi One after a reported $1.5B raise at a $20.6B valuation —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797596705409-754a95da47111.jpg",
-   "url": "https://open.spotify.com/episode/26rg5LqwRY52g5EfElPmBJ",
-   "spotify_url": "https://open.spotify.com/episode/26rg5LqwRY52g5EfElPmBJ",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Friday--December-18--2026-e3uh6as",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/131684124/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F0a2cd7ea-f242-e000-3f4f-85cfd5fb280a.m4a",
    "number": null
   },
@@ -1499,7 +1541,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -1527,8 +1569,8 @@
    "duration": 1428,
    "description": "Paramount renews Lorenzo di Bonaventura, the producer behind $6.1 billion of Transformers and G.I. Joe, and the slate attached to him lines up Michael Bay, Steven Spielberg, and Keanu Reeves; Universal becomes the first studio past $2 billion at the 2026 domestic box office on the strength of The Odyssey; The Odyssey goes seven for seven on the Oscar shortlists while Avengers: Doomsday misses the visual effects list; Doomsday's reviews land as the weakest in Avengers history while Dune: Part Three takes the stronger half of the weekend; Congress punts the federal film tax credit to 2027; a new banner, Curiosity Media, launches on $5 million discipline with a Lionsgate first look; and Disney…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1797425350239-c59d87d632fe1.jpg",
-   "url": "https://open.spotify.com/episode/35jonXEaxiPGQxcV6poLda",
-   "spotify_url": "https://open.spotify.com/episode/35jonXEaxiPGQxcV6poLda",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2048/episodes/Paramount-Keeps-Its-6-1-Billion-Franchise-Producer-as-Bay--Spielberg-and-Keanu-Reeves-Line-Up--Wednesday--December-16--2026-e3uc9af",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131523343/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F89d1c642-7aed-e7a2-3488-c592641066b8.m4a",
    "number": null
   },
@@ -1667,8 +1709,8 @@
    "duration": 1084,
    "description": "The committee held its hearing on December 14, 2026, and Lisa Cook was not there. This episode follows the documents that produced that room: the letter the committee sent three days before it, and the answer her counsel sent two days after that letter.\n Lisa Cook has never been charged with any crime. In August 2025, FHFA Director William Pulte alleged that Cook misrepresented primary residences on mortgage documents from 2021, before her appointment to the Federal Reserve Board, and referred the matter to the Department of Justice. Cook denies the allegation; her counsel has characterized the Atlanta signing as an inadvertent oversight.\n The document that landed is the committee's letter…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797348425341-960f1299b0c6c.jpg",
-   "url": "https://open.spotify.com/episode/0AwbPOpj3DqmBWXIyZtSzX",
-   "spotify_url": "https://open.spotify.com/episode/0AwbPOpj3DqmBWXIyZtSzX",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Cover-Ups-to-Watch--December-15--2026-Cook-Hearing-Held-Without-Her-e3ua3tm",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131452278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F1903320d-0f58-eb9d-31a9-ebbffd83f412.m4a",
    "number": null
   },
@@ -5670,7 +5712,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7118,20 +7160,6 @@
    "number": null
   },
   {
-   "id": "dominatedconvo:f8b4bd52 07ae 4f98 8697 06a1fe27c122",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "GTA 6 Reviews Land at 99 and the Whole Internet Clears Its Calendar for Tomorrow | Wednesday, November 18, 2026",
-   "date": "2026-11-18T21:32:43Z",
-   "duration": 1283,
-   "description": "November was supposed to be the month of prophesied failures. Instead, November 17 became verdict day. A game nobody could play yet tied the highest review score ever recorded. A chipmaker posted the biggest quarter in its history while its board closed the door on its founder. The last Senate race in America was finally called, two weeks after Election Day. And the United States lost a public health status it had held for twenty-six years. The fantasy world got the perfect grade. The real systems got the mixed ones.\n Plus: how each platform processed a day of verdicts, and tomorrow's collision, when GTA 6 unlocks at midnight and Anthropic starts trading the same morning.\n Chapters:\n…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795037529287-e83a26af29d26.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/GTA-6-Reviews-Land-at-99-and-the-Whole-Internet-Clears-Its-Calendar-for-Tomorrow--Wednesday--November-18--2026-e3sl3ne",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/129715374/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F9f1aa14d-f6a8-6456-57d8-6c1091590482.m4a",
-   "number": null
-  },
-  {
    "id": "polymath:eeaf1cae deb2 4d17 9bd0 fe1ae785abf1",
    "show": "polymath",
    "kind": "episode",
@@ -7198,20 +7226,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/Texas-Climbs-to-No--5-and-the-Bubble-Tightens-Behind-Boise-State--Tuesday--November-17--2026-e3skabh",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/129689393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2Fec8b5c2a-c2d7-e3d6-b853-51596f6313f0.m4a",
-   "number": null
-  },
-  {
-   "id": "politicalread:4a96c5a7 ab67 4575 af50 8816799c88dd",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Wednesday, November 18, 2026",
-   "date": "2026-11-18T12:44:38Z",
-   "duration": 807,
-   "description": "The last race of the 2026 midterms is called: the Associated Press called Alaska's Senate race for Mary Peltola on Tuesday evening, 144,302 votes (50.12%) to Dan Sullivan's 131,844 (45.80%), clearing the first-choice majority so no ranked-choice round is needed. Democrats hold the Senate 56–44 — nine flips, the party's biggest midterm gain since 1958 — with certification set for November 25.\n Also today: House Democrats vote behind closed doors on their speaker nominee, with Hakeem Jeffries unopposed but facing a recorded vote and progressive demands for an agenda; the Senate confirms Anna St. John to the Fifth Circuit 52–46 while the Oklahoma nominees stall; the 400-page permitting…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795005790027-2254fb3f9a81b.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Wednesday--November-18--2026-e3sk6uh",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/129685905/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F9acc2106-a563-0d65-a9d3-526f1e001658.m4a",
    "number": null
   },
   {
@@ -7296,20 +7310,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Wednesday--November-18--2026-e3sk13s",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/129679932/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F3c04f408-3ec3-b166-914f-673906dc974a.m4a",
-   "number": null
-  },
-  {
-   "id": "morningread:087aebe9 7a38 4dc5 bfca 86dce6b8d593",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Wednesday, November 18, 2026",
-   "date": "2026-11-18T10:58:26Z",
-   "duration": 1403,
-   "description": "Nvidia has reported the biggest quarter in its history on the first earnings call without its founder, and its board used the same call to say he is not coming back. Plus: the NSA's classified internal network goes down in the sixth big outage in six days; Alaska's last Senate race is called and the Senate is settled at 56 to 44; the president takes the Quad to Manila and heads for Shenzhen; Wall Street falls for a fourth day as the shopper holds up and the factories soften; Anthropic prices tonight; the measles announcement is made; and Israel changes its speaker.\n Timestamps:\n 0:00 — Opening\n 1:18 — Nvidia: The Record Quarter, and the Door Closed\n 5:49 — The Outage Week Reaches the NSA\n…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1794999443578-d4bf4b6532e28.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Wednesday--November-18--2026-e3sk0tr",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/129679739/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F1a532b0a-d69f-cc10-9e13-244f14c4a21b.m4a",
    "number": null
   },
   {
@@ -12344,7 +12344,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -14425,7 +14425,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 44,
+   "episodes": 45,
    "spotify_matches": 1
   },
   "morningread": {
@@ -14433,7 +14433,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 54,
+   "episodes": 55,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -14442,7 +14442,7 @@
    "spotify_name": "The LA Daily",
    "full_catalog": true,
    "episodes": 52,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
@@ -14450,7 +14450,7 @@
    "spotify_name": "The Global Read",
    "full_catalog": true,
    "episodes": 50,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "marketread": {
    "ok": true,
@@ -14458,7 +14458,7 @@
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
    "episodes": 47,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "nyread": {
    "ok": true,
@@ -14482,7 +14482,7 @@
    "spotify_name": "The Tech Read",
    "full_catalog": true,
    "episodes": 46,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "optionsdesk": {
    "ok": false,
@@ -14506,7 +14506,7 @@
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
    "episodes": 18,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "tvinsider": {
    "ok": true,
@@ -14593,8 +14593,8 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 42,
-   "spotify_matches": 0
+   "episodes": 43,
+   "spotify_matches": 1
   },
   "cutandsew": {
    "ok": true,
@@ -14610,7 +14610,7 @@
    "spotify_name": "The Cover-Up",
    "full_catalog": true,
    "episodes": 9,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "coldopen": {
    "ok": true,
