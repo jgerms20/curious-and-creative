@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T01:14:18Z",
+ "generated_at": "2026-12-20T06:40:56Z",
  "shows": [
   {
    "key": "ccpod",
@@ -736,8 +736,8 @@
    "complete": true,
    "art": "assets/art/cfbdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
-   "latest": "2026-12-16T05:33:12Z",
-   "count": 25
+   "latest": "2026-12-20T05:55:18Z",
+   "count": 26
   },
   {
    "key": "cbbdaily",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-16T13:27:00Z",
    "count": 4
   },
@@ -890,8 +890,8 @@
    "complete": true,
    "art": "assets/art/coverup.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-   "latest": "2026-12-20T00:48:58Z",
-   "count": 12
+   "latest": "2026-12-20T02:50:27Z",
+   "count": 15
   },
   {
    "key": "coldopen",
@@ -974,6 +974,62 @@
  ],
  "episodes": [
   {
+   "id": "cfbdaily:e62578b0 2b20 4f3c af46 68f0c219a971",
+   "show": "cfbdaily",
+   "kind": "episode",
+   "title": "Miami Survives Texas Tech in Double Overtime, Iowa Stuns Tennessee, and the Quarterfinals Are Set | Saturday, December 19, 2026",
+   "date": "2026-12-20T05:55:18Z",
+   "duration": 832,
+   "description": "Miami beat Texas Tech 35-33 in double overtime at Hard Rock Stadium to close the College Football Playoff first round — Darian Mensah's touchdown and two-point conversion in the second overtime held up when Texas Tech's final conversion failed. Plus Iowa's 25-24 upset of Tennessee at Neyland, Texas's 44-18 rout of Boise State, BYU's Friday-night elimination of defending champion Indiana, and the FCS semifinals that set Montana State against South Dakota State for the title.\n Segments: the synthesis — what the first round changed; key results and what they mean; the awards watch — Heisman winner Jeremiah Smith and the finalists still playing; the playoff picture with the quarterfinals set;…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1797746084440-069402adb8e29.jpg",
+   "url": "https://open.spotify.com/episode/02jCgy08fRnh1U4r90ZdvB",
+   "spotify_url": "https://open.spotify.com/episode/02jCgy08fRnh1U4r90ZdvB",
+   "audio": "https://anchor.fm/s/119609a7c/podcast/play/131802123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fc74370a7-9303-823a-24d4-d45d3fbfe942.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:eea2cfcc 5ac1 407a a02f 21d3f9bbbd22",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 12 — Fauci: The Pardon Closed a File With No Charge",
+   "date": "2026-12-20T02:50:27Z",
+   "duration": 2648,
+   "description": "On January 31, 2020, virologist Kristian Andersen emailed Anthony Fauci that some features of the new coronavirus \"(potentially) look engineered\" and that he and three colleagues found the genome \"inconsistent with expectations from evolutionary theory.\" Six weeks later, a paper Andersen co-authored concluded that no laboratory-based scenario was plausible. Anthony Fauci was never charged with any crime. This episode follows the closed federal record of how that record was made, fought over, and ended — without a charge.\n…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797734980221-87096c3f4a6fb.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--12--Fauci-The-Pardon-Closed-a-File-With-No-Charge-e3ukjos",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131796188/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F837e3811-885f-bcb2-b529-c4f1a28b9bca.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:326f9ee4 975a 4c19 a531 43b059b5ab57",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 11 — The Tupac Tapes: Twelve Minutes Aired and the Rest Was Held for Thirty Years",
+   "date": "2026-12-20T02:15:29Z",
+   "duration": 2650,
+   "description": "In May 1996, Angie Martinez, a 25-year-old Hot 97 personality, recorded a roughly two-hour interview with Tupac Shakur at his Los Angeles home. About twelve minutes aired on Hot 97 that year: the sections in which Shakur clarified that his grievances were with specific people, not with an entire coast. Back in New York, Martinez cut the more volatile sections out of the tape with a razor blade, and the rest was held for thirty years. Shakur was shot in Las Vegas on September 7, 1996, and died on September 13, aged 25. In December 2026, the withheld interview was finally released.\n…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797732904072-dc2bc43285262.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--11--The-Tupac-Tapes-Twelve-Minutes-Aired-and-the-Rest-Was-Held-for-Thirty-Years-e3ukisq",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131795290/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fdb82c55b-85fa-c410-f963-9e5251845e98.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:d13b6453 60e5 498a ac59 2334c8d1dd96",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 10 — Hillary Clinton: The Server Was Outside the Government's Custody",
+   "date": "2026-12-20T01:18:12Z",
+   "duration": 3897,
+   "description": "As Secretary of State from 2009 to 2013, Hillary Clinton used no State Department email account. She conducted official business on hdr22@clintonemail.com, hosted on private servers in the basement of her Chappaqua home and later by a private vendor — an archive of the nation's diplomacy held outside the government's custody. The arrangement became public on March 2, 2015, when The New York Times reported it. Her attorneys had sorted 62,320 tenure emails by headers and search terms, produced 30,490 as work-related in December 2014, and did not produce 31,830 deemed personal. Between March 25 and 31, 2015 — after a March 3 preservation demand and a March 4 subpoena — Platte River Networks…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797729446466-2b1351124cb75.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--10--Hillary-Clinton-The-Server-Was-Outside-the-Governments-Custody-e3ukh6p",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131793561/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fc80a4d34-9fa0-aa30-d07a-c2ecf37a01a5.m4a",
+   "number": null
+  },
+  {
    "id": "coverup:0d1e3b66 f9a3 4222 9ad6 6afe9635b411",
    "show": "coverup",
    "kind": "episode",
@@ -982,8 +1038,8 @@
    "duration": 2653,
    "description": "In 1997 and again in 2004, complaints about Larry Nassar were brought to the institutions around him and dismissed. In 2014, after another complaint, Michigan State University's Title IX investigation cleared him in writing. He kept treating patients. The complaints were on file. So was the clearance.\n This episode follows the documented record in the show's standing order: the scandal in chronological order; the cover-up mechanics — what Michigan State, USA Gymnastics, the U.S. Olympic and Paralympic Committee, and the FBI each knew, and when the record proves they knew it; the proceedings, with every person's legal status stated precisely; and the ledger. Nassar's criminal cases were…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797727705788-41b8e9116ddcc.jpg",
-   "url": "https://open.spotify.com/episode/1JdVR79W8b7SWy1pUbcdUU",
-   "spotify_url": "https://open.spotify.com/episode/1JdVR79W8b7SWy1pUbcdUU",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--9--Nassar-Michigan-State-Cleared-Him-in-Writing-e3ukfn1",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131792033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fcedb3b72-a947-3d26-925c-92ed198b7ef2.m4a",
    "number": null
   },
@@ -1150,8 +1206,8 @@
    "duration": 720,
    "description": "Jalen Suggs scored a career-high 45 points to lift a shorthanded Orlando team in Brooklyn, Luka Doncic's 42 and Austin Reaves's 35 gave the Lakers a second win in Minnesota in three nights, Jayson Tatum's 35 and Boston's season-high 28 three-pointers made it eight straight for the Celtics, and Chicago ended San Antonio's six-game winning streak. Twelve games, one Friday night, and the standings moved.\n Scores: Charlotte 121, Oklahoma City 109; Washington 108, New York 105; Toronto 115, Golden State 112; Boston 144, Utah 129; Orlando 101, Brooklyn 97; Detroit 118, Cleveland 109; Miami 117, LA Clippers 106; Houston 131, Memphis 104; Phoenix 119, Milwaukee 113; Los Angeles Lakers 131,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797654893395-d4ce68b8e840a.jpg",
-   "url": "https://open.spotify.com/episode/2N7PWiXPS7o3pVbg6mhN4I",
-   "spotify_url": "https://open.spotify.com/episode/2N7PWiXPS7o3pVbg6mhN4I",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Suggss-Career-High-45-Lifts-Orlando-in-Brooklyn--and-Doncics-42-Leads-the-Lakers-in-Minnesota--Friday--December-18--2026-e3uircq",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/131738458/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F649c258f-f887-6c82-5997-d82a01562326.m4a",
    "number": null
   },
@@ -1234,8 +1290,8 @@
    "duration": 793,
    "description": "No. 1 South Carolina is 13-0 and heads to Las Vegas for a national championship rematch with No. 10 UCLA on Saturday, then No. 5 Notre Dame on Sunday: the first real measurement of a perfect start.\n Inside: the UCLA prep and what the title rematch means / the men's Battle in Baltimore against Maryland / football bowl prep, LaNorris Sellers returning for 2027, and the 2027 schedule / Around Carolina: soccer, volleyball, and cross country honors / Look Forward: a full Saturday and Sunday in Baltimore and Las Vegas, then the Birmingham Bowl.\n Unofficial and independent; not affiliated with the University of South Carolina or the SEC.\n Part of the Curious & Creative network. Back with the next…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797628935485-bae2d7f437765.jpg",
-   "url": "https://open.spotify.com/episode/5A5ZyPx0xOsDboQ5wFgHNT",
-   "spotify_url": "https://open.spotify.com/episode/5A5ZyPx0xOsDboQ5wFgHNT",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Title-Rematch-in-Vegas--Perfect-Start-on-the-Line-South-Carolina-Is-13-0--Friday--December-18--2026-e3ui39i",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/131713778/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F9d0cef1c-bccc-c92e-e138-8f5aea8a64f6.m4a",
    "number": null
   },
@@ -1807,8 +1863,8 @@
    "duration": 693,
    "description": "Jeremiah Smith won the Heisman Trophy by a record margin — named on 96.35 percent of ballots for an 8-4 Ohio State team — and the awards season closed with Smith sweeping the Maxwell, Walter Camp and Biletnikoff, Devon Dampier taking the Davey O'Brien, and Chris Cole sweeping the defensive honors. Plus the full first-round preview three days out: the flipped line and the injury reports in Provo, Tennessee's backup quarterback, and Miami's shootout; Michigan hiring playoff coach Jake Dickert and Wake Forest's refusal to let him coach the Rose Bowl; LaNorris Sellers returning to South Carolina; and bowl season's wild opening night in Montgomery.\n Segments: Synthesis: The Evidence Phase • The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1797399157866-cefd9b2ef409a.jpg",
-   "url": "https://open.spotify.com/episode/1sshi7TGrqFyqtRjPXcqk4",
-   "spotify_url": "https://open.spotify.com/episode/1sshi7TGrqFyqtRjPXcqk4",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/Jeremiah-Smiths-Record-Heisman--and-the-Playoff-Arrives-Friday--Tuesday--December-15--2026-e3ubj2m",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/131500566/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-16%2F276be255-1ce8-09d5-2025-4fc5127ae375.m4a",
    "number": null
   },
@@ -2017,8 +2073,8 @@
    "duration": 1142,
    "description": "Jacksonville's defense held Pittsburgh without a touchdown on Monday night, closing Week 14 with a 27-9 win in the rain. Bhayshul Tuten scored out of the wildcat in his return, J.K. Dobbins scored in his Jaguars debut, and Travon Walker's two sacks headlined the defensive performance.\n Plus: San Francisco locks up the NFC West as the first official playoff team, Chicago runs its win streak to eight straight, the full Week 14 scoreboard, the playoff picture with three weeks left, and a Week 15 slate that plays like a preliminary playoff round.\n Timestamps:\n (00:00) Jaguars Close Week 14 in the Rain\n (01:33) How Jacksonville Held Pittsburgh Without a Touchdown\n (06:04) The Defensive…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1797312334088-c98a5f38ec6ba.jpg",
-   "url": "https://open.spotify.com/episode/2NhKg1PZFzS4lAsYsMKpNi",
-   "spotify_url": "https://open.spotify.com/episode/2NhKg1PZFzS4lAsYsMKpNi",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Jaguars-Hold-Steelers-Without-a-Touchdown-Jacksonvilles-Defense-Closes-Week-14-in-the-Rain--Monday--December-14--2026-e3u95h3",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c5024/podcast/play/131421155/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-15%2F115f8b17-e02d-34ba-707b-828aa449e6a1.m4a",
    "number": null
   },
@@ -4579,7 +4635,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -14578,7 +14634,7 @@
    "spotify_name": "The Fast Break",
    "full_catalog": true,
    "episodes": 45,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "blitz": {
    "ok": true,
@@ -14586,7 +14642,7 @@
    "spotify_name": "The Blitz",
    "full_catalog": true,
    "episodes": 24,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "waiverwire": {
    "ok": true,
@@ -14617,7 +14673,7 @@
    "feed": "https://anchor.fm/s/119609a7c/podcast/rss",
    "spotify_name": "College Football Daily",
    "full_catalog": true,
-   "episodes": 25,
+   "episodes": 26,
    "spotify_matches": 1
   },
   "cbbdaily": {
@@ -14634,7 +14690,7 @@
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
    "episodes": 30,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "gamecockshoops": {
    "ok": false,
@@ -14665,8 +14721,8 @@
    "feed": "https://anchor.fm/s/119aba9b8/podcast/rss",
    "spotify_name": "The Cover-Up",
    "full_catalog": true,
-   "episodes": 12,
-   "spotify_matches": 1
+   "episodes": 15,
+   "spotify_matches": 0
   },
   "coldopen": {
    "ok": true,
