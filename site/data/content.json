@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T22:22:24Z",
+ "generated_at": "2026-12-20T01:14:18Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-16T13:27:00Z",
    "count": 4
   },
@@ -890,8 +890,8 @@
    "complete": true,
    "art": "assets/art/coverup.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-   "latest": "2026-12-19T15:02:28Z",
-   "count": 10
+   "latest": "2026-12-20T00:48:58Z",
+   "count": 12
   },
   {
    "key": "coldopen",
@@ -974,6 +974,34 @@
  ],
  "episodes": [
   {
+   "id": "coverup:0d1e3b66 f9a3 4222 9ad6 6afe9635b411",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 9 — Nassar: Michigan State Cleared Him in Writing",
+   "date": "2026-12-20T00:48:58Z",
+   "duration": 2653,
+   "description": "In 1997 and again in 2004, complaints about Larry Nassar were brought to the institutions around him and dismissed. In 2014, after another complaint, Michigan State University's Title IX investigation cleared him in writing. He kept treating patients. The complaints were on file. So was the clearance.\n This episode follows the documented record in the show's standing order: the scandal in chronological order; the cover-up mechanics — what Michigan State, USA Gymnastics, the U.S. Olympic and Paralympic Committee, and the FBI each knew, and when the record proves they knew it; the proceedings, with every person's legal status stated precisely; and the ledger. Nassar's criminal cases were…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797727705788-41b8e9116ddcc.jpg",
+   "url": "https://open.spotify.com/episode/1JdVR79W8b7SWy1pUbcdUU",
+   "spotify_url": "https://open.spotify.com/episode/1JdVR79W8b7SWy1pUbcdUU",
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131792033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fcedb3b72-a947-3d26-925c-92ed198b7ef2.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:0e5b83ad 95c9 44b3 b844 a9548f932372",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 8 — Combs: He Paid $100,000 in Cash for a Video Priced at $50,000",
+   "date": "2026-12-20T00:18:30Z",
+   "duration": 2528,
+   "description": "On March 5, 2016, surveillance cameras at the InterContinental Hotel in Century City recorded Sean Combs assaulting Casandra Ventura in a hallway. Within days, the footage was bought in cash and, on sworn testimony, bound by a confidentiality agreement with a $1 million breach penalty and a declaration that no other copy existed. It did not become public for eight years, until CNN published it on May 17, 2024.\n This episode follows the documented record in the show's standing order: the scandal in chronological order; the cover-up mechanics on a sourced timeline — the video purchase, where a supervisor set a $50,000 price and Eddy Garcia testified Combs handed over $100,000 in cash, the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797725894175-991e932767949.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--8--Combs-He-Paid-100-000-in-Cash-for-a-Video-Priced-at-50-000-e3ukeor",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131791067/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F7eb17372-aff6-cc10-6ad6-bb747efec4e1.m4a",
+   "number": null
+  },
+  {
    "id": "dominatedconvo:4923c449 f7c5 4f10 8e72 f313db3c1c37",
    "show": "dominatedconvo",
    "kind": "episode",
@@ -1010,8 +1038,8 @@
    "duration": 2511,
    "description": "In 2007, Detroit Mayor Kwame Kilpatrick testified under oath that he had not improperly fired the deputy chief investigating his security detail, and that he was not romantically involved with his chief of staff, Christine Beatty. A Wayne County jury had already awarded the fired officers $6.5 million. The city then settled for $8.4 million — under a confidential side agreement designed in part to keep thousands of SkyTel text messages from becoming public. In January 2008 the Detroit Free Press published the messages anyway.\n This episode follows the documented record in the show's standing order: the scandal in chronological order; the cover-up mechanics on a sourced knowledge timeline —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797692519229-3e0f13bd589cb.jpg",
-   "url": "https://open.spotify.com/episode/5FUJDVQomvGwZkLFcRI8FA",
-   "spotify_url": "https://open.spotify.com/episode/5FUJDVQomvGwZkLFcRI8FA",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--7--Kilpatrick-Detroit-Paid-to-Keep-the-Messages-Secret-e3ujneg",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131767184/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F6e5bcb30-017e-5887-68a8-cfe0ec7bf00d.m4a",
    "number": null
   },
@@ -1625,7 +1653,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -4551,7 +4579,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -12372,7 +12400,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -14637,7 +14665,7 @@
    "feed": "https://anchor.fm/s/119aba9b8/podcast/rss",
    "spotify_name": "The Cover-Up",
    "full_catalog": true,
-   "episodes": 10,
+   "episodes": 12,
    "spotify_matches": 1
   },
   "coldopen": {
