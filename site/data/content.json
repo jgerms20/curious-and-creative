@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T06:40:56Z",
+ "generated_at": "2026-12-20T13:36:15Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-19T13:32:25Z",
-   "count": 55
+   "latest": "2026-12-20T11:08:39Z",
+   "count": 56
   },
   {
    "key": "ladaily",
@@ -420,8 +420,8 @@
    "complete": true,
    "art": "assets/art/nyread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
-   "latest": "2026-12-18T11:33:01Z",
-   "count": 26
+   "latest": "2026-12-20T11:37:59Z",
+   "count": 27
   },
   {
    "key": "columbiaread",
@@ -547,8 +547,8 @@
    "complete": true,
    "art": "assets/art/hollywoodinsider.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-   "latest": "2026-12-19T15:09:41Z",
-   "count": 19
+   "latest": "2026-12-20T12:09:50Z",
+   "count": 20
   },
   {
    "key": "tvinsider",
@@ -627,8 +627,8 @@
    "complete": true,
    "art": "assets/art/blitz.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
-   "latest": "2026-12-15T05:26:02Z",
-   "count": 24
+   "latest": "2026-12-20T06:39:08Z",
+   "count": 25
   },
   {
    "key": "waiverwire",
@@ -736,8 +736,8 @@
    "complete": true,
    "art": "assets/art/cfbdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
-   "latest": "2026-12-20T05:55:18Z",
-   "count": 26
+   "latest": "2026-12-16T05:33:12Z",
+   "count": 25
   },
   {
    "key": "cbbdaily",
@@ -789,8 +789,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-   "latest": "2026-12-18T21:23:45Z",
-   "count": 30
+   "latest": "2026-12-20T06:16:31Z",
+   "count": 31
   },
   {
    "key": "gamecockshoops",
@@ -890,8 +890,8 @@
    "complete": true,
    "art": "assets/art/coverup.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-   "latest": "2026-12-20T02:50:27Z",
-   "count": 15
+   "latest": "2026-12-20T13:00:58Z",
+   "count": 23
   },
   {
    "key": "coldopen",
@@ -974,17 +974,185 @@
  ],
  "episodes": [
   {
-   "id": "cfbdaily:e62578b0 2b20 4f3c af46 68f0c219a971",
-   "show": "cfbdaily",
+   "id": "coverup:dd1a038f 44d8 49b1 a26e 98056c2b56f8",
+   "show": "coverup",
    "kind": "episode",
-   "title": "Miami Survives Texas Tech in Double Overtime, Iowa Stuns Tennessee, and the Quarterfinals Are Set | Saturday, December 19, 2026",
-   "date": "2026-12-20T05:55:18Z",
-   "duration": 832,
-   "description": "Miami beat Texas Tech 35-33 in double overtime at Hard Rock Stadium to close the College Football Playoff first round — Darian Mensah's touchdown and two-point conversion in the second overtime held up when Texas Tech's final conversion failed. Plus Iowa's 25-24 upset of Tennessee at Neyland, Texas's 44-18 rout of Boise State, BYU's Friday-night elimination of defending champion Indiana, and the FCS semifinals that set Montana State against South Dakota State for the title.\n Segments: the synthesis — what the first round changed; key results and what they mean; the awards watch — Heisman winner Jeremiah Smith and the finalists still playing; the playoff picture with the quarterfinals set;…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1797746084440-069402adb8e29.jpg",
-   "url": "https://open.spotify.com/episode/02jCgy08fRnh1U4r90ZdvB",
-   "spotify_url": "https://open.spotify.com/episode/02jCgy08fRnh1U4r90ZdvB",
-   "audio": "https://anchor.fm/s/119609a7c/podcast/play/131802123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fc74370a7-9303-823a-24d4-d45d3fbfe942.m4a",
+   "title": "Ep. 20 — Abscam: The Envelope Was on Tape",
+   "date": "2026-12-20T13:00:58Z",
+   "duration": 2824,
+   "description": "On August 22, 1979, Representative Michael Myers of Pennsylvania accepted an envelope containing $50,000 from men he believed represented a wealthy Arab sheikh. One was an undercover FBI agent. The other was Mel Weinberg, a convicted swindler working for the FBI. The room had a hidden camera. Abscam, the FBI operation built around a fictitious company called Abdul Enterprises, began in 1978 as a stolen-art and securities sting, then turned toward political corruption: cash, usually $50,000, offered for private immigration bills, casino-licensing help, and other official favors.\n Seven members of Congress were convicted by juries: Senator Harrison Williams of New Jersey and Representatives…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797771580891-6314d6abac9938.jpg",
+   "url": "https://open.spotify.com/episode/1ubIdsxjUiWSlKYz8zEEnu",
+   "spotify_url": "https://open.spotify.com/episode/1ubIdsxjUiWSlKYz8zEEnu",
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131817270/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F9dc1d9b9-f4c0-d3ba-b8f4-b2041d9d568c.m4a",
+   "number": null
+  },
+  {
+   "id": "hollywoodinsider:11bc9441 0f42 421b 9210 b93e82eb44fc",
+   "show": "hollywoodinsider",
+   "kind": "episode",
+   "title": "Dunesday: The Weekend Exhibition Bet Everything | Sunday, December 20, 2026",
+   "date": "2026-12-20T12:09:50Z",
+   "duration": 1958,
+   "description": "The Sunday Long Form: one story, told deep. Dunesday, the weekend Avengers: Doomsday and Dune: Part Three opened head-to-head, is told from the exhibitors' side: how AMC, Regal and IMAX braced for a weekend their own executives predicted would carry more than a tenth of the year's ticket sales, the 24-hour showtimes and stockpiled concessions, the $100 million presale record and the quarter-million Stubs members who bought both films, and what the record $75 million preview night and Dune's franchise-best opening mean for the business of movie theatres.\n • Theaters Brace for Dunesday Box Office Chaos (The Hollywood Reporter) —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1797768552400-1889cb706d9b28.jpg",
+   "url": "https://open.spotify.com/episode/1XqXsK9bbz0dIkZIhlNEDi",
+   "spotify_url": "https://open.spotify.com/episode/1XqXsK9bbz0dIkZIhlNEDi",
+   "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131815247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F4f8d6fcf-50d7-a2a7-2f04-a36434af1654.m4a",
+   "number": null
+  },
+  {
+   "id": "nyread:55ee833b fbc0 4ea3 9936 7353b8a32ae0",
+   "show": "nyread",
+   "kind": "episode",
+   "title": "Sunday, December 20, 2026",
+   "date": "2026-12-20T11:37:59Z",
+   "duration": 1381,
+   "description": "Governor Hochul vetoes the statewide surveillance-pricing ban and the city's own ban survives, she also vetoes balcony solar over FDNY fire concerns, a federal draft says the Penn Station rebuild would take seven years and close two tracks at a time, Sunset Park spends the weekend around the Fourth Avenue sinkhole, staff at St. John's Episcopal call for the CEO to go after the doctor is fired, Hochul vetoes the subway conductor bill for a second year, and City Hall plans a protected bike lane ring around Central Park.\n Timestamps:\n (00:13) Welcome\n (01:05) Hochul vetoes the statewide surveillance-pricing ban; the city's ban survives\n (04:47) Balcony solar vetoed over FDNY fire concerns\n…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797766642059-67b777b3dba518.jpg",
+   "url": "https://open.spotify.com/episode/6Q7Lmv8eBSipP37bpebAo7",
+   "spotify_url": "https://open.spotify.com/episode/6Q7Lmv8eBSipP37bpebAo7",
+   "audio": "https://anchor.fm/s/119608a14/podcast/play/131813904/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F39f76a2f-7f79-b913-2cfe-2bec5fb3e653.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:a7eb9ab1 c78b 4cdc b752 7a274069735a",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Sunday, December 20, 2026",
+   "date": "2026-12-20T11:08:39Z",
+   "duration": 708,
+   "description": "The Senate worked through the night to close the congressional year, passing a college-sports overhaul, a health-care extension and a temporary renewal of the FISA Section 702 surveillance authority, and confirming a block of 103 of President Trump's nominees — while the annual defence bill went unpassed for the first time in 65 years, stalled over Democratic demands to cut off offensive funding for the Iran war. Plus: the incoming Foreign Relations chairman plans an inquiry into how the US went to war; House Democrats set out a first-100-hours agenda; a Rubio determination opens the way to removal proceedings against more than 4,400 Somali refugees; Vice President Vance is booed at…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797764865747-91979b455f8a8.jpg",
+   "url": "https://open.spotify.com/episode/4NAMUrHCuWc67wjfap7NhF",
+   "spotify_url": "https://open.spotify.com/episode/4NAMUrHCuWc67wjfap7NhF",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/131812693/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F9795f051-141b-bc5f-92b7-429f216ca715.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:88681b99 2f7c 4814 8c56 2ea5c725e689",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 19 — COINTELPRO: Expose, Disrupt, Misdirect, Discredit, Neutralize",
+   "date": "2026-12-20T08:57:12Z",
+   "duration": 3472,
+   "description": "From 1956 to 1971, the FBI ran COINTELPRO, a secret Counterintelligence Program authorized inside the Bureau under Director J. Edgar Hoover. Its own memoranda stated the purpose: to \"expose, disrupt, misdirect, discredit, or otherwise neutralize\" American political organizations. The targets spanned four presidencies and the whole political spectrum: the Communist Party, the Socialist Workers Party, the Ku Klux Klan, the civil-rights movement, Black liberation groups including the Black Panther Party, Puerto Rican independence groups, and the antiwar New Left. The Church Committee later counted more than 2,000 approved actions: forged and anonymous letters, informants, false informant…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797757002389-3d10a9ca85e0f8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--19--COINTELPRO-Expose--Disrupt--Misdirect--Discredit--Neutralize-e3ukv13",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131807715/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fdfbf9408-9eaf-d6d6-e479-e21456ea27e2.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:beb84be9 6ed7 4c66 b996 fd4e7d7be178",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 18 — Bridgegate: Time for Some Traffic Problems in Fort Lee",
+   "date": "2026-12-20T08:22:03Z",
+   "duration": 2242,
+   "description": "On August 13, 2013, Bridget Kelly, deputy chief of staff to New Jersey Governor Chris Christie, emailed Port Authority official David Wildstein eight words: \"Time for some traffic problems in Fort Lee.\" Wildstein replied: \"Got it.\" Twenty-seven days later, on September 9, 2013 — the first day of school — two of Fort Lee's three local access lanes to the George Washington Bridge were closed without warning. For four days the town was gridlocked: school buses stationary, ambulances delayed, Mayor Mark Sokolich's calls unreturned under what the insiders' own messages called \"radio silence.\" The public explanation was a traffic study. No study was ever produced. Prosecutors later alleged the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797754885335-f3b68c640333a8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--18--Bridgegate-Time-for-Some-Traffic-Problems-in-Fort-Lee-e3uktvj",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131806643/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F2db1560e-3030-1b52-8e71-7b3f21f1342f.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:e2d0e2ad 7f10 4e89 bba1 a1a8a670eff9",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 17 — The Tuskegee Syphilis Study: Told \"Bad Blood,\" Denied the Cure",
+   "date": "2026-12-20T08:07:31Z",
+   "duration": 3744,
+   "description": "From 1932 to 1972, the U.S. Public Health Service, working with the Tuskegee Institute, studied untreated syphilis in 600 Black men in Macon County, Alabama — 399 who already had the disease and 201 controls who did not. The men were not deliberately infected, and they were never told their diagnosis or the study's purpose. They were told they were being treated for \"bad blood,\" given free exams, meals, and burial insurance, and not offered penicillin after it became the standard treatment in the 1940s. Informed consent was not collected.\n Nobody was ever criminally charged over this study. Peter Buxtun objected internally from 1966; a CDC panel voted in 1969 to continue. Jean Heller's…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797754008879-1113813817c198.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--17--The-Tuskegee-Syphilis-Study-Told-Bad-Blood--Denied-the-Cure-e3ukti7",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131806215/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fcec6b292-8563-67fe-0140-280185de057b.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:2c486072 9a94 49bd ac19 b09a0011e901",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 16 — Iran-Contra: The Arms Money Was Sent to Another War",
+   "date": "2026-12-20T07:28:21Z",
+   "duration": 1130,
+   "description": "One memorandum joined two secret policies. In April 1986, Lt. Col. Oliver North wrote that $12 million from selling weapons to Iran would be used to buy supplies for the Nicaraguan Contras — a war Congress had voted to stop funding. The arms sales to Iran were authorized by a presidential finding that directed Congress not be told. The diversion of the proceeds, through private companies and Swiss accounts, was run from the National Security Council staff. When a Lebanese magazine exposed the Iran channel in November 1986, documents were shredded, chronologies were withheld or misstated, and the diversion was found by the government's own lawyers in the government's own files.\n The record's…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797751672113-df8e372deb736.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--16--Iran-Contra-The-Arms-Money-Was-Sent-to-Another-War-e3uksfq",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131805114/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Feaf7cec0-713b-5995-7fbf-df61124ad4a3.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:c2b69cc1 b51e 4b1b 836e f3a5cf714b65",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 15 — Biden: The Denials Were the Record",
+   "date": "2026-12-20T07:08:16Z",
+   "duration": 1199,
+   "description": "On February 8, 2024, President Joe Biden stood in the Diplomatic Reception Room and said, \"My memory is fine.\" Hours earlier, Special Counsel Robert K. Hur had declined to prosecute him in the classified-documents matter while describing him, in writing, as \"a sympathetic, well-meaning, elderly man with a poor memory.\" For more than a year, the White House had answered every question about the president's fitness the same way: he was sharp, the questions were partisan, and the clips were cheap fakes. Then, on June 27, 2024, Biden debated Donald Trump live on CNN, in a format no aide could script, shorten, or call back. Twenty-four days later, he ended his campaign.\n This episode follows the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797750463355-a76144ccffcca8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--15--Biden-The-Denials-Were-the-Record-e3ukrpf",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131804399/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fc8b1dc13-f012-3d5f-eed2-92302968c0f5.m4a",
+   "number": null
+  },
+  {
+   "id": "blitz:847be984 e307 4a64 9bf1 ef92a7b32fa2",
+   "show": "blitz",
+   "kind": "episode",
+   "title": "Allen's Four Touchdowns Outlast Williams's 397: Bills Beat the Bears 34-28 in the Snow | Saturday, December 19, 2026",
+   "date": "2026-12-20T06:39:08Z",
+   "duration": 1398,
+   "description": "Buffalo 34, Chicago 28 in the snow: Josh Allen threw four touchdown passes (17 of 28, 296 yards) to outlast Caleb Williams's 397 passing yards in the loss, DJ Moore scored twice against his former team, and Allen passed Jim Kelly for the franchise completions record. Seattle 25, Philadelphia 17: Sam Darnold threw two touchdowns, Jason Myers made all four field goals, and Nick Emmanwori's interception with 14 seconds left sealed it and ended the Eagles' season.\n Scores: Buffalo 34, Chicago 28 / Seattle 25, Philadelphia 17\n Timestamps:\n(00:13) The Slate: Two Saturday Finals, Playoff Picture Upended\n(05:53) Buffalo: Allen's Franchise Record and the DJ Moore Factor\n(14:00) Seattle 25,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1797748691597-3a19d43f1340d.jpg",
+   "url": "https://open.spotify.com/episode/3QMdm5pBA1KOseaqd7LkCt",
+   "spotify_url": "https://open.spotify.com/episode/3QMdm5pBA1KOseaqd7LkCt",
+   "audio": "https://anchor.fm/s/1196c5024/podcast/play/131803316/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F22d9c287-dcda-4ac0-4d13-e3208678c98b.m4a",
+   "number": null
+  },
+  {
+   "id": "gamecocksdaily:7967ffdf d873 4095 903b d82e4d6881c2",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "Edwards Leads the Rematch Win in Vegas, Men Sweep the Day in Baltimore: South Carolina Is 14-0 | Saturday, December 19, 2026",
+   "date": "2026-12-20T06:16:31Z",
+   "duration": 773,
+   "description": "No. 1 South Carolina 80, UCLA 65 in Las Vegas: the Gamecocks win the rematch of last season's national championship game at the Players Era Showcase, run the perfect start to 14-0, and close with a 14-3 fourth-quarter run after UCLA had cut it to two in the third.\n Inside: the second quarter where Joyce Edwards and Jerzy Robinson matched UCLA by themselves / the Ashlyn Watkins adjustment that swung the third quarter / Edwards (22), Tessa Johnson (15, nine in the fourth) and Robinson (14) / what a grind-it-out ranked win proves that a blowout cannot / the men's 75-66 win at Maryland behind Marcus Johnson's career-high 28 / the look ahead to Notre Dame tomorrow night in Las Vegas.\n Unofficial…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797747354298-03380598254f38.jpg",
+   "url": "https://open.spotify.com/episode/6f9zZmxwnvgfFWju6LXaAy",
+   "spotify_url": "https://open.spotify.com/episode/6f9zZmxwnvgfFWju6LXaAy",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/131802662/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F5e8b8560-a573-a0bc-3209-546de1b62ce8.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:2ace5cfe 1fe9 4ba7 90b4 ff07a131d44d",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 14 — West: The $9.86 Million Insurance Fight Ended With No Findings",
+   "date": "2026-12-20T04:20:49Z",
+   "duration": 2404,
+   "description": "On November 19, 2016, Kanye West played three songs in Sacramento, spoke at length from the stage, and ended the show. Two days later, on November 21, Live Nation cancelled the remaining dates on the Saint Pablo Tour in one sentence and gave no reason. That same day, West was taken to Ronald Reagan UCLA Medical Center from the area of his trainer Harley Pasternak's home, as reported at the time, and he was released after nine days, as reported on November 30, 2016. West was never charged with or convicted of anything in this matter.\n This episode follows the documented record in the show's standing order: the scandal in chronological order; the cover-up mechanics — who could act, who did…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797740406712-5974bcf0eda118.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--14--West-The-9-86-Million-Insurance-Fight-Ended-With-No-Findings-e3ukmt1",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131799393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fe5a19fd5-647b-a9ed-2f56-021c88c72120.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:576b583f b943 4745 a30f 6bc605f5a79d",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 13 — The Hunter Biden Laptop: The FBI Had Authenticated It Ten Months Before the Story Broke",
+   "date": "2026-12-20T04:11:02Z",
+   "duration": 3076,
+   "description": "On October 14, 2020, the New York Post published a story reporting on emails from a laptop said to have been left at a Delaware repair shop by Hunter Biden. In the days that followed, Twitter blocked sharing of the story's link and locked the Post's account, and Facebook reduced the story's distribution pending fact-check review. On October 19, 2020, fifty-one former intelligence officials signed a public letter expressing suspicion that the story had the classic earmarks of a Russian information operation. The suppression and the letter both landed in the final twenty days before the election on November 3, 2020.\n The record, stated in order, begins earlier. The FBI had taken possession of…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797739841969-2e27bbc1d36188.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--13--The-Hunter-Biden-Laptop-The-FBI-Had-Authenticated-It-Ten-Months-Before-the-Story-Broke-e3ukmk7",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131799111/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fa4844038-6da3-fb12-4c33-8ee2d3ee8795.m4a",
    "number": null
   },
   {
@@ -1080,8 +1248,8 @@
    "duration": 855,
    "description": "Avengers: Doomsday took a record $75 million in Thursday previews and $318.4 million worldwide by Friday morning, with Dune: Part Three holding its ground — Dunesday is no longer a forecast. Plus: theaters running around the clock, Warner Bros. Discovery's board rejects Paramount again and sticks with Netflix, Skydance expands its Xbox deal with a Halo movie and a Warcraft series, pgLang walks away from the Parker and Stone film, and the economics under the record: a $400-500 million production budget needs legs, not just an opening.\n • Doomsday breaks the preview record, and Dunesday is no longer a forecast — https://www.darkhorizons.com/avengers-dune-box-office-estimates-are-in/\n • The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1797692939549-eeb56e11688c58.jpg",
-   "url": "https://open.spotify.com/episode/5XTuf1GCnCoFcQbBxJKa6b",
-   "spotify_url": "https://open.spotify.com/episode/5XTuf1GCnCoFcQbBxJKa6b",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2048/episodes/Avengers-Doomsday-Breaks-the-Preview-Record-With-75-Million-as-Dune-Holds-Its-Ground--Saturday--December-19--2026-e3ujnoe",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131767502/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F6834ee81-dadc-0560-d7f7-ff5a3ebddf0a.m4a",
    "number": null
   },
@@ -1108,8 +1276,8 @@
    "duration": 785,
    "description": "Anthropic says its next Opus model will block pretraining research and that it has delayed its own training run, OpenAI launches GPT-Live-1.2 with live video, Google ships Gemini Helium at forty percent fewer output tokens, Meta's Muse models arrive in Microsoft Foundry, Mercor confirms a security incident with lab projects paused, SonicWall warns of a 9.8 gateway flaw, and bitcoin's ETF outflow streak ends with $12.6 million in as ether jumps eleven percent.\n • Anthropic will block pretraining research in its next Opus model and has delayed its own training run — https://testedintelligence.com/anthropic-blocks-pretraining-research-next-opus/\n • OpenAI launches GPT-Live-1.2, a voice model…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797690995845-4284795e54642.jpg",
-   "url": "https://open.spotify.com/episode/7sAutO9sjNhIebSCMJonIk",
-   "spotify_url": "https://open.spotify.com/episode/7sAutO9sjNhIebSCMJonIk",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Saturday--December-19--2026-e3ujmbi",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/131766066/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fc6c50c85-1b6a-c764-6c23-6f4d3dd0dd7b.m4a",
    "number": null
   },
@@ -1122,8 +1290,8 @@
    "duration": 1444,
    "description": "At least 200 commercial vessels have now been attacked in and around the Strait of Hormuz since the war began, with at least 27 seafarers killed. Plus: the Security Council adopts the phased UNIFIL withdrawal from Lebanon, Japan issues a megaquake advisory, Ukraine hits the Kerch Bridge again, the EU opens its final negotiating clusters with Ukraine and Moldova, fifteen migrants die off Lampedusa, Peru's landslide toll rises, France braces for protests, and France's telecom operators agree to buy SFR.\n • Hormuz shipping attacks pass 200 vessels as the US adds sanctions and Iran says no serious talks are under way — https://calverchronicle.co.uk/e/2026-12-19-morning?tab=middle-east\n •…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797690248164-526ed14d295368.jpg",
-   "url": "https://open.spotify.com/episode/43A8avPdu1kUYvieYdnZoi",
-   "spotify_url": "https://open.spotify.com/episode/43A8avPdu1kUYvieYdnZoi",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Hormuz-Ship-Attacks-Pass-200-Vessels--Saturday--December-19--2026-e3ujlnm",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/131765430/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fd2a10ada-3693-9ddd-4b8f-55a86f168a0f.m4a",
    "number": null
   },
@@ -1136,8 +1304,8 @@
    "duration": 1357,
    "description": "Wall Street goes into the weekend on a three-day winning streak: Friday's close repaired the week (S&P 500 +1.46% to 7,301.33, Nasdaq +1.92%, Dow +1.23%) and absorbed a record ~$8.3 trillion options expiry without a volatility event. Anthropic closed above $2 trillion ahead of its Nasdaq-100 entry, Micron and Nike fell on priced-in results, the consumer split three ways, Japan hiked to a 31-year high, and the closing auction was the biggest trade of the year.\n • Friday's close: a third straight gain, and the week repaired — https://firstfeednews.com/2026/12/18/market-closing-bell-dec-18-2026/\n • Anthropic closes above two trillion dollars —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797689246553-61ad85297fc728.jpg",
-   "url": "https://open.spotify.com/episode/1Xx6gaHcIVdPKLbgpg4Qnn",
-   "spotify_url": "https://open.spotify.com/episode/1Xx6gaHcIVdPKLbgpg4Qnn",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Saturday--December-19--2026-e3ujkt8",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/131764584/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4669feab-77b5-a20c-92f0-c11ad8c5fe66.m4a",
    "number": null
   },
@@ -1150,8 +1318,8 @@
    "duration": 1018,
    "description": "A parent is arrested by federal agents outside Santee Education Complex in South LA, Mayor Raman signs a coordinated street-cleanup directive, a radar outage stops LAX-bound flights, a Huntington Park councilwoman is sworn in under felony charges, FEMA opens $1 billion for LA28 security, a tourist is beaten in West Hollywood, and the Lakers and Clippers have opposite Friday nights — plus a coyote crosses the wildlife bridge.\n Plus the expanded what's-on segment: Stevie Wonder and Gracie Abrams in Inglewood tonight, the Holiday Sing-Along, Nochebuena, the Griffith Star Party, Las Posadas, and the week ahead — the County Holiday Celebration, Rams-Cowboys, The Lion King, and Lakers on…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797688228784-287d3aa7a14188.jpg",
-   "url": "https://open.spotify.com/episode/7lBGrTWhDywxnpjClaOVFf",
-   "spotify_url": "https://open.spotify.com/episode/7lBGrTWhDywxnpjClaOVFf",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Saturday--December-19--2026-e3ujk1v",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/131763711/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F4c12417a-41b5-f750-c8c0-397df3f0fb94.m4a",
    "number": null
   },
@@ -1164,8 +1332,8 @@
    "duration": 1297,
    "description": "Eight years after the last one, Congress has passed a farm bill, the Senate voting eighty-eight to nine to send the first full five-year settlement of farm and food policy since 2018 to President Trump's desk. Plus: the president tells South Korea to pay more or the troops leave; the defence bill's rescue turns skinny; a judge vacates the Guantanamo detention policy; the Ethics Committee refers a sitting member to the Justice Department; Wall Street posts a third straight big day while Micron slides; Anthropic crosses two trillion dollars; and the Christmas storms begin arriving.\n In today's brief:\n • The Farm Bill Is Done, Eighty-Eight to Nine —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797687096976-d3e82c79c998e8.jpg",
-   "url": "https://open.spotify.com/episode/2cKjkRv1a7egQJNbz3wjAz",
-   "spotify_url": "https://open.spotify.com/episode/2cKjkRv1a7egQJNbz3wjAz",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Saturday--December-19--2026-e3ujj7c",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/131762860/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F28d7e1b1-b05a-7f1b-78f8-e923083181d0.m4a",
    "number": null
   },
@@ -1178,8 +1346,8 @@
    "duration": 1183,
    "description": "Senator Chris Coons, who takes the Senate Foreign Relations Committee gavel on January 3, says one of his first acts will be a hard look at how President Trump took the United States to war with Iran — an origins hearing backed by the power of the purse. Plus: Trump insists from Mar-a-Lago that he has never been more popular a day after the veto override, and warns South Korea that U.S. troops could leave over trade; the Senate passes the farm bill 88–9 and confirms three more district judges; a skinny NDAA gains ground as the 65-year streak hangs in the balance; and a federal judge rules the administration has no legal authority to hold immigration detainees at Guantanamo Bay.\n 0:13 Coons:…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797683772833-9b5caa029d656.jpg",
-   "url": "https://open.spotify.com/episode/2fV1NOUrAKQJKkxy9YorXm",
-   "spotify_url": "https://open.spotify.com/episode/2fV1NOUrAKQJKkxy9YorXm",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Saturday--December-19--2026-e3ujgso",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/131760472/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2Fbdb497ad-6935-4ccb-70dc-c3f833b37dd9.m4a",
    "number": null
   },
@@ -1444,8 +1612,8 @@
    "duration": 1004,
    "description": "The Council votes 41-8 to license Amazon's last-mile delivery network, a first in the nation. Brooklyn buries Jacky Liang this morning as a judge sends the 15-year-old in his case home, Luigi Mangione is sentenced in federal court at 11, the Council passes Legionnaires' and senior-housing bills, Hochul signs Kyra's Law, the Hunts Point rebuild dies, free 2-K expands to 12,000 seats, and the jails' own manager says Rikers is 2,500 officers short.\n Timestamps:\n (00:13) Welcome\n (00:19) The Council licenses Amazon's delivery network, 41-8\n (04:59) Today Brooklyn buries Jacky Liang; the 15-year-old is sent home\n (06:54) Luigi Mangione is sentenced in federal court at 11 a.m.\n (08:28) Council…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797593549992-f61ad9539959d8.jpg",
-   "url": "https://open.spotify.com/episode/3s0lMA7sENrax3WX7mS8gx",
-   "spotify_url": "https://open.spotify.com/episode/3s0lMA7sENrax3WX7mS8gx",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Friday--December-18--2026-e3uh3lf",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/131681391/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-18%2F950f4f4c-0b47-db4c-b0b4-8312bde66a52.m4a",
    "number": null
   },
@@ -5880,7 +6048,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7286,20 +7454,6 @@
    "number": null
   },
   {
-   "id": "morningread:5ba70750 3894 4eb4 bdfc f208f25d2ae9",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Thursday, November 19, 2026",
-   "date": "2026-11-19T10:55:16Z",
-   "duration": 780,
-   "description": "The presidents of the United States, China and Russia sit down together for the first time in Shenzhen. Plus: the intelligence chief warns Iranian threats have substantially increased; a military deal with Venezuela ten months after the Maduro raid; Anthropic prices at 83 dollars in the largest IPO on record; Nvidia's beat fades while Palo Alto delivers; the Fed minutes point to more hikes; pending home sales hit a record low; the new Congress takes shape; and Grand Theft Auto VI ends a thirteen-year wait.\n Timestamps:\n 0:00 — Opening\n 0:59 — Shenzhen: The First Trilateral\n 2:42 — The Threat Hearing: Iranian Threats Substantially Increased\n 4:06 — Hegseth in Caracas: A Military Deal With…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795085664414-df28643ed51cf.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Thursday--November-19--2026-e3slum9",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/129742985/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F29dda322-0e80-c305-0ad0-597c769d364c.m4a",
-   "number": null
-  },
-  {
    "id": "fastbreak:a73ff4ee 216a 4604 b653 89c06975f801",
    "show": "fastbreak",
    "kind": "episode",
@@ -7377,7 +7531,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -9495,20 +9649,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/128484888/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2Fa6170044-e504-1fa6-268e-d83625fa6771.m4a",
    "number": "2"
-  },
-  {
-   "id": "gamecocksdaily:3f7fcec0 5a36 432c bb04 d61366053d29",
-   "show": "gamecocksdaily",
-   "kind": "episode",
-   "title": "Sellers Saved the Season, Now Norman Decides It: Gamecocks at 4-3 | Friday, October 30, 2026",
-   "date": "2026-10-31T02:24:16Z",
-   "duration": 910,
-   "description": "South Carolina is 4-3 and rolling: back-to-back ranked wins over Florida and Tennessee after an 0-3 SEC start, LaNorris Sellers playing the best football of his career, and the Kendal Briles offense humming at 36 a game. Tomorrow it all gets tested in Norman, where Shane Beamer used to coach. Plus the No. 1 women's basketball team opens in Paris on Monday.\n Unofficial and independent; not affiliated with the University of South Carolina or the SEC.\n Part of the Curious & Creative network. Back tomorrow.",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1793413386586-9c3f3682c10f1.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Sellers-Saved-the-Season--Now-Norman-Decides-It-Gamecocks-at-4-3--Friday--October-30--2026-e3rf38g",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1196d625c/podcast/play/128469712/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F616eeabb-00d7-54b7-ebc3-1ca3a29d19e7.m4a",
-   "number": "1"
   },
   {
    "id": "blitz:e93c5375 1f60 46a7 a151 423de4f51d6b",
@@ -12456,7 +12596,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -14545,7 +14685,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 55,
+   "episodes": 56,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -14554,7 +14694,7 @@
    "spotify_name": "The LA Daily",
    "full_catalog": true,
    "episodes": 53,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
@@ -14562,7 +14702,7 @@
    "spotify_name": "The Global Read",
    "full_catalog": true,
    "episodes": 51,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "marketread": {
    "ok": true,
@@ -14570,14 +14710,14 @@
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
    "episodes": 48,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "nyread": {
    "ok": true,
    "feed": "https://anchor.fm/s/119608a14/podcast/rss",
    "spotify_name": "The New York Read",
    "full_catalog": true,
-   "episodes": 26,
+   "episodes": 27,
    "spotify_matches": 1
   },
   "columbiaread": {
@@ -14594,7 +14734,7 @@
    "spotify_name": "The Tech Read",
    "full_catalog": true,
    "episodes": 47,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "optionsdesk": {
    "ok": false,
@@ -14617,7 +14757,7 @@
    "feed": "https://anchor.fm/s/1195dc2c0/podcast/rss",
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
-   "episodes": 19,
+   "episodes": 20,
    "spotify_matches": 1
   },
   "tvinsider": {
@@ -14641,8 +14781,8 @@
    "feed": "https://anchor.fm/s/1196c5024/podcast/rss",
    "spotify_name": "The Blitz",
    "full_catalog": true,
-   "episodes": 24,
-   "spotify_matches": 0
+   "episodes": 25,
+   "spotify_matches": 1
   },
   "waiverwire": {
    "ok": true,
@@ -14673,8 +14813,8 @@
    "feed": "https://anchor.fm/s/119609a7c/podcast/rss",
    "spotify_name": "College Football Daily",
    "full_catalog": true,
-   "episodes": 26,
-   "spotify_matches": 1
+   "episodes": 25,
+   "spotify_matches": 0
   },
   "cbbdaily": {
    "ok": true,
@@ -14689,8 +14829,8 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 30,
-   "spotify_matches": 0
+   "episodes": 31,
+   "spotify_matches": 1
   },
   "gamecockshoops": {
    "ok": false,
@@ -14706,7 +14846,7 @@
    "spotify_name": "The Political Read",
    "full_catalog": true,
    "episodes": 43,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cutandsew": {
    "ok": true,
@@ -14721,8 +14861,8 @@
    "feed": "https://anchor.fm/s/119aba9b8/podcast/rss",
    "spotify_name": "The Cover-Up",
    "full_catalog": true,
-   "episodes": 15,
-   "spotify_matches": 0
+   "episodes": 23,
+   "spotify_matches": 1
   },
   "coldopen": {
    "ok": true,
