@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T02:23:33Z",
+ "generated_at": "2026-12-21T09:19:40Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-19T02:02:46Z",
-   "count": 323
+   "latest": "2026-12-21T03:11:58Z",
+   "count": 337
   },
   {
    "key": "approachable",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -789,8 +789,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-   "latest": "2026-12-20T16:21:29Z",
-   "count": 32
+   "latest": "2026-12-21T03:21:59Z",
+   "count": 33
   },
   {
    "key": "gamecockshoops",
@@ -974,6 +974,132 @@
  ],
  "episodes": [
   {
+   "id": "gamecocksdaily:b4a831af b7a9 4562 9cf4 225b4cfd73f1",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "Makeer's Career-High 23 Buries Notre Dame, Bowl Week Arrives Next: South Carolina Is 15-0 | Sunday, December 20, 2026",
+   "date": "2026-12-21T03:21:59Z",
+   "duration": 1260,
+   "description": "No. 1 South Carolina 114, Notre Dame 81 in Las Vegas: a wire-to-wire, 33-point rout of a top-five team on the second night of a back-to-back. Agot Makeer scored a career-high 23, the Gamecocks hit 14 three-pointers and outrebounded Notre Dame 47-22, and the perfect start runs to 15-0.\n Inside: what decided it (the 37-point second quarter, eight threes in the period, and a 60-37 halftime lead) / Makeer's second career high in four days, Tessa Johnson's 20, Joyce Edwards' 19 and Chloe Kitts' 16-minute double-double / Hannah Hidalgo's 28 and why the shape of her night tells the story / what a perfect Players Era weekend means for the season / Look Forward: Gardner-Webb on Dec. 28, the men's…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797823293901-896965654ddeb.jpg",
+   "url": "https://open.spotify.com/episode/3NlEeYxZXjlqaVWI82wIXL",
+   "spotify_url": "https://open.spotify.com/episode/3NlEeYxZXjlqaVWI82wIXL",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/131864924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F7ba7647a-898f-0d16-63f5-27f63f375f48.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:9a310fb7 ec22 44ac a219 70d4e6b46790",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#339 America's Landscapes: How the Desert Changes Three Times on One Interstate Drive",
+   "date": "2026-12-21T03:11:58Z",
+   "duration": 3352,
+   "description": "Drive Interstate 10 west to east and the desert refuses to stay the same. It changes three times in about 900 miles: first the Mojave, fed mainly by winter rain; then the Sonoran, the only North American desert with two rainy seasons; then the high Chihuahuan, fed mostly by one summer monsoon and pruned by winter freezes. The saguaros that thrive west of Las Cruces are gone east of it, not because the land stopped being desert, but because the contract changed.\n From that drive, the episode sweeps the whole country: Pacific Northwest temperate rainforest and California redwoods and chaparral, the cold Great Basin, the snowpack Rockies, the Great Plains and the Midwest tallgrass that built…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797822660825-5cb72a7c188998.jpg",
+   "url": "https://open.spotify.com/episode/56pv04Xa51Rni2eWUpWybn",
+   "spotify_url": "https://open.spotify.com/episode/56pv04Xa51Rni2eWUpWybn",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131864227/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F7f563ff4-1323-744d-4159-fea975fc8cfb.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:ea88e2a7 bb12 4072 807b f316bb4cda20",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#336 The Super-Producers: How Three Men Who Created Nothing Came to Run Three Entertainment Empires",
+   "date": "2026-12-21T03:04:59Z",
+   "duration": 2487,
+   "description": "Three of the biggest properties in entertainment are run by men who did not create them. Kevin Feige created none of Marvel's characters. Jeff Probst did not invent Survivor. Andy Cohen did not create The Real Housewives. For two decades, one man's taste has decided what each franchise is. This episode asks how that happened, why the industry allows it, and what each institution owns the day its man walks away.\n Feige's story starts with memory. A producer's assistant who knew the comics cold was made an associate producer on X-Men in 2000, and in 2005 Marvel bet the film rights to its own characters as collateral on a $525 million loan to make its own movies. Named president of production…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797822211490-13790be8c745f.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/336-The-Super-Producers-How-Three-Men-Who-Created-Nothing-Came-to-Run-Three-Entertainment-Empires-e3umlpb",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131863787/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F6af440b6-bf66-3e67-48a2-bac16627ebd9.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:e48ebc9c b919 43e3 8ae5 248953ef428d",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#335 Phoenix: How a Thousand-Year-Old Canal System Grew Into America's Fifth-Largest City",
+   "date": "2026-12-21T02:51:52Z",
+   "duration": 4958,
+   "description": "The busiest water system in Phoenix was surveyed a thousand years ago, by engineers with wooden digging sticks, and the city never replaced it — it re-dug it. Long stretches of the canals that water America's fifth-largest city still follow the lines of the largest prehistoric irrigation network in North America. So how did a canal system older than most European cathedrals end up running a metropolis of five million people in a desert that gets eight inches of rain?\n The people archaeologists call the Hohokam — the ancestors, Huhugam, of today's Akimel O'odham and Tohono O'odham nations — dug those canals, and their descendants never left: two tribal nations sit inside the metro's map, and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797821413037-8524bd7fa07b68.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/335-Phoenix-How-a-Thousand-Year-Old-Canal-System-Grew-Into-Americas-Fifth-Largest-City-e3umkr0",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131862816/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F3f509e8c-f53d-7971-8ee3-ffde8a83ced7.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:32f9d154 1233 4b0d 8003 474bc415d637",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#334 Oases: How Water Hides at the Top of a Desert Mountain",
+   "date": "2026-12-21T01:06:45Z",
+   "duration": 4616,
+   "description": "A boy climbs a thumb-shaped desert mountain in Holes expecting rock and thirst — and finds water to drink and a field of wild onions growing at the top. How does water end up at the top of a mountain in the middle of a desert?\n It turns out the mountain can keep its own water. Rain a lone peak wrings from the sky sinks, hits a hidden seal of clay or rock near the summit, and pools there, leaking out as a spring — while nearby, natural tanks ground into bare bedrock hold rainwater high in the stone for months. God's Thumb obeys real geology. It just deals itself the wettest version of it.\n From that one mountain, this episode travels the world's oases, and finds that no two of them live on…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797815116233-c85ee1a7c757a.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/334-Oases-How-Water-Hides-at-the-Top-of-a-Desert-Mountain-e3umel5",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131856485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F2020f1d9-a20d-d298-b15d-fc2e2254dd2e.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:1b9fddd3 dcaa 4ee9 8d9c 4c18f857e0e5",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#333 Native Nations: How the Same Land Produced Foot-Deep Corn, Riders Who Checked Three Empires and Unfarmed Towns",
+   "date": "2026-12-21T00:44:47Z",
+   "duration": 5630,
+   "description": "In the same desert, one people bred corn harvested green in about 60 days because the monsoon window was too short for a normal harvest, while their Hopi neighbors planted blue corn a foot deep to reach winter moisture banked in sand. Same sun, same scarcity, opposite engineering. Why did neighboring peoples keep giving different answers to the same land?\n The Southwest is the control experiment. Hopi farmers dry-farmed the mesas with wash, floodwater, terrace, and dune fields, on clan land held by women. The Diné built a dispersed sheep pastoralism instead, and turned churro wool into weaving that carried wealth across the region. The N'dee peoples sorted themselves by mountain and canyon…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797813810543-68a459ecfc1a9.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/333-Native-Nations-How-the-Same-Land-Produced-Foot-Deep-Corn--Riders-Who-Checked-Three-Empires-and-Unfarmed-Towns-e3umded",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131855245/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fcf42f431-4c9f-7f80-266e-e5eaf6f1eb52.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:78458b6a f482 49ff ab29 f6fd6f096f21",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#332 Holes: How Disney Turned a Kids' Prison Camp Into a Beloved Classic",
+   "date": "2026-12-21T00:13:34Z",
+   "duration": 2157,
+   "description": "A Disney family film sent its hero to a prison camp, made him dig a five-foot hole every day under a Texas sun, and told children the digging was building his character. Why did that premise feel like wholesome entertainment in 2003, and what had America already been taught to believe about boys like him for it to pass as a lesson?\n Holes, directed by Andrew Davis and released on April 18, 2003, adapts Louis Sachar's 1998 novel, which won the 1998 National Book Award for Young People's Literature and the 1999 Newbery Medal. Sachar wrote the screenplay himself, and the film keeps his nested structure intact: Stanley Yelnats IV, wrongfully convicted of theft, is sent to Camp Green Lake, where…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797811922398-7ad9b1c10fb7b.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/332-Holes-How-Disney-Turned-a-Kids-Prison-Camp-Into-a-Beloved-Classic-e3umbf7",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131853223/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F4eb0569c-aafa-4e29-3059-a13e0c15dfb7.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:51a83c2e 8ea5 4b19 9310 3cf02a5109a3",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#331 Wind Turbines: How Danish Schoolteachers Beat NASA to the Modern Turbine",
+   "date": "2026-12-21T00:02:18Z",
+   "duration": 3277,
+   "description": "A turbine rated at three megawatts rarely makes three megawatts. Over a year it delivers roughly a third of the energy its badge promises at full tilt, and that is not a lie and not a failure. It is the clue to a stranger story: who actually figured out how to catch the wind, why the obvious way kept failing, and why the machines that worked came out of Danish classrooms and farm workshops instead of NASA's wind tunnels.\n The windmill was never one invention. Persian mills ground grain behind a slotted wall, Dutch mills drained a country into existence, and American farm windmills watered the West by storing their work as water in a tank. Electricity broke that patience, because a grid…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797811251614-069f89fc69dbc.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/331-Wind-Turbines-How-Danish-Schoolteachers-Beat-NASA-to-the-Modern-Turbine-e3umb1o",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131852792/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F6009df9f-a08b-f3d7-6e15-49c9eac18e00.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:2f49712e 3319 420c 8c60 ace70dd10ee8",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#330 The American Road Trip: How It Became America's Only Vacation and Then Lost Its Monopoly",
+   "date": "2026-12-20T23:49:13Z",
+   "duration": 2667,
+   "description": "In 1919, a young Dwight D. Eisenhower crossed America at about six miles an hour. His Army convoy needed 62 days to get from Washington to San Francisco, sinking in mud and crawling through Utah dust he called 'one succession of dust, ruts, pits and holes.' Thirty-seven years later, recovering in a hospital bed, President Eisenhower signed the law that built the interstate system. This episode asks how a country that could barely be driven across became a country built around the family road trip — and how that trip lost its monopoly on the American vacation without ever disappearing.\n It begins before there were good roads to take. In 1903, Dr. Horatio Nelson Jackson crossed the country on…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797810520134-4cb17f62f16cf8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/330-The-American-Road-Trip-How-It-Became-Americas-Only-Vacation-and-Then-Lost-Its-Monopoly-e3umab6",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131852070/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F41d297e3-72e5-9fee-4091-1209eeafd391.m4a",
+   "number": null
+  },
+  {
    "id": "coltsdaily:3a10498b a918 4bb1 84dc 29915f68e3a9",
    "show": "coltsdaily",
    "kind": "episode",
@@ -985,6 +1111,48 @@
    "url": "https://open.spotify.com/episode/4qlWQi3YzjisWzpZSdqE2a",
    "spotify_url": "https://open.spotify.com/episode/4qlWQi3YzjisWzpZSdqE2a",
    "audio": "https://anchor.fm/s/119609694/podcast/play/131843497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fac8c2690-ca0b-0c08-1a11-ec2a34a1fa59.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:3742eabc f58d 4e3d bbb9 a8b1d89f54b8",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#329 The Darién Gap: Why a 30,000-Kilometer Highway Stops for 106 Kilometers of Jungle",
+   "date": "2026-12-20T18:09:47Z",
+   "duration": 2963,
+   "description": "A highway runs about 30,000 kilometers from Alaska to the southern tip of Argentina, and it breaks exactly once. At Yaviza, Panama, the pavement ends. About 106 kilometers away at Turbo, Colombia, it starts again. Between them there is no road at all, not even a primitive one. Why was that one stretch never built?\n What fills the break is two kinds of difficult country meeting at a border: the flat Atrato marsh in Colombia, at least 80 kilometers wide, and mountainous rainforest in Panama rising to 1,845 metres at Cerro Tacarcuna, in an ecoregion that gets 4,000 to 9,000 millimeters of rain a year. It is also home to Emberá-Wounaan and Guna peoples, and to Darién and Los Katíos national…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797790107541-f9f1828d171978.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/329-The-Darin-Gap-Why-a-30-000-Kilometer-Highway-Stops-for-106-Kilometers-of-Jungle-e3ulndm",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131832694/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F7cd8a242-c678-52be-d556-93b8c449efce.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:be0469c6 83b2 4c08 9de1 129b44b2a282",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#328 Doctor Doom: How the Armored King Who Believes Only He Can Save the World Once Actually Did",
+   "date": "2026-12-20T18:01:13Z",
+   "duration": 2218,
+   "description": "He is the villain who believes only he can save the world — and in the comics, a god once examined that belief, found it completely sincere, and let him pass. How does a man become so certain that his tyranny is humanity's only future?\n Victor von Doom first appeared in The Fantastic Four #5 in 1962, created by Stan Lee and Jack Kirby, arriving in armor with almost no biography at all. His origin came two years later: a Romani boy in the fictional nation of Latveria who lost both parents to its ruling regime, taught himself science and his dead mother Cynthia's sorcery, and won his way to State University in America. There he met fellow student Reed Richards, ignored Reed's warning that his…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797789622260-0104bb2359fa28.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/328-Doctor-Doom-How-the-Armored-King-Who-Believes-Only-He-Can-Save-the-World-Once-Actually-Did-e3ulmmv",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131831967/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F4e0bfb96-e1de-59e4-01cb-f1cf19d4f7e1.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:2cc9597c 6887 4735 b1a0 25a205ff4cbc",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#327 American Bikers: How a Posed Photograph Invented the Outlaw America Feared",
+   "date": "2026-12-20T17:52:29Z",
+   "duration": 5049,
+   "description": "A man sits on a parked motorcycle in Hollister, California, in July 1947, a beer in each hand, bottles around the wheels. The man standing in the photograph later said the shot was posed. Life magazine ran it anyway, under the headline \"He and Friends Terrorize Town,\" and America met the biker as a picture before it ever met one as a neighbor. How did one arranged photograph invent a people, and what have riders done inside that picture ever since?\n The picture became a story, the story became a costume, and the costume became a culture. Frank Rooney turned the Hollister coverage into fiction, Marlon Brando turned the fiction into the silhouette in The Wild One, and Hunter S. Thompson lived…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797789075440-c8f46e471c2868.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/327-American-Bikers-How-a-Posed-Photograph-Invented-the-Outlaw-America-Feared-e3ulm6h",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131831441/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fd437822c-6626-bc4f-8208-4818c284bf0f.m4a",
    "number": null
   },
   {
@@ -1002,6 +1170,48 @@
    "number": null
   },
   {
+   "id": "polymath:051cfd5c 734f 40cb a170 4c2c0aae80c3",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#338 The I-10 Corners: How Seven Desert Towns Became the Crossing Points of a Continent",
+   "date": "2026-12-20T17:40:37Z",
+   "duration": 3681,
+   "description": "Interstate 10 runs about 2,460 miles from Santa Monica to Jacksonville, and its most important stops are towns almost nobody is driving to. Benson. Willcox. Deming. Las Cruces. El Paso. Sierra Blanca. Van Horn. Why does the continent keep stopping in the same seven desert towns?\n Because every one of them is a corner: a river ford, a well that held, a place where two railroads met or a highway forks. Benson was the railhead for Tombstone's mines. Deming sold \"99.99% pure\" well water while its wells quietly fell. Sierra Blanca exists because two railroad empires compromised there in 1881, and it now has 315 residents. Van Horn was a garrison at a waterhole on the mail road. None of these…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788185612-d0fabe10408518.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/338-The-I-10-Corners-How-Seven-Desert-Towns-Became-the-Crossing-Points-of-a-Continent-e3ull8h",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131830481/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F43bf5d24-e709-2f8c-b7c5-0fb8ff019102.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:51568528 d914 43e5 8b01 0cd9446020e0",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#326 Howard Hughes: How One Mind Treated Every Industry as Editable",
+   "date": "2026-12-20T17:38:37Z",
+   "duration": 2922,
+   "description": "What happens when one mind decides a movie studio, an airline, the speed of flight itself, and an entire city's casinos are all the same kind of problem — editable?\n That is the company Howard Hughes keeps. On Jimmy Kimmel Live! in October 2013, Ye named his heroes — Steve Jobs, Walt Disney, Howard Hughes, Michelangelo, Da Vinci — and Hughes is the name that recurs in that lineage across a decade, in the ambition register and, years later, in the register of disappearance. Hughes is also the one who actually lived it: a drill-bit fortune that made him his own patron, then Hell's Angels, the world speed records, the 1938 flight around the world in three days, nineteen hours, and seventeen…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788230501-4235ac2282fe58.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/326-Howard-Hughes-How-One-Mind-Treated-Every-Industry-as-Editable-e3ulle0",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131830656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F0cab600c-37bb-762b-9cc9-d0681010167b.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:4b487d96 0bb4 4f24 b653 5fc839de0596",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#337 Truck Stop Culture: How a Legal Duty to Rest Built a Small Town That Never Closes",
+   "date": "2026-12-20T16:26:11Z",
+   "duration": 2531,
+   "description": "At three in the morning, on a stretch of Interstate with no town in sight, one building is still lit, staffed, and open, and its lot is full of people asleep in their workplaces. Federal law tells a truck driver exactly when he must stop: at most 11 hours of driving inside a 14-hour window, then 10 consecutive hours off. The law never built him anywhere to do it. So who did, and what did they build?\n The answer starts with three families. Jim Haslam bought a single gas station in Gate City, Virginia in 1958 and built Pilot. O. Jay Call built his first station in Ontario, Oregon in 1965, incorporated Flying J in 1968, and bet that a clean, friendly stop would win the road. Tom and Judy Love…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797783933810-696feac9d62988.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/337-Truck-Stop-Culture-How-a-Legal-Duty-to-Rest-Built-a-Small-Town-That-Never-Closes-e3uli9a",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131827434/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Ff683253d-30eb-1cdb-01ba-eaea7a4273e3.m4a",
+   "number": null
+  },
+  {
    "id": "gamecocksdaily:3eec4642 9f28 40b9 9bdb 19b830dfa744",
    "show": "gamecocksdaily",
    "kind": "episode",
@@ -1010,8 +1220,8 @@
    "duration": 647,
    "description": "No. 1 South Carolina is 14-0 after beating UCLA in Las Vegas, and tonight the Gamecocks turn around on short rest to face No. 7 Notre Dame and the nation's leading scorer, Hannah Hidalgo: the harder second night of the Players Era weekend.\n Inside: the full Notre Dame prep (tonight, 7:30 p.m. ET, ESPN, Las Vegas) and what a back-to-back win would prove / football bowl week: the Birmingham Bowl vs. East Carolina on Dec. 29, the opt-out list, and LaNorris Sellers playing and returning for 2027 / the men at 10-2 after Maryland, closing non-conference play at home / Around Carolina: the Dec. 28 Gardner-Webb tuneup and SEC play on New Year's Eve / Look Forward: ten days that answer every open…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797783653040-bb29078b8d6ab.jpg",
-   "url": "https://open.spotify.com/episode/6cOVoBo8WOaMMejkYvRgQo",
-   "spotify_url": "https://open.spotify.com/episode/6cOVoBo8WOaMMejkYvRgQo",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Perfect-Meets-Hidalgo-Tonight-in-Vegas-South-Carolina-Is-14-0--Bowl-Week-Arrives--Sunday--December-20--2026-e3uli4g",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/131827280/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F3faf4027-b3d6-d238-673e-9c5c702a207a.m4a",
    "number": null
   },
@@ -1500,8 +1710,8 @@
    "duration": 636,
    "description": "The Boston Celtics beat the Utah Jazz 144-129 at TD Garden on Friday night, burying a season-high 28 three-pointers, one shy of the NBA record, on 28-of-57 shooting from deep. Jayson Tatum scored 35 points with 11 assists and six rebounds in just 30 minutes and sat the entire fourth quarter. Paul George returned from knee stiffness with 23 points and a plus-34, Payton Pritchard came back with 16 points and six assists, and Boston piled up 35 assists against seven turnovers. Brice Sensabaugh led Utah with 20 points. The one concern: Neemias Queta left in the third quarter with a right knee contusion. Boston is 20-8, best in the East, winners of eight straight.\n Inside: the 13-0 first-quarter…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797656663744-d64824dfba398.jpg",
-   "url": "https://open.spotify.com/episode/7x1Xaw9paI08MS3oOu19Fp",
-   "spotify_url": "https://open.spotify.com/episode/7x1Xaw9paI08MS3oOu19Fp",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Jazz-144-129-Tatums-35-and-28-Threes-Bury-Utah--Boston-Is-20-8--Friday--December-18--2026-e3uit6g",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/131740304/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-19%2F16dce1fc-2260-6c93-cb39-eec01f811cd5.m4a",
    "number": null
   },
@@ -7601,7 +7811,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -9438,20 +9648,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms200/episodes/General-Hospital-Wins-Its-Sixth-Straight-Daytime-Emmy-and-Genie-Francis-Gets-a-Lifetime-Honor--Sunday--November-1--2026-e3rhms5",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dae0c/podcast/play/128555333/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2Fbe16e55c-27fa-5ff9-8e22-21193a0deb93.m4a",
-   "number": null
-  },
-  {
-   "id": "gamecocksdaily:e18b9936 b790 4201 9a49 75a777ea5499",
-   "show": "gamecocksdaily",
-   "kind": "episode",
-   "title": "Sellers Torches Oklahoma for Five Touchdowns: South Carolina Is 5-3 | Saturday, October 31, 2026",
-   "date": "2026-11-01T11:20:18Z",
-   "duration": 650,
-   "description": "South Carolina 42, Oklahoma 25 in Norman: a third straight win, LaNorris Sellers accounting for 397 total yards and five touchdowns, a defense that allowed 118 yards through three quarters, and a 5-3 team now one win from a bowl.\n In this response edition: the full game story and scoring spine, the Sellers performance in context, the defense's night against a top-15 unit, the Matt Fuller injury news, and the look-ahead to Texas A&M at Williams-Brice next Saturday.\n Unofficial and independent; not affiliated with the University of South Carolina or the SEC.\n Part of the Curious & Creative network. Back with the next edition.",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1793531877014-86150e9cbb34e.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Sellers-Torches-Oklahoma-for-Five-Touchdowns-South-Carolina-Is-5-3--Saturday--October-31--2026-e3rhlpe",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1196d625c/podcast/play/128554222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2F1148fb3d-5efc-72db-4676-9ae634ff2bf8.m4a",
    "number": null
   },
   {
@@ -14650,8 +14846,8 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 323,
-   "spotify_matches": 0
+   "episodes": 337,
+   "spotify_matches": 1
   },
   "approachable": {
    "ok": true,
@@ -14840,7 +15036,7 @@
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
    "episodes": 26,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "coltsdaily": {
    "ok": true,
@@ -14871,7 +15067,7 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 32,
+   "episodes": 33,
    "spotify_matches": 1
   },
   "gamecockshoops": {
