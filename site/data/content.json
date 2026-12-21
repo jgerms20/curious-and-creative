@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T22:37:17Z",
+ "generated_at": "2026-12-21T02:23:33Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-20T18:09:47Z",
-   "count": 329
+   "latest": "2026-12-19T02:02:46Z",
+   "count": 323
   },
   {
    "key": "approachable",
@@ -420,8 +420,8 @@
    "complete": true,
    "art": "assets/art/nyread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
-   "latest": "2026-12-18T11:33:01Z",
-   "count": 26
+   "latest": "2026-12-20T11:37:59Z",
+   "count": 27
   },
   {
    "key": "columbiaread",
@@ -709,8 +709,8 @@
    "complete": true,
    "art": "assets/art/coltsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-   "latest": "2026-12-17T17:12:29Z",
-   "count": 22
+   "latest": "2026-12-20T21:30:43Z",
+   "count": 23
   },
   {
    "key": "cfbdaily",
@@ -789,8 +789,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-   "latest": "2026-12-20T06:16:31Z",
-   "count": 31
+   "latest": "2026-12-20T16:21:29Z",
+   "count": 32
   },
   {
    "key": "gamecockshoops",
@@ -974,45 +974,17 @@
  ],
  "episodes": [
   {
-   "id": "polymath:3742eabc f58d 4e3d bbb9 a8b1d89f54b8",
-   "show": "polymath",
+   "id": "coltsdaily:3a10498b a918 4bb1 84dc 29915f68e3a9",
+   "show": "coltsdaily",
    "kind": "episode",
-   "title": "#329 The Darién Gap: Why a 30,000-Kilometer Highway Stops for 106 Kilometers of Jungle",
-   "date": "2026-12-20T18:09:47Z",
-   "duration": 2963,
-   "description": "A highway runs about 30,000 kilometers from Alaska to the southern tip of Argentina, and it breaks exactly once. At Yaviza, Panama, the pavement ends. About 106 kilometers away at Turbo, Colombia, it starts again. Between them there is no road at all, not even a primitive one. Why was that one stretch never built?\n What fills the break is two kinds of difficult country meeting at a border: the flat Atrato marsh in Colombia, at least 80 kilometers wide, and mountainous rainforest in Panama rising to 1,845 metres at Cerro Tacarcuna, in an ecoregion that gets 4,000 to 9,000 millimeters of rain a year. It is also home to Emberá-Wounaan and Guna peoples, and to Darién and Los Katíos national…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797790107541-f9f1828d171978.jpg",
-   "url": "https://open.spotify.com/episode/515EI7VygEjBgyAMYzXZKR",
-   "spotify_url": "https://open.spotify.com/episode/515EI7VygEjBgyAMYzXZKR",
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131832694/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F7cd8a242-c678-52be-d556-93b8c449efce.m4a",
-   "number": null
-  },
-  {
-   "id": "polymath:be0469c6 83b2 4c08 9de1 129b44b2a282",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#328 Doctor Doom: How the Armored King Who Believes Only He Can Save the World Once Actually Did",
-   "date": "2026-12-20T18:01:13Z",
-   "duration": 2218,
-   "description": "He is the villain who believes only he can save the world — and in the comics, a god once examined that belief, found it completely sincere, and let him pass. How does a man become so certain that his tyranny is humanity's only future?\n Victor von Doom first appeared in The Fantastic Four #5 in 1962, created by Stan Lee and Jack Kirby, arriving in armor with almost no biography at all. His origin came two years later: a Romani boy in the fictional nation of Latveria who lost both parents to its ruling regime, taught himself science and his dead mother Cynthia's sorcery, and won his way to State University in America. There he met fellow student Reed Richards, ignored Reed's warning that his…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797789622260-0104bb2359fa28.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/328-Doctor-Doom-How-the-Armored-King-Who-Believes-Only-He-Can-Save-the-World-Once-Actually-Did-e3ulmmv",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131831967/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F4e0bfb96-e1de-59e4-01cb-f1cf19d4f7e1.m4a",
-   "number": null
-  },
-  {
-   "id": "polymath:2cc9597c 6887 4735 b1a0 25a205ff4cbc",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#327 American Bikers: How a Posed Photograph Invented the Outlaw America Feared",
-   "date": "2026-12-20T17:52:29Z",
-   "duration": 5049,
-   "description": "A man sits on a parked motorcycle in Hollister, California, in July 1947, a beer in each hand, bottles around the wheels. The man standing in the photograph later said the shot was posed. Life magazine ran it anyway, under the headline \"He and Friends Terrorize Town,\" and America met the biker as a picture before it ever met one as a neighbor. How did one arranged photograph invent a people, and what have riders done inside that picture ever since?\n The picture became a story, the story became a costume, and the costume became a culture. Frank Rooney turned the Hollister coverage into fiction, Marlon Brando turned the fiction into the silhouette in The Wild One, and Hunter S. Thompson lived…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797789075440-c8f46e471c2868.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/327-American-Bikers-How-a-Posed-Photograph-Invented-the-Outlaw-America-Feared-e3ulm6h",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131831441/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fd437822c-6626-bc4f-8208-4818c284bf0f.m4a",
+   "title": "20-0 Down, Ball at the 10, Still a Loss: Tennessee Sweeps Indianapolis, Indianapolis Is 4-10 | Sunday, December 20, 2026",
+   "date": "2026-12-20T21:30:43Z",
+   "duration": 707,
+   "description": "The Indianapolis Colts fell behind 20-0 in Nashville, clawed back to 20-14, and drove to the Tennessee 10-yard line in the final minute before the comeback died on downs, as the Tennessee Titans completed the season sweep with a 20-14 win. Cam Ward threw for 249 yards and two first-half touchdowns, Tony Pollard ran 25 times for 143 yards, Anthony Richardson finished 18 of 32 for 145 yards with a rushing touchdown, and Jonathan Taylor was held to 16 rushing yards on 11 carries.\n Segments: the recap in depth, how the 20-0 hole was dug and why the comeback died at the 10; Ward's first half, Pollard's day, and Richardson's two games in one; the injuries to Walley, Allen, and Stewart and what…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797802192149-896f69c00fd9a.jpg",
+   "url": "https://open.spotify.com/episode/4qlWQi3YzjisWzpZSdqE2a",
+   "spotify_url": "https://open.spotify.com/episode/4qlWQi3YzjisWzpZSdqE2a",
+   "audio": "https://anchor.fm/s/119609694/podcast/play/131843497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fac8c2690-ca0b-0c08-1a11-ec2a34a1fa59.m4a",
    "number": null
   },
   {
@@ -1030,45 +1002,17 @@
    "number": null
   },
   {
-   "id": "polymath:051cfd5c 734f 40cb a170 4c2c0aae80c3",
-   "show": "polymath",
+   "id": "gamecocksdaily:3eec4642 9f28 40b9 9bdb 19b830dfa744",
+   "show": "gamecocksdaily",
    "kind": "episode",
-   "title": "#338 The I-10 Corners: How Seven Desert Towns Became the Crossing Points of a Continent",
-   "date": "2026-12-20T17:40:37Z",
-   "duration": 3681,
-   "description": "Interstate 10 runs about 2,460 miles from Santa Monica to Jacksonville, and its most important stops are towns almost nobody is driving to. Benson. Willcox. Deming. Las Cruces. El Paso. Sierra Blanca. Van Horn. Why does the continent keep stopping in the same seven desert towns?\n Because every one of them is a corner: a river ford, a well that held, a place where two railroads met or a highway forks. Benson was the railhead for Tombstone's mines. Deming sold \"99.99% pure\" well water while its wells quietly fell. Sierra Blanca exists because two railroad empires compromised there in 1881, and it now has 315 residents. Van Horn was a garrison at a waterhole on the mail road. None of these…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788185612-d0fabe10408518.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/338-The-I-10-Corners-How-Seven-Desert-Towns-Became-the-Crossing-Points-of-a-Continent-e3ull8h",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131830481/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F43bf5d24-e709-2f8c-b7c5-0fb8ff019102.m4a",
-   "number": null
-  },
-  {
-   "id": "polymath:51568528 d914 43e5 8b01 0cd9446020e0",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#326 Howard Hughes: How One Mind Treated Every Industry as Editable",
-   "date": "2026-12-20T17:38:37Z",
-   "duration": 2922,
-   "description": "What happens when one mind decides a movie studio, an airline, the speed of flight itself, and an entire city's casinos are all the same kind of problem — editable?\n That is the company Howard Hughes keeps. On Jimmy Kimmel Live! in October 2013, Ye named his heroes — Steve Jobs, Walt Disney, Howard Hughes, Michelangelo, Da Vinci — and Hughes is the name that recurs in that lineage across a decade, in the ambition register and, years later, in the register of disappearance. Hughes is also the one who actually lived it: a drill-bit fortune that made him his own patron, then Hell's Angels, the world speed records, the 1938 flight around the world in three days, nineteen hours, and seventeen…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797788230501-4235ac2282fe58.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/326-Howard-Hughes-How-One-Mind-Treated-Every-Industry-as-Editable-e3ulle0",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131830656/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F0cab600c-37bb-762b-9cc9-d0681010167b.m4a",
-   "number": null
-  },
-  {
-   "id": "polymath:4b487d96 0bb4 4f24 b653 5fc839de0596",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#337 Truck Stop Culture: How a Legal Duty to Rest Built a Small Town That Never Closes",
-   "date": "2026-12-20T16:26:11Z",
-   "duration": 2531,
-   "description": "At three in the morning, on a stretch of Interstate with no town in sight, one building is still lit, staffed, and open, and its lot is full of people asleep in their workplaces. Federal law tells a truck driver exactly when he must stop: at most 11 hours of driving inside a 14-hour window, then 10 consecutive hours off. The law never built him anywhere to do it. So who did, and what did they build?\n The answer starts with three families. Jim Haslam bought a single gas station in Gate City, Virginia in 1958 and built Pilot. O. Jay Call built his first station in Ontario, Oregon in 1965, incorporated Flying J in 1968, and bet that a clean, friendly stop would win the road. Tom and Judy Love…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797783933810-696feac9d62988.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/337-Truck-Stop-Culture-How-a-Legal-Duty-to-Rest-Built-a-Small-Town-That-Never-Closes-e3uli9a",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131827434/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Ff683253d-30eb-1cdb-01ba-eaea7a4273e3.m4a",
+   "title": "Perfect Meets Hidalgo Tonight in Vegas: South Carolina Is 14-0, Bowl Week Arrives | Sunday, December 20, 2026",
+   "date": "2026-12-20T16:21:29Z",
+   "duration": 647,
+   "description": "No. 1 South Carolina is 14-0 after beating UCLA in Las Vegas, and tonight the Gamecocks turn around on short rest to face No. 7 Notre Dame and the nation's leading scorer, Hannah Hidalgo: the harder second night of the Players Era weekend.\n Inside: the full Notre Dame prep (tonight, 7:30 p.m. ET, ESPN, Las Vegas) and what a back-to-back win would prove / football bowl week: the Birmingham Bowl vs. East Carolina on Dec. 29, the opt-out list, and LaNorris Sellers playing and returning for 2027 / the men at 10-2 after Maryland, closing non-conference play at home / Around Carolina: the Dec. 28 Gardner-Webb tuneup and SEC play on New Year's Eve / Look Forward: ten days that answer every open…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797783653040-bb29078b8d6ab.jpg",
+   "url": "https://open.spotify.com/episode/6cOVoBo8WOaMMejkYvRgQo",
+   "spotify_url": "https://open.spotify.com/episode/6cOVoBo8WOaMMejkYvRgQo",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/131827280/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F3faf4027-b3d6-d238-673e-9c5c702a207a.m4a",
    "number": null
   },
   {
@@ -1111,6 +1055,20 @@
    "url": "https://open.spotify.com/episode/1XqXsK9bbz0dIkZIhlNEDi",
    "spotify_url": "https://open.spotify.com/episode/1XqXsK9bbz0dIkZIhlNEDi",
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131815247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F4f8d6fcf-50d7-a2a7-2f04-a36434af1654.m4a",
+   "number": null
+  },
+  {
+   "id": "nyread:55ee833b fbc0 4ea3 9936 7353b8a32ae0",
+   "show": "nyread",
+   "kind": "episode",
+   "title": "Sunday, December 20, 2026",
+   "date": "2026-12-20T11:37:59Z",
+   "duration": 1381,
+   "description": "Governor Hochul vetoes the statewide surveillance-pricing ban and the city's own ban survives, she also vetoes balcony solar over FDNY fire concerns, a federal draft says the Penn Station rebuild would take seven years and close two tracks at a time, Sunset Park spends the weekend around the Fourth Avenue sinkhole, staff at St. John's Episcopal call for the CEO to go after the doctor is fired, Hochul vetoes the subway conductor bill for a second year, and City Hall plans a protected bike lane ring around Central Park.\n Timestamps:\n (00:13) Welcome\n (01:05) Hochul vetoes the statewide surveillance-pricing ban; the city's ban survives\n (04:47) Balcony solar vetoed over FDNY fire concerns\n…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797766642059-67b777b3dba518.jpg",
+   "url": "https://open.spotify.com/episode/6Q7Lmv8eBSipP37bpebAo7",
+   "spotify_url": "https://open.spotify.com/episode/6Q7Lmv8eBSipP37bpebAo7",
+   "audio": "https://anchor.fm/s/119608a14/podcast/play/131813904/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F39f76a2f-7f79-b913-2cfe-2bec5fb3e653.m4a",
    "number": null
   },
   {
@@ -2059,7 +2017,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -6230,7 +6188,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7643,7 +7601,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -9620,20 +9578,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/Baylor-Routs-UCF-in-the-Interim-Debut--and-a-Freshman-Quarterback-Takes-Over-at-the-Coliseum--Saturday--October-31--2026-e3rg0a5",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/128499461/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F81b2217d-d485-e2b5-e160-b6c9fe24ab95.m4a",
-   "number": null
-  },
-  {
-   "id": "gamecocksdaily:7032e162 f19a 4e56 88fb 0214ea3628a8",
-   "show": "gamecocksdaily",
-   "kind": "episode",
-   "title": "Sellers vs. Venables in Norman: South Carolina Is 4-3 | Saturday, October 31, 2026",
-   "date": "2026-10-31T13:57:48Z",
-   "duration": 918,
-   "description": "South Carolina is 4-3 and it is game day in Norman: back-to-back ranked wins over Florida and Tennessee, LaNorris Sellers and the SEC's best rushing attack against Brent Venables' Oklahoma defense, a final availability report with no new names, the recruiting payoff from the Tennessee win, and the No. 1 women's basketball team opening in Paris on Monday.\n Today: the full Oklahoma preview, kickoff 4:15 p.m. ET on SEC Network, with odds, weather and series history; the news block, with the final availability report, Oklahoma's best offensive game of the season, and the Nate Kamba flip; the deep segment on Sellers vs. Venables and the third-down game; and basketball, with Paris on Monday and…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1793808209229-c558f938d7421.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Sellers-vs--Venables-in-Norman-South-Carolina-Is-4-3--Saturday--October-31--2026-e3rfv3p",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1196d625c/podcast/play/128498233/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2Fac8830ca-1093-5e42-d653-bbaeb7692436.m4a",
    "number": null
   },
   {
@@ -12694,7 +12638,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -14706,8 +14650,8 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 329,
-   "spotify_matches": 1
+   "episodes": 323,
+   "spotify_matches": 0
   },
   "approachable": {
    "ok": true,
@@ -14815,8 +14759,8 @@
    "feed": "https://anchor.fm/s/119608a14/podcast/rss",
    "spotify_name": "The New York Read",
    "full_catalog": true,
-   "episodes": 26,
-   "spotify_matches": 0
+   "episodes": 27,
+   "spotify_matches": 1
   },
   "columbiaread": {
    "ok": true,
@@ -14903,8 +14847,8 @@
    "feed": "https://anchor.fm/s/119609694/podcast/rss",
    "spotify_name": "Colts Daily",
    "full_catalog": true,
-   "episodes": 22,
-   "spotify_matches": 0
+   "episodes": 23,
+   "spotify_matches": 1
   },
   "cfbdaily": {
    "ok": true,
@@ -14927,8 +14871,8 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 31,
-   "spotify_matches": 0
+   "episodes": 32,
+   "spotify_matches": 1
   },
   "gamecockshoops": {
    "ok": false,
