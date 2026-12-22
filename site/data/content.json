@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T01:41:11Z",
+ "generated_at": "2026-12-22T09:14:11Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-21T14:50:01Z",
-   "count": 343
+   "latest": "2026-12-20T16:10:00Z",
+   "count": 337
   },
   {
    "key": "approachable",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-16T13:27:00Z",
    "count": 4
   },
@@ -1028,90 +1028,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/131914423/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fd5d2233d-1515-4d9a-4976-ff34a7a22682.m4a",
    "number": null
-  },
-  {
-   "id": "polymath:53dd9820 1857 49e9 9cbd 1c2e2e23bf9e",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#345 Freudian Slips: How the Mind Tells the Truth Out Loud",
-   "date": "2026-12-21T14:50:01Z",
-   "duration": 3891,
-   "description": "In 1988, George H. W. Bush stood at a podium, summed up seven and a half years beside Ronald Reagan, and heard himself say the one word that could not be said: \"We've had some sex — uh — setbacks.\" One syllable off, live on television. Was that a confession escaping, or machinery slipping? This episode follows that half-second back to its source: Sigmund Freud's 1901 book The Psychopathology of Everyday Life, the little volume that taught the world to believe no mistake is ever just a mistake.\n Freud opens the book with his own failure: a carriage ride through Bosnia-Herzegovina, where the name of the painter Signorelli would not come and two wrong names crowded in instead — and his…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886988834-8c26ec682bd9f.jpg",
-   "url": "https://open.spotify.com/episode/1rLe6knOey4HHtEokiDyHP",
-   "spotify_url": "https://open.spotify.com/episode/1rLe6knOey4HHtEokiDyHP",
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131940422/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F3089940f-1b02-4991-7930-af5a91429d4a.m4a",
-   "number": "345"
-  },
-  {
-   "id": "polymath:cf0f5132 e292 4819 8f04 829c965d38c3",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#344 Arkansas: How One State Split Into a Booming Northwest and an Emptying Delta",
-   "date": "2026-12-21T14:40:01Z",
-   "duration": 4646,
-   "description": "Drive across Arkansas and you will see rice fields, chicken trucks, and pine forest — and you will miss the state's biggest export entirely. It is not rice, and it is not chicken. It is finished business jets, flown in unfinished from France and completed in Little Rock, in a state that also grows roughly half of America's rice. So what is Arkansas actually selling, who is moving there to build it, and who is leaving the places that built it first?\n There are at least two Arkansases, moving in opposite directions. In the northwest, Bentonville — about 62,000 people — is headquarters to Walmart, the largest company in the world by revenue for more than a decade through 2025, and roughly…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886265848-cf3ab85abe33c.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/344-Arkansas-How-One-State-Split-Into-a-Booming-Northwest-and-an-Emptying-Delta-e3uovon",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131939543/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F1bc9f820-754b-2eec-31db-521dc245a3b4.m4a",
-   "number": "344"
-  },
-  {
-   "id": "polymath:f55b4ffb 3b72 470e b171 ffc69e502a22",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#343 Dallas and Fort Worth: Why Two of America's Ten Largest Cities Never Became One",
-   "date": "2026-12-21T14:30:00Z",
-   "duration": 3592,
-   "description": "Two of the ten largest cities in America stand thirty miles apart, share an airport, a labor market, and a nickname, and have never once voted on becoming one city. Dallas, 1.33 million people, was a trader's bet on a river crossing. Fort Worth, 1.03 million people and tenth-largest in the nation by a margin of about ten thousand, was an army post the army abandoned. So how did two towns that refused to merge end up as a single economy of eight and a half million people?\n Dallas bought its railroads, with cash, bonds, and a legislative trick, and became the counting house that financed an oil boom a hundred miles away without drilling a well. Fort Worth, left for dead when its railroad…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885741268-6cffd496551d78.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/343-Dallas-and-Fort-Worth-Why-Two-of-Americas-Ten-Largest-Cities-Never-Became-One-e3uova2",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131939074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F758d75fc-796c-f722-3c1f-ec1d304eb632.m4a",
-   "number": "343"
-  },
-  {
-   "id": "polymath:82feca10 3763 494f be2c c0433d0cc4e5",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#342 Texas: How a Crack in the Ground Decided Where Two-Thirds of Texas Would Live",
-   "date": "2026-12-21T14:20:01Z",
-   "duration": 4235,
-   "description": "From an airplane at night, Texas explains itself: hours of darkness, then a hundred miles of light that does not stop. Two out of every three Texans live inside one triangle of cities, on about a tenth of the state's land, while a western third bigger than most countries stays nearly empty. This episode argues the map was drawn before anyone planned it. A fault line decided where the water rose and where the soil ran deep and black. The springs decided the towns. The towns decided the railroads. And the railroads decided where 31 million people now live.\n Along the way: the river port that never floated a boat, the panther that never slept on Main Street, the stockyards that made a…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885055409-76ccb9a9867fd.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/342-Texas-How-a-Crack-in-the-Ground-Decided-Where-Two-Thirds-of-Texas-Would-Live-e3uoujt",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131938365/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F9fc25fac-66b4-195d-5d64-6ce1ab366c68.m4a",
-   "number": "342"
-  },
-  {
-   "id": "polymath:749fd8e8 6f8c 4bdb 8e73 db6f46e21449",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#341 Masonic Lodges: How a Stonemasons' Guild Became the Most Suspected Institution in America",
-   "date": "2026-12-21T14:10:01Z",
-   "duration": 2748,
-   "description": "On almost every older street in America there is a plain brick building with a faded sign, dark windows, and an empty lot, and almost nobody walking past it can say what happens inside. Does anybody still meet in there? This episode opens that door, and finds not a conspiracy but a small, stubborn republic: dinner first, minutes and bills, a ballot box with white balls and black cubes, and men who have run the same meeting, the same way, for decades.\n The lodge descends from the stonemasons who built the cathedrals, organized itself in a London alehouse in 1717, and wrote its rulebook in 1723: a room where men divided by religion and politics agreed to sit as equals. George Washington and…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797884404970-8d8d7ef684c3d8.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/341-Masonic-Lodges-How-a-Stonemasons-Guild-Became-the-Most-Suspected-Institution-in-America-e3uotvq",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131937722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F8f249728-f6a4-75e2-839b-783db2319705.m4a",
-   "number": "341"
-  },
-  {
-   "id": "polymath:3ef8c5b5 35e1 443d 8a68 0ef6765a58ea",
-   "show": "polymath",
-   "kind": "episode",
-   "title": "#340 Catherine Pollard: Proposed as Caretaker Secretary-General After 11 Deadlocked Straw Polls",
-   "date": "2026-12-21T14:00:01Z",
-   "duration": 2552,
-   "description": "Eleven secret ballots, seven standing candidates, and not one name that could clear every veto, so the Security Council turned to someone who was never running at all.\n Catherine Pollard of Guyana is a trained accountant who joined the United Nations in 1989 and has run its management strategy, budget policy and human resources since 2019. She was not one of the seven candidates for Secretary-General. Her whole career has been the machinery underneath diplomacy: peacekeeping finance, staffing for the whole Secretariat, and the conference services that let the General Assembly meet.\n On 18 December 2026, after the 11th deadlocked straw poll, Council members resolved in principle to appoint a…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797887551111-df5d5298897ca.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/340-Catherine-Pollard-Proposed-as-Caretaker-Secretary-General-After-11-Deadlocked-Straw-Polls-e3up12m",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/131940886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Faf99a2d5-92a0-446a-faea-ba46a39965be.m4a",
-   "number": "340"
   },
   {
    "id": "cbbdaily:d06447e2 b5a4 4ed5 b961 2f1e1a85b5cd",
@@ -1500,8 +1416,8 @@
    "duration": 1958,
    "description": "The Sunday Long Form: one story, told deep. Dunesday, the weekend Avengers: Doomsday and Dune: Part Three opened head-to-head, is told from the exhibitors' side: how AMC, Regal and IMAX braced for a weekend their own executives predicted would carry more than a tenth of the year's ticket sales, the 24-hour showtimes and stockpiled concessions, the $100 million presale record and the quarter-million Stubs members who bought both films, and what the record $75 million preview night and Dune's franchise-best opening mean for the business of movie theatres.\n • Theaters Brace for Dunesday Box Office Chaos (The Hollywood Reporter) —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1797768552400-1889cb706d9b28.jpg",
-   "url": "https://open.spotify.com/episode/1XqXsK9bbz0dIkZIhlNEDi",
-   "spotify_url": "https://open.spotify.com/episode/1XqXsK9bbz0dIkZIhlNEDi",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2048/episodes/Dunesday-The-Weekend-Exhibition-Bet-Everything--Sunday--December-20--2026-e3ul6cf",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131815247/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F4f8d6fcf-50d7-a2a7-2f04-a36434af1654.m4a",
    "number": null
   },
@@ -6636,7 +6552,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7993,7 +7909,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -12988,7 +12904,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15000,8 +14916,8 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 343,
-   "spotify_matches": 1
+   "episodes": 337,
+   "spotify_matches": 0
   },
   "approachable": {
    "ok": true,
@@ -15150,7 +15066,7 @@
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
    "episodes": 20,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "tvinsider": {
    "ok": true,
