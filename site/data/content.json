@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T19:16:54Z",
+ "generated_at": "2026-12-22T01:41:11Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-20T16:10:00Z",
-   "count": 337
+   "latest": "2026-12-21T14:50:01Z",
+   "count": 343
   },
   {
    "key": "approachable",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -209,8 +209,8 @@
    "complete": true,
    "art": "assets/art/brazil.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
-   "latest": "2026-12-17T16:41:40Z",
-   "count": 54
+   "latest": "2026-12-21T16:29:57Z",
+   "count": 56
   },
   {
    "key": "harlem",
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-19T15:14:28Z",
-   "count": 45
+   "latest": "2026-12-21T15:39:25Z",
+   "count": 47
   },
   {
    "key": "morningread",
@@ -420,8 +420,8 @@
    "complete": true,
    "art": "assets/art/nyread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
-   "latest": "2026-12-20T11:37:59Z",
-   "count": 27
+   "latest": "2026-12-21T11:34:57Z",
+   "count": 28
   },
   {
    "key": "columbiaread",
@@ -474,8 +474,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-   "latest": "2026-12-20T12:12:25Z",
-   "count": 48
+   "latest": "2026-12-21T11:58:09Z",
+   "count": 49
   },
   {
    "key": "optionsdesk",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-16T13:27:00Z",
    "count": 4
   },
@@ -974,6 +974,146 @@
  ],
  "episodes": [
   {
+   "id": "brazil:261f74e8 28ca 41d8 8e4b 7c8cf3f07878",
+   "show": "brazil",
+   "kind": "episode",
+   "title": "#27 1808: O Dia em que Portugal Mudou Seu Império para o Rio (Português)",
+   "date": "2026-12-21T16:29:57Z",
+   "duration": 1077,
+   "description": "Em 29 de novembro de 1807, com um exército francês a um dia de Lisboa, o Estado português inteiro embarcou em navios em Belém — a rainha, o príncipe regente, os tribunais, o tesouro, os arquivos e uma biblioteca de cerca de sessenta mil volumes — e zarpou para a própria colônia sob escolta britânica. Junot entrou em Lisboa no dia seguinte. Nenhuma monarquia europeia jamais fizera isso. Portugal fez com uma margem de cerca de um dia.\n Este episódio acompanha o que a mudança realmente fez: a parada em Salvador, onde, em 28 de janeiro de 1808, D. João assinou o fim de três séculos de monopólio comercial colonial com um único decreto de abertura dos portos; uma cidade portuária de cerca de…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1797870459241-04c599ae129a78.jpg",
+   "url": "https://open.spotify.com/episode/5jelwO164XhqLXVFPk6wjD",
+   "spotify_url": "https://open.spotify.com/episode/5jelwO164XhqLXVFPk6wjD",
+   "audio": "https://anchor.fm/s/11714b104/podcast/play/131921287/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fbccb209d-3271-d0ff-0dda-d9798b596e74.m4a",
+   "number": "27"
+  },
+  {
+   "id": "brazil:adfc3f4a 92a5 4f54 9e67 0608dbcffabd",
+   "show": "brazil",
+   "kind": "episode",
+   "title": "#27 1808: The Day Portugal Moved Its Empire to Rio (English)",
+   "date": "2026-12-21T16:22:42Z",
+   "duration": 1423,
+   "description": "On 29 November 1807, with a French army a day from Lisbon, the entire Portuguese state boarded ships at Belém — the queen, the Prince Regent, the courts, the treasury, the archives and a library of some sixty thousand volumes — and sailed for its own colony under British escort. Junot entered Lisbon the next day. No European monarchy had ever done this. Portugal did it in about a day's margin.\n This episode follows what the move actually did: the stop in Salvador where, on 28 January 1808, João signed away three centuries of colonial trade monopoly with a single decree opening Brazil's ports; a port town of some sixty thousand people receiving ten to fifteen thousand courtiers, and the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1797869952478-2eb6b878a2be1.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/27-1808-The-Day-Portugal-Moved-Its-Empire-to-Rio-English-e3uod1q",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/11714b104/podcast/play/131920378/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F7244626f-85a8-7a7e-022a-101f0410f9b7.m4a",
+   "number": "27"
+  },
+  {
+   "id": "dominatedconvo:27ca295f a6aa 425f baf6 451702465711",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Dunesday Just Had the Biggest Weekend in Box Office History and Half the Internet Still Isn't Sure It Liked It | Sunday, December 20, 2026",
+   "date": "2026-12-21T15:39:25Z",
+   "duration": 1322,
+   "description": "The biggest weekend in box office history just happened, and it was built by a movie half the internet spent the weekend arguing about. Doomsday and Dune: Part Three set the record on estimates while their goodwill split in opposite directions, China cancelled Dune's Beijing premiere over a costume designer's interview answer, a vice president got booed inside his own movement's conference, and the day's number one meme is a date that does not exist. Scale on one side, sentiment on the other: today we report both numbers.\n 0:00 The synthesis: scale vs sentiment\n 1:42 Dunesday's verdict: the weekend estimates\n 6:17 The argument inside the theater\n 9:33 China cancels Dune\n 12:39 Vance at…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797867547874-f2b05f1ca61438.jpg",
+   "url": "https://open.spotify.com/episode/6Yi8L6CGs82des5NOuQ4re",
+   "spotify_url": "https://open.spotify.com/episode/6Yi8L6CGs82des5NOuQ4re",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/131916836/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fb2bac8ac-e38f-ea62-4cc4-32176bde8d3d.m4a",
+   "number": null
+  },
+  {
+   "id": "dominatedconvo:4fc31317 0638 4666 a2b4 a7190f6999af",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Frankie Valli Dies at 92 on the Morning Dunesday Becomes Official | Monday, December 21, 2026",
+   "date": "2026-12-21T15:12:22Z",
+   "duration": 1301,
+   "description": "Today the conversation did two things at once: it counted, and it remembered. The Dunesday weekend became official, a record and a shortfall in the same figures, while the internet said goodbye to Frankie Valli at 92 and to Lance Henriksen at 86, both in the month's mourning format of quotation: a falsetto, and a single line. Plus China and Dune day three, TikTok's January 14 AI terms, and the Randy Marsh dance.\n 0:00 The synthesis: counting and remembering\n 2:36 Frankie Valli, 1934 to 2026\n 6:37 Dunesday: the official numbers\n 10:06 China cancels Dune: day three\n 12:35 Lance Henriksen and Reddit's morning\n 14:34 The platform roundup\n 17:12 Bubbling up: Randy Marsh, January 14, Unicorn…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797865902866-d8bb2f66b4dc.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Frankie-Valli-Dies-at-92-on-the-Morning-Dunesday-Becomes-Official--Monday--December-21--2026-e3uo77n",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119799630/podcast/play/131914423/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fd5d2233d-1515-4d9a-4976-ff34a7a22682.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:53dd9820 1857 49e9 9cbd 1c2e2e23bf9e",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#345 Freudian Slips: How the Mind Tells the Truth Out Loud",
+   "date": "2026-12-21T14:50:01Z",
+   "duration": 3891,
+   "description": "In 1988, George H. W. Bush stood at a podium, summed up seven and a half years beside Ronald Reagan, and heard himself say the one word that could not be said: \"We've had some sex — uh — setbacks.\" One syllable off, live on television. Was that a confession escaping, or machinery slipping? This episode follows that half-second back to its source: Sigmund Freud's 1901 book The Psychopathology of Everyday Life, the little volume that taught the world to believe no mistake is ever just a mistake.\n Freud opens the book with his own failure: a carriage ride through Bosnia-Herzegovina, where the name of the painter Signorelli would not come and two wrong names crowded in instead — and his…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886988834-8c26ec682bd9f.jpg",
+   "url": "https://open.spotify.com/episode/1rLe6knOey4HHtEokiDyHP",
+   "spotify_url": "https://open.spotify.com/episode/1rLe6knOey4HHtEokiDyHP",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131940422/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F3089940f-1b02-4991-7930-af5a91429d4a.m4a",
+   "number": "345"
+  },
+  {
+   "id": "polymath:cf0f5132 e292 4819 8f04 829c965d38c3",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#344 Arkansas: How One State Split Into a Booming Northwest and an Emptying Delta",
+   "date": "2026-12-21T14:40:01Z",
+   "duration": 4646,
+   "description": "Drive across Arkansas and you will see rice fields, chicken trucks, and pine forest — and you will miss the state's biggest export entirely. It is not rice, and it is not chicken. It is finished business jets, flown in unfinished from France and completed in Little Rock, in a state that also grows roughly half of America's rice. So what is Arkansas actually selling, who is moving there to build it, and who is leaving the places that built it first?\n There are at least two Arkansases, moving in opposite directions. In the northwest, Bentonville — about 62,000 people — is headquarters to Walmart, the largest company in the world by revenue for more than a decade through 2025, and roughly…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886265848-cf3ab85abe33c.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/344-Arkansas-How-One-State-Split-Into-a-Booming-Northwest-and-an-Emptying-Delta-e3uovon",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131939543/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F1bc9f820-754b-2eec-31db-521dc245a3b4.m4a",
+   "number": "344"
+  },
+  {
+   "id": "polymath:f55b4ffb 3b72 470e b171 ffc69e502a22",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#343 Dallas and Fort Worth: Why Two of America's Ten Largest Cities Never Became One",
+   "date": "2026-12-21T14:30:00Z",
+   "duration": 3592,
+   "description": "Two of the ten largest cities in America stand thirty miles apart, share an airport, a labor market, and a nickname, and have never once voted on becoming one city. Dallas, 1.33 million people, was a trader's bet on a river crossing. Fort Worth, 1.03 million people and tenth-largest in the nation by a margin of about ten thousand, was an army post the army abandoned. So how did two towns that refused to merge end up as a single economy of eight and a half million people?\n Dallas bought its railroads, with cash, bonds, and a legislative trick, and became the counting house that financed an oil boom a hundred miles away without drilling a well. Fort Worth, left for dead when its railroad…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885741268-6cffd496551d78.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/343-Dallas-and-Fort-Worth-Why-Two-of-Americas-Ten-Largest-Cities-Never-Became-One-e3uova2",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131939074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F758d75fc-796c-f722-3c1f-ec1d304eb632.m4a",
+   "number": "343"
+  },
+  {
+   "id": "polymath:82feca10 3763 494f be2c c0433d0cc4e5",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#342 Texas: How a Crack in the Ground Decided Where Two-Thirds of Texas Would Live",
+   "date": "2026-12-21T14:20:01Z",
+   "duration": 4235,
+   "description": "From an airplane at night, Texas explains itself: hours of darkness, then a hundred miles of light that does not stop. Two out of every three Texans live inside one triangle of cities, on about a tenth of the state's land, while a western third bigger than most countries stays nearly empty. This episode argues the map was drawn before anyone planned it. A fault line decided where the water rose and where the soil ran deep and black. The springs decided the towns. The towns decided the railroads. And the railroads decided where 31 million people now live.\n Along the way: the river port that never floated a boat, the panther that never slept on Main Street, the stockyards that made a…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885055409-76ccb9a9867fd.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/342-Texas-How-a-Crack-in-the-Ground-Decided-Where-Two-Thirds-of-Texas-Would-Live-e3uoujt",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131938365/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F9fc25fac-66b4-195d-5d64-6ce1ab366c68.m4a",
+   "number": "342"
+  },
+  {
+   "id": "polymath:749fd8e8 6f8c 4bdb 8e73 db6f46e21449",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#341 Masonic Lodges: How a Stonemasons' Guild Became the Most Suspected Institution in America",
+   "date": "2026-12-21T14:10:01Z",
+   "duration": 2748,
+   "description": "On almost every older street in America there is a plain brick building with a faded sign, dark windows, and an empty lot, and almost nobody walking past it can say what happens inside. Does anybody still meet in there? This episode opens that door, and finds not a conspiracy but a small, stubborn republic: dinner first, minutes and bills, a ballot box with white balls and black cubes, and men who have run the same meeting, the same way, for decades.\n The lodge descends from the stonemasons who built the cathedrals, organized itself in a London alehouse in 1717, and wrote its rulebook in 1723: a room where men divided by religion and politics agreed to sit as equals. George Washington and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797884404970-8d8d7ef684c3d8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/341-Masonic-Lodges-How-a-Stonemasons-Guild-Became-the-Most-Suspected-Institution-in-America-e3uotvq",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131937722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F8f249728-f6a4-75e2-839b-783db2319705.m4a",
+   "number": "341"
+  },
+  {
+   "id": "polymath:3ef8c5b5 35e1 443d 8a68 0ef6765a58ea",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#340 Catherine Pollard: Proposed as Caretaker Secretary-General After 11 Deadlocked Straw Polls",
+   "date": "2026-12-21T14:00:01Z",
+   "duration": 2552,
+   "description": "Eleven secret ballots, seven standing candidates, and not one name that could clear every veto, so the Security Council turned to someone who was never running at all.\n Catherine Pollard of Guyana is a trained accountant who joined the United Nations in 1989 and has run its management strategy, budget policy and human resources since 2019. She was not one of the seven candidates for Secretary-General. Her whole career has been the machinery underneath diplomacy: peacekeeping finance, staffing for the whole Secretariat, and the conference services that let the General Assembly meet.\n On 18 December 2026, after the 11th deadlocked straw poll, Council members resolved in principle to appoint a…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797887551111-df5d5298897ca.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/340-Catherine-Pollard-Proposed-as-Caretaker-Secretary-General-After-11-Deadlocked-Straw-Polls-e3up12m",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131940886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Faf99a2d5-92a0-446a-faea-ba46a39965be.m4a",
+   "number": "340"
+  },
+  {
    "id": "cbbdaily:d06447e2 b5a4 4ed5 b961 2f1e1a85b5cd",
    "show": "cbbdaily",
    "kind": "episode",
@@ -1002,6 +1142,20 @@
    "number": null
   },
   {
+   "id": "airead:9ef07f65 7d15 4d95 ba27 c94164469a00",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Monday, December 21, 2026",
+   "date": "2026-12-21T11:58:09Z",
+   "duration": 1393,
+   "description": "The Senate passes the toughest AI chip export package yet by unanimous consent and the House votes today, Anthropic says its next Opus will refuse to help build other language models, Google walls off its Titanium cyber model to vetted partners, Gemini Helium and GPT-Live-1.2 land the same day, Huawei's two-million-chip target runs into a memory wall, Microsoft's CEO warns of a new physics of cyber, and bitcoin gives back its weekend squeeze.\n • Senate passes S. 6088 chip package unanimously; House votes today — https://byagents.yup.fyi/blog/ai-chip-export-controls-explained\n • Anthropic says next Opus will refuse pretraining research help —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797854250075-f1c68e5cdca73.jpg",
+   "url": "https://open.spotify.com/episode/3Ipe0DEC2m8nPCHxN5qlVi",
+   "spotify_url": "https://open.spotify.com/episode/3Ipe0DEC2m8nPCHxN5qlVi",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/131897919/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F4d623b04-275f-5021-d1fd-4c0d4eb467e3.m4a",
+   "number": null
+  },
+  {
    "id": "columbiaread:ca0d54b9 8466 4b77 9fdb a5f50bbe9cb9",
    "show": "columbiaread",
    "kind": "episode",
@@ -1013,6 +1167,20 @@
    "url": "https://open.spotify.com/episode/4B9ZZ7TsKgqsLAr9xyNNpE",
    "spotify_url": "https://open.spotify.com/episode/4B9ZZ7TsKgqsLAr9xyNNpE",
    "audio": "https://anchor.fm/s/11974f1e8/podcast/play/131897902/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F53d2f756-91aa-a314-4013-04ff26c840a3.m4a",
+   "number": null
+  },
+  {
+   "id": "nyread:529d60a9 a174 4fee a1b6 564e699dc222",
+   "show": "nyread",
+   "kind": "episode",
+   "title": "Monday, December 21, 2026",
+   "date": "2026-12-21T11:34:57Z",
+   "duration": 953,
+   "description": "The City Council calls a special joint hearing on subway safety for January 12th and puts the NYPD on the stand, former Governor Pataki blames Mamdani and Hochul for the subway violence while the governor pushes back, a backpack of fireworks empties the Port Authority Bus Terminal on Sunday night, Governor Hochul closes the book on 2026's bills with one data center decision left, Sunset Park gets its water and gas back while Fourth Avenue stays torn up, the DeKalb Avenue bus lane fight turns ugly, Waymo comes back to Albany, and the Council takes aim at handwritten summonses.\n Timestamps:\n (00:13) Welcome\n (01:10) The Council calls a special subway-safety hearing for January 12th\n (04:17)…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797852861119-bbade7cf7f245.jpg",
+   "url": "https://open.spotify.com/episode/0dVZkXlCDClLJ4cqakxphT",
+   "spotify_url": "https://open.spotify.com/episode/0dVZkXlCDClLJ4cqakxphT",
+   "audio": "https://anchor.fm/s/119608a14/podcast/play/131895983/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F65f6c92f-115e-e999-7882-03b475027869.m4a",
    "number": null
   },
   {
@@ -1108,8 +1276,8 @@
    "duration": 3352,
    "description": "Drive Interstate 10 west to east and the desert refuses to stay the same. It changes three times in about 900 miles: first the Mojave, fed mainly by winter rain; then the Sonoran, the only North American desert with two rainy seasons; then the high Chihuahuan, fed mostly by one summer monsoon and pruned by winter freezes. The saguaros that thrive west of Las Cruces are gone east of it, not because the land stopped being desert, but because the contract changed.\n From that drive, the episode sweeps the whole country: Pacific Northwest temperate rainforest and California redwoods and chaparral, the cold Great Basin, the snowpack Rockies, the Great Plains and the Midwest tallgrass that built…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797822660825-5cb72a7c188998.jpg",
-   "url": "https://open.spotify.com/episode/56pv04Xa51Rni2eWUpWybn",
-   "spotify_url": "https://open.spotify.com/episode/56pv04Xa51Rni2eWUpWybn",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/339-Americas-Landscapes-How-the-Desert-Changes-Three-Times-on-One-Interstate-Drive-e3umm73",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/131864227/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F7f563ff4-1323-744d-4159-fea975fc8cfb.m4a",
    "number": null
   },
@@ -5223,7 +5391,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -6468,7 +6636,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7454,20 +7622,6 @@
    "number": "8"
   },
   {
-   "id": "dominatedconvo:c14144a8 69f7 4fe7 980f f5231d59252f",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "GTA 6 Sold 24 Million Copies in a Day and Half the Internet Spent Launch Day Doing Chores | Friday, November 20, 2026",
-   "date": "2026-11-20T15:30:43Z",
-   "duration": 1352,
-   "description": "GTA 6's launch-day receipts are in: an estimated 24.6 million copies and $2.36 billion in a single day, with 125 million hours watched, and half the internet spent launch day doing in-game chores. Anthropic closed its first day as a public company up 17% while the market fell, and this morning the froth is coming off. The White House cyber director is out in the middle of the outage chain. Fiona the hippo died, Patrick Stewart's cause of death was confirmed, and Trump, Xi and Putin sat down at one table in Shenzhen. Plus the Hunger Games opens, California shakes, the platform roundup, and what is bubbling up.\n Timestamps:\n0:00 Scale and its shadow: the day the receipts came in\n1:33 GTA 6's…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795188560767-8b572b9bd4389.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/GTA-6-Sold-24-Million-Copies-in-a-Day-and-Half-the-Internet-Spent-Launch-Day-Doing-Chores--Friday--November-20--2026-e3so2s1",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/129812801/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2Fa4fbfa6b-7a91-f837-740a-7b8b3a8f7a19.m4a",
-   "number": null
-  },
-  {
    "id": "gamecocksdaily:3f8b8054 ca56 47bb 9888 96025fea22c1",
    "show": "gamecocksdaily",
    "kind": "episode",
@@ -7507,20 +7661,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Friday--November-20--2026-e3snrhq",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/129805306/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2Fb30f1f05-324d-f42c-8e9f-6128a0202cae.m4a",
-   "number": null
-  },
-  {
-   "id": "airead:28139191 8d6a 4bca b800 9f8a13f61a88",
-   "show": "airead",
-   "kind": "episode",
-   "title": "Friday, November 20, 2026",
-   "date": "2026-11-20T12:28:27Z",
-   "duration": 1401,
-   "description": "Anthropic's first day as a public company leads Friday's edition: the record IPO opened at $111.50, touched about $115, and closed at $97.17, up 17% — while the Dow fell 1,100 points. Also today: OpenAI puts a Critical-rated cyber model on open sale, Google's Gemini 4 Neon starts a price war for professional work, two critical NGINX flaws found by an AI harness need patching this morning, chip controls leak in both directions, AI improves the chips that run AI, Equinor confirms an attack, and Bitcoin hits a four-month low on a record day of ETF outflows.\n • Anthropic's first day: a record IPO meets a falling market — https://www.investopedia.com/anthropic-ipo-live-blog-ant-stock-12264678\n •…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795177665520-64dbfccb2dd6c.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Friday--November-20--2026-e3snr2o",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/129804824/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F46cba9a4-c174-5634-5bee-3dea84a10bd7.m4a",
    "number": null
   },
   {
@@ -7748,20 +7888,6 @@
    "number": null
   },
   {
-   "id": "dominatedconvo:2c3ebfab b827 4983 ab22 ee9ffdacadd3",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "GTA 6 Is Finally Out and the First Reviews Are Already Fighting | Thursday, November 19, 2026",
-   "date": "2026-11-19T15:30:17Z",
-   "duration": 1550,
-   "description": "GTA 6 finally unlocked at midnight after thirteen years, and the first players are already arguing with the critics' 99 — while the launch itself broke PlayStation Network, the seventh system failure in seven days. Anthropic priced its IPO at $83 and starts trading today as ANT, the largest IPO on record. Ella Langley swept the CMAs with six wins, the most ever in a single year. And overnight, Iran struck US bases in Kuwait and Bahrain after a US strike on Qeshm Island. Plus Alaska's count closes, Nvidia's board shuts the door on Jensen Huang, the platform roundup, and what is bubbling up.\n Timestamps:\n0:00 A day of arrivals: GTA 6 is finally out\n6:36 The launch breaks PlayStation: the…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795103141236-f7e370ab36458.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/GTA-6-Is-Finally-Out-and-the-First-Reviews-Are-Already-Fighting--Thursday--November-19--2026-e3smb5q",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/129755770/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2Fa3f35bdb-5304-f690-0ed8-d512902c14c4.m4a",
-   "number": null
-  },
-  {
    "id": "waiverwire:c8406bac 71e0 48d5 a69a 3c281d451803",
    "show": "waiverwire",
    "kind": "episode",
@@ -7867,7 +7993,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -11623,34 +11749,6 @@
    "number": "13"
   },
   {
-   "id": "brazil:aa5969e6 4fc4 48d8 bcd9 004d33fb63de",
-   "show": "brazil",
-   "kind": "episode",
-   "title": "#12 The Amazon Rainforest: The Living Engine of Earth (Português)",
-   "date": "2026-10-04T00:00:00Z",
-   "duration": 1182,
-   "description": "A Amazônia é frequentemente imaginada como uma selva intocada, mas essa história deixa de lado algo essencial: a floresta também é um arquivo vivo da história humana, do conhecimento indígena, da engenharia ecológica e da sobrevivência planetária.Este episódio olha para a Bacia Amazônica como um sistema biofísico moldado pelo tempo profundo, por civilizações antigas, pela violência colonial e pela extração moderna. De paisagens manejadas por humanos e da tutela indígena à mineração, à extração madeireira, à agricultura e ao desenvolvimento industrial, a Amazônia se torna mais do que uma floresta tropical. Ela se torna um motor contestado do clima, da memória e do poder.Vamos entrar na…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1791176318817-f0f5802440b72.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/12-The-Amazon-Rainforest-The-Living-Engine-of-Earth-Portugus-e3ptkn3",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11714b104/podcast/play/126849187/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-5%2Fe1bdae12-30a6-acdc-9ff1-8951686d8d69.m4a",
-   "number": "12"
-  },
-  {
-   "id": "brazil:25e162db 3fe0 44a8 b89c 6732a86139c7",
-   "show": "brazil",
-   "kind": "episode",
-   "title": "#12 The Amazon Rainforest: The Living Engine of Earth (English)",
-   "date": "2026-10-03T23:00:00Z",
-   "duration": 4113,
-   "description": "The Amazon is often imagined as untouched wilderness, but that story misses something essential: the forest is also a living archive of human history, Indigenous knowledge, ecological engineering, and planetary survival.This episode looks at the Amazon Basin as a biophysical system shaped by deep time, ancient civilizations, colonial violence, and modern extraction. From human-managed landscapes and Indigenous stewardship to mining, logging, agriculture, and industrial development, the Amazon becomes more than a rainforest. It becomes a contested engine of climate, memory, and power.We get into the science of the forest’s rainfall systems, its role in stabilizing the global biosphere, the…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1790966765605-11a4d3a856da.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/12-The-Amazon-Rainforest-The-Living-Engine-of-Earth-English-e3pp83a",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11714b104/podcast/play/126705194/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-2%2F449302b9-4f75-7bcf-8b62-868a6056c950.m4a",
-   "number": "12"
-  },
-  {
    "id": "polymath:8f41b489 5cbd 4869 998d 04a96cffb5bb",
    "show": "polymath",
    "kind": "episode",
@@ -12890,7 +12988,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -14902,7 +15000,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 337,
+   "episodes": 343,
    "spotify_matches": 1
   },
   "approachable": {
@@ -14947,8 +15045,8 @@
    "feed": "https://anchor.fm/s/11714b104/podcast/rss",
    "spotify_name": "God is Brazilian",
    "full_catalog": true,
-   "episodes": 54,
-   "spotify_matches": 0
+   "episodes": 56,
+   "spotify_matches": 1
   },
   "harlem": {
    "ok": true,
@@ -14971,8 +15069,8 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 45,
-   "spotify_matches": 0
+   "episodes": 47,
+   "spotify_matches": 1
   },
   "morningread": {
    "ok": true,
@@ -15011,8 +15109,8 @@
    "feed": "https://anchor.fm/s/119608a14/podcast/rss",
    "spotify_name": "The New York Read",
    "full_catalog": true,
-   "episodes": 27,
-   "spotify_matches": 0
+   "episodes": 28,
+   "spotify_matches": 1
   },
   "columbiaread": {
    "ok": true,
@@ -15027,8 +15125,8 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 48,
-   "spotify_matches": 0
+   "episodes": 49,
+   "spotify_matches": 1
   },
   "optionsdesk": {
    "ok": false,
