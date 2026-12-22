@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T17:01:43Z",
+ "generated_at": "2026-12-22T22:14:18Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-22T10:07:04Z",
-   "count": 344
+   "latest": "2026-12-22T20:36:56Z",
+   "count": 345
   },
   {
    "key": "approachable",
@@ -339,8 +339,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-   "latest": "2026-12-20T11:02:44Z",
-   "count": 54
+   "latest": "2026-12-22T10:42:22Z",
+   "count": 56
   },
   {
    "key": "globalread",
@@ -393,8 +393,8 @@
    "complete": true,
    "art": "assets/art/marketread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
-   "latest": "2026-12-21T11:33:35Z",
-   "count": 50
+   "latest": "2026-12-22T11:33:32Z",
+   "count": 51
   },
   {
    "key": "nyread",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-20T06:00:42Z",
-   "count": 46
+   "latest": "2026-12-22T09:33:30Z",
+   "count": 47
   },
   {
    "key": "blitz",
@@ -841,7 +841,7 @@
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
    "latest": "2026-12-22T10:44:17Z",
-   "count": 45
+   "count": 46
   },
   {
    "key": "cutandsew",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-16T13:27:00Z",
    "count": 4
   },
@@ -974,6 +974,20 @@
  ],
  "episodes": [
   {
+   "id": "polymath:fb82304c 0441 4312 a922 02f1738de674",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
+   "date": "2026-12-22T20:36:56Z",
+   "duration": 2981,
+   "description": "A costume designer told a fashion magazine that a movie emperor's fifty-pound robe was inspired by a design she saw the Dalai Lama wear — and within days the film's Beijing premiere was cancelled, the studio's China arm had apologized for a \"misunderstanding,\" and China's Foreign Ministry was calling a 91-year-old monk a separatist on the record. Jacqueline West had said nothing about Tibet, independence, or China. So why did one sentence do all that? This episode follows the robe. Who Tenzin Gyatso actually is: enthroned at four, head of state at fifteen, exiled at twenty-three, a Nobel laureate who formally renounced independence decades ago and is still called a separatist for it. The…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797971733040-3adcdc7305eb4.jpg",
+   "url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
+   "spotify_url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132016534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Faf5cd571-c227-ca0c-72b5-571912c8fbd0.m4a",
+   "number": null
+  },
+  {
    "id": "airead:35605e02 e8bc 43ca a0c4 2a229ae311c7",
    "show": "airead",
    "kind": "episode",
@@ -1002,6 +1016,20 @@
    "number": null
   },
   {
+   "id": "marketread:b5fcd3fd fbda 4c06 b7d6 1349c9687bcc",
+   "show": "marketread",
+   "kind": "episode",
+   "title": "Tuesday, December 22, 2026",
+   "date": "2026-12-22T11:33:32Z",
+   "duration": 876,
+   "description": "The four-day rally runs into Congress: the House passed broad chip export-control legislation on Monday, Nvidia fell more than four percent before the bell and Nasdaq futures dropped a full percent, the ten-year Treasury yield closed above five percent for the first time since December 9, gold slid even as Iran claimed two more tankers hit mines in the Strait of Hormuz, Anthropic faded on its first day in the Nasdaq-100, and Paychex, KB Home and consumer confidence stand between here and Wednesday's November PCE report.\n • Futures split as the chip bill threatens the rally —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797939182675-dc4ab573cf3608.jpg",
+   "url": "https://open.spotify.com/episode/0BLxILVruIhZSt7WRfLxSd",
+   "spotify_url": "https://open.spotify.com/episode/0BLxILVruIhZSt7WRfLxSd",
+   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/131983282/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F963a2070-36ec-30cb-2844-40d53e1e8ced.m4a",
+   "number": null
+  },
+  {
    "id": "politicalread:c4fdbbb5 8b63 46c5 9e08 6787e024a532",
    "show": "politicalread",
    "kind": "episode",
@@ -1016,6 +1044,20 @@
    "number": null
   },
   {
+   "id": "ladaily:dd5052ac b1de 4c4c b9ba c85087761c50",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Monday, December 21, 2026",
+   "date": "2026-12-22T10:42:22Z",
+   "duration": 1299,
+   "description": "It is Monday morning in Los Angeles, the shortest day of the year, and the Christmas-week storm is here: a wind advisory from this afternoon, snow in the mountains, and king tides at the coast. Around that headline, the mayor closed out her first week with a scorecard, a motorcyclist was killed in a collision with a Metro train downtown, seven young people were hurt in a canyon crash above Azusa, FEMA's billion for Olympic security still leaves a gap measured in billions, LAX works through its third-busiest day of the season, and the Rams ended the Cowboys' season at SoFi.\n In today's brief:\n • The Storm Arrives: Wind Advisory From This Afternoon —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797936098155-16d44b22b8b218.jpg",
+   "url": "https://open.spotify.com/episode/5ntOZ0cg3L4HwVMyRE3Exb",
+   "spotify_url": "https://open.spotify.com/episode/5ntOZ0cg3L4HwVMyRE3Exb",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/131979918/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fa5f38123-ac1c-3a41-20bf-139bf76b8c6a.m4a",
+   "number": null
+  },
+  {
    "id": "morningread:3525891b ca1c 4f96 888c 2e712b34825d",
    "show": "morningread",
    "kind": "episode",
@@ -1027,6 +1069,20 @@
    "url": "https://open.spotify.com/episode/6BZfWaYYteD2uoaJ9Nz3uW",
    "spotify_url": "https://open.spotify.com/episode/6BZfWaYYteD2uoaJ9Nz3uW",
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/131979492/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F22d54d56-8ad7-6162-e907-914a0377ea02.m4a",
+   "number": null
+  },
+  {
+   "id": "ladaily:964dc3c8 86b0 4382 95cd 43865ce134dc",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Tuesday, December 22, 2026",
+   "date": "2026-12-22T10:34:37Z",
+   "duration": 804,
+   "description": "The Christmas-week storm is in its final, windiest hours over the Grapevine — measured gusts near 60 mph, a winter storm warning until 9 a.m. and no I-5 closure reported overnight — Mayor Raman signs her first ordinance, a federal judge blocks the City Council's word ban, $72.6 million lands for 206 affordable homes downtown and in San Pedro, the Santa Ynez Reservoir is full again, USC takes a $24.6 million rankings verdict, LAPD ramps up patrols in the December burglary wave, and the Lakers win their fifth straight while the Clippers lose their eighth straight.\n Plus the expanded what's-on segment: Pershing Square's A Country Christmas skate tonight, The Lion King at the Pantages, LA…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797935626666-34bd6040bb7ff8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Tuesday--December-22--2026-e3uq6ko",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/131979352/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F87b4021a-7977-623e-601f-8bd4207b6495.m4a",
    "number": null
   },
   {
@@ -1052,10 +1108,24 @@
    "duration": 3739,
    "description": "One word was carved five feet up a gatepost: CROATOAN. No cross above it — and that missing cross, by the code the colonists agreed with their governor before he sailed, meant they had not left in distress. So why did nobody sail the thirty miles to check? In 1587 about 117 English men, women, and children — families, not soldiers — were put ashore on Roanoke Island under Governor John White, whose granddaughter Virginia Dare, born there on August 18, 1587, was the first English child born in the Americas. War with Spain kept White in England for three years. He returned on her third birthday to dismantled houses, a new palisade, his own buried chests dug up and ruined by rain — and a…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797933951965-ba64b04cd31b3.jpg",
-   "url": "https://open.spotify.com/episode/35d4R8ae5fatm7UjycZemb",
-   "spotify_url": "https://open.spotify.com/episode/35d4R8ae5fatm7UjycZemb",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/346-The-Lost-Colony-of-Roanoke-Why-the-Only-Clue-Was-a-Single-Carved-Word-e3uq597",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/131977959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F4a17f36c-3ec6-2649-3302-4e94ec49e7d3.m4a",
    "number": "346"
+  },
+  {
+   "id": "fastbreak:e80bccc9 e47a 4cd0 a546 e45460723a61",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Doncic's 39 Lifts the Lakers Past Indiana for a Fifth Straight Win, and Booker's 40 Leads Phoenix in Minnesota | Monday, December 21, 2026",
+   "date": "2026-12-22T09:33:30Z",
+   "duration": 1210,
+   "description": "San Antonio proved the most dangerous weapon in the NBA might be the system itself, winning big in Milwaukee with Victor Wembanyama watching from the bench. On the same night, Luka Doncic's 39 lifted the Lakers past Indiana 109-108 for a fifth straight win, and Devin Booker's 40 led Phoenix in Minnesota, with Norman Powell also dropping 40 in Miami's win over Chicago.\n Finals: Lakers 109, Pacers 108 · Suns 119, Timberwolves 113 · Heat 128, Bulls 122 · Spurs 118, Bucks 103 · Nuggets 126, Clippers 88 · Magic 136, Kings 103 · Cavaliers 107, Knicks 100 · Hornets 107, 76ers 96 · Nets 112, Trail Blazers 95 · Grizzlies 102, Pelicans 90\n The deep segment: how the Spurs keep winning without their…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797931992786-881d21c67dbbd.jpg",
+   "url": "https://open.spotify.com/episode/3GeWkYkmQEuyll9CXXpdAV",
+   "spotify_url": "https://open.spotify.com/episode/3GeWkYkmQEuyll9CXXpdAV",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/131976284/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fc491ba8a-824c-ffae-61df-b997774621b1.m4a",
+   "number": null
   },
   {
    "id": "blitz:9716069b c655 4d70 829b ef1a2108f4c3",
@@ -1083,6 +1153,20 @@
    "url": "https://open.spotify.com/episode/0jvvXW31Vugs7vGAfzVVyQ",
    "spotify_url": "https://open.spotify.com/episode/0jvvXW31Vugs7vGAfzVVyQ",
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131974574/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F0fdd9eb1-6131-67f2-3241-075ef6544013.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:ce018556 ad65 49c2 aa7a bb36fce4e64a",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Monday, December 21, 2026",
+   "date": "2026-12-21T20:49:00Z",
+   "duration": 1171,
+   "description": "The Senate adjourned at 4:25 on Sunday morning after the annual defense bill failed 56 to 42, ending a 65-year streak over the unresolved Iran-language fight — and out of the wreckage, senators passed a package of AI chip export controls unanimously, sending it to the House for the final day of the 119th Congress: a bill written to stop Nvidia's most advanced chips from reaching China, and to write into law the limits the administration was accused of failing to enforce.\n Timestamps\n0:13 Welcome and the scene at the Capitol\n2:08 The lead: the unanimous chip package and Schumer's \"giant stop sign\"\n9:19 Trump's Sunday victory lap, and the six senators he named\n12:00 The EEOC pick shelved: the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797972670074-56f274fb6d6e1.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Monday--December-21--2026-e3urbti",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/132017522/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fb142491d-6272-8c5c-b260-b62926f92add.m4a",
    "number": null
   },
   {
@@ -5503,7 +5587,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -6748,7 +6832,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7566,48 +7650,6 @@
    "number": null
   },
   {
-   "id": "politicalread:14b95957 4559 45b2 9b96 ec2302ef99d3",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Saturday, November 21, 2026",
-   "date": "2026-11-21T12:47:07Z",
-   "duration": 1343,
-   "description": "The party that won the midterms is writing down what it intends to do with the win. Reuters reports the incoming Democratic majorities — 56 to 44 in the Senate, 257 to 172 in the House — will unveil a first-100-days agenda in early December: war powers, Medicaid and SNAP restoration, a stock-trading ban, a minimum-wage fight. Every item runs into the same two walls: 60 votes in the Senate, and a president whose vetoes, Senator John Boozman says, will not be overridden. Plus: the December 11th shutdown knot, the president's Friday briefing and its healthcare opening, two judges confirmed with five more teed up, and the Saudi nuclear pact's Senate vote.\n Timestamps:\n 0:00 — Welcome to The…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795265189864-9c2d09910ed12.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Saturday--November-21--2026-e3spco4",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/129855684/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F51b88d9e-a4b3-54d2-43b5-8fd08c795dc9.m4a",
-   "number": null
-  },
-  {
-   "id": "marketread:de8bad12 b385 4e71 8a5b c4d040055c05",
-   "show": "marketread",
-   "kind": "episode",
-   "title": "Saturday, November 21, 2026",
-   "date": "2026-11-21T11:32:36Z",
-   "duration": 856,
-   "description": "Friday was the worst day of a brutal week: the S&P 500 fell 3.70% to 6,910.39, its seventh straight loss and a close in correction territory, the Nasdaq Composite plunged 5.28% and turned negative for 2026, Nvidia crashed 14% to a 52-week low on reports of an SEC accounting review, and the VIX touched 40 for the first time since April 2025. We walk through the chip rout, Anthropic's second day, the global selloff, the options desk's warning about systematic selling next week, and why gold fell with everything else — then the Thanksgiving-shortened week ahead, with Dell earnings Tuesday and the PCE inflation report Wednesday.\n • Friday's tape: seventh straight loss, S&P 500 and Dow in…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1795260730937-cffe4df0df0c8.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Saturday--November-21--2026-e3spav1",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/129853857/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2Ff8ec0fbd-81e3-82c7-ff3d-060a9c4c0c4a.m4a",
-   "number": null
-  },
-  {
-   "id": "ladaily:f7866fba 4a92 4b65 a0a7 a289d523d84e",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Saturday, November 21, 2026",
-   "date": "2026-11-21T11:15:35Z",
-   "duration": 1486,
-   "description": "A transition day at City Hall: the Council tables two charter proposals that would have curbed the mayor's power — one to let the Council remove department heads, one to overturn mayoral directives — and sends them back to committee after Controller Mejia's \"shady\" warning and hundreds of public comments, while approving a patch for a projected $321 million overspend. The same day, Mayor-elect Nithya Raman names her transition leadership and a 30-member \"A Committee for the City.\" Plus: a magnitude 4.4 earthquake near Commerce wakes the county at 3:25 a.m. with no damage, the Ninth Circuit stays Bill Essayli's disqualification four days before it was to take effect, the county orders…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795259669338-acfa81ca815fc.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Saturday--November-21--2026-e3spai6",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/129853446/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2Feac0c31f-68b0-533c-f4bb-447aedba1411.m4a",
-   "number": null
-  },
-  {
    "id": "globalread:5ae0917b 8e1b 4db6 a0ae 1dadd51c7cad",
    "show": "globalread",
    "kind": "episode",
@@ -7773,20 +7815,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Friday--November-20--2026-e3snpee",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/129803150/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F60b3ee83-8013-7b6d-8f18-e988dca389eb.m4a",
-   "number": null
-  },
-  {
-   "id": "ladaily:4e232f15 8a7c 41cb 8300 47733de63ee8",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Friday, November 20, 2026",
-   "date": "2026-11-20T11:00:02Z",
-   "duration": 1321,
-   "description": "The storm, after: Thursday's atmospheric river flooded Valley streets, forced helicopter swift-water rescues on the LA River and in South El Monte, and closed the Sepulveda Basin — and the burn scars held, with evacuation warnings expiring at 8 a.m. Plus: District 9's lead grows to 87 votes with only cure ballots left, the Vincent Thomas Bridge detour floods and Caltrans reroutes to PCH, Essayli gets a Mar-a-Lago assignment four days before his disqualification takes effect, Dolores Huerta's farewell fills a Bakersfield arena today, record king tides are coming for Thanksgiving week, the shorthanded Lakers host the Kings, and the LA Auto Show opens.\n Plus the expanded what's-on segment, Out…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795172368251-57365a7b3d9a3.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Friday--November-20--2026-e3snnv3",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/129801635/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F93456883-e042-f915-9c93-d30b21926de2.m4a",
    "number": null
   },
   {
@@ -8094,20 +8122,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Wednesday--November-18--2026-e3sk3b3",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/129682211/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2Fd9de8530-8bc2-971f-805b-e6193f778383.m4a",
-   "number": null
-  },
-  {
-   "id": "fastbreak:6aceabc8 23d4 4549 958d 6bf10dc86570",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Tuesday, November 17, 2026",
-   "date": "2026-11-18T07:38:56Z",
-   "duration": 1237,
-   "description": "Quentin Grimes scored a career-high 47 points with 10 three-pointers, the last forcing overtime with eight seconds left, as the Lakers came back from 18 down to beat Charlotte 118-114 in overtime for their ninth straight win — while Detroit ended San Antonio's 12-game winning streak 105-93 to hand Los Angeles sole possession of first place in the West.\n Scores: Knicks 111, Raptors 102 · Pistons 105, Spurs 93 · Timberwolves 106, Trail Blazers 105 · Jazz 132, Clippers 107 · Lakers 118, Hornets 114 (OT).\n The deep dive: First place in the West changes hands — Grimes's career night without Austin Reaves, Detroit's paint-first win in San Antonio without Jalen Duren, and a second tier led by 11-4…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1794987510359-09e7d465de78f.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Tuesday--November-17--2026-e3sjlvm",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/129668534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-18%2F9be37d1f-7994-3d30-4e48-9cdca1a0a859.m4a",
    "number": null
   },
   {
@@ -15056,7 +15070,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 344,
+   "episodes": 345,
    "spotify_matches": 1
   },
   "approachable": {
@@ -15141,8 +15155,8 @@
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 54,
-   "spotify_matches": 0
+   "episodes": 56,
+   "spotify_matches": 1
   },
   "globalread": {
    "ok": true,
@@ -15157,8 +15171,8 @@
    "feed": "https://anchor.fm/s/1195d8bac/podcast/rss",
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
-   "episodes": 50,
-   "spotify_matches": 0
+   "episodes": 51,
+   "spotify_matches": 1
   },
   "nyread": {
    "ok": true,
@@ -15221,8 +15235,8 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 46,
-   "spotify_matches": 0
+   "episodes": 47,
+   "spotify_matches": 1
   },
   "blitz": {
    "ok": true,
@@ -15293,7 +15307,7 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 45,
+   "episodes": 46,
    "spotify_matches": 1
   },
   "cutandsew": {
