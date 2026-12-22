@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T09:14:11Z",
+ "generated_at": "2026-12-22T17:01:43Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-20T16:10:00Z",
-   "count": 337
+   "latest": "2026-12-22T10:07:04Z",
+   "count": 344
   },
   {
    "key": "approachable",
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-20T11:08:39Z",
-   "count": 56
+   "latest": "2026-12-22T10:37:03Z",
+   "count": 58
   },
   {
    "key": "ladaily",
@@ -420,8 +420,8 @@
    "complete": true,
    "art": "assets/art/nyread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
-   "latest": "2026-12-21T11:34:57Z",
-   "count": 28
+   "latest": "2026-12-22T11:39:18Z",
+   "count": 29
   },
   {
    "key": "columbiaread",
@@ -474,8 +474,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-   "latest": "2026-12-21T11:58:09Z",
-   "count": 49
+   "latest": "2026-12-22T12:03:15Z",
+   "count": 50
   },
   {
    "key": "optionsdesk",
@@ -547,8 +547,8 @@
    "complete": true,
    "art": "assets/art/hollywoodinsider.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-   "latest": "2026-12-20T12:09:50Z",
-   "count": 20
+   "latest": "2026-12-22T09:00:39Z",
+   "count": 21
   },
   {
    "key": "tvinsider",
@@ -627,8 +627,8 @@
    "complete": true,
    "art": "assets/art/blitz.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
-   "latest": "2026-12-20T06:39:08Z",
-   "count": 25
+   "latest": "2026-12-22T09:19:01Z",
+   "count": 26
   },
   {
    "key": "waiverwire",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-20T11:29:33Z",
-   "count": 44
+   "latest": "2026-12-22T10:44:17Z",
+   "count": 45
   },
   {
    "key": "cutandsew",
@@ -974,6 +974,118 @@
  ],
  "episodes": [
   {
+   "id": "airead:35605e02 e8bc 43ca a0c4 2a229ae311c7",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Tuesday, December 22, 2026",
+   "date": "2026-12-22T12:03:15Z",
+   "duration": 1309,
+   "description": "Anthropic ships Claude Opus 5.6 and Sonnet 5.6 at unchanged prices with safeguards that redirect high-risk work, OpenAI gates GPT-Ada in Voyager and GPT-6.2 Cyber in Daybreak, Congress sends chip export controls to the President 331 to 0, Google signs the Pentagon lawful-purpose contract, INTELLECT-4 lands as MIT open weights, JFrog finds about 9,100 malicious agent skills, and bitcoin falls as spot bitcoin funds lose another $217 million.\n • Anthropic ships Claude Opus 5.6 and Sonnet 5.6, and says Opus crosses its own CB-2 threshold — https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\n • OpenAI puts GPT-Ada behind an invitation in the new Voyager program —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797940910156-08fc5c50c2d28.jpg",
+   "url": "https://open.spotify.com/episode/4wFT9XJK3Dk313ijFlcDkl",
+   "spotify_url": "https://open.spotify.com/episode/4wFT9XJK3Dk313ijFlcDkl",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/131984723/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F8420e054-a84c-31ac-2b39-e9e20a29af23.m4a",
+   "number": null
+  },
+  {
+   "id": "nyread:4873096d 6e3f 4872 8a52 39d9e1a89ea2",
+   "show": "nyread",
+   "kind": "episode",
+   "title": "Tuesday, December 22, 2026",
+   "date": "2026-12-22T11:39:18Z",
+   "duration": 1211,
+   "description": "The Council unveils a Proactive Planning Playbook it says can unlock more than 110,000 homes, a soaking Christmas Eve storm bears down on the holiday travel crush, the MTA trades conductors for more C, G, J, A and M trains, the DSA tells Mayor Mamdani to end the federal subway partnership, Comptroller Levine wants a bigger rainy-day fund, the Z train is slated to disappear next spring, first-time filmmakers get a $3 million fund, and your Christmas-week ride home, explained.\n Timestamps:\n (00:13) Welcome\n (01:24) The Council's Proactive Planning Playbook: 110,000 homes\n (05:08) A soaking Christmas Eve storm and the holiday travel crush\n (07:18) More trains on the C, G, J, A and M, paid for…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797939498642-4db0bcf23d2128.jpg",
+   "url": "https://open.spotify.com/episode/6ZfwN5Ja3RCk5ZvKaKspJz",
+   "spotify_url": "https://open.spotify.com/episode/6ZfwN5Ja3RCk5ZvKaKspJz",
+   "audio": "https://anchor.fm/s/119608a14/podcast/play/131983485/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F1796e711-f56e-e87b-4fc6-f5c15ff4403f.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:c4fdbbb5 8b63 46c5 9e08 6787e024a532",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Tuesday, December 22, 2026",
+   "date": "2026-12-22T10:44:17Z",
+   "duration": 1209,
+   "description": "On its final day in session, the House passed the AI chip export-controls bill 331 to 0, sending to President Trump's desk a 98-page measure no member of either chamber voted against — banning Blackwell-class chip sales to China, requiring location verification on exported advanced chips, and raising penalties — and by Tuesday morning Beijing was vowing countermeasures if he signs it.\n Timestamps\n0:13 Welcome and the day's contrast\n1:27 The lead: 331 to 0, the chip bill on Trump's desk\n6:45 Beijing answers: \"resolutely take countermeasures\"\n8:25 The defense bill fight and Trump's \"Hope Certificate\"\n11:05 Today at Mar-a-Lago: Trump meets Eisenkot at 5 p.m.\n13:27 Vance jeered at AmericaFest…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797935961672-f12ddd261ae128.jpg",
+   "url": "https://open.spotify.com/episode/5m8IzzCpzDNj0FYvEI9M1n",
+   "spotify_url": "https://open.spotify.com/episode/5m8IzzCpzDNj0FYvEI9M1n",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/131979687/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Ffa87ce70-e32d-c2ad-48ad-7ef461ed5bde.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:3525891b ca1c 4f96 888c 2e712b34825d",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Tuesday, December 22, 2026",
+   "date": "2026-12-22T10:37:03Z",
+   "duration": 1421,
+   "description": "The House sends the AI chip export controls to President Trump's desk with not a single vote against them, as the 119th Congress goes home with the defence bill undone. Plus: Israel's new prime minister meets Trump at Mar-a-Lago today with Iran on top of the agenda; the Epstein files law faces its first deadline on Christmas Eve; Wall Street makes it four straight gains with the ten-year yield back above 5 per cent; the Christmas storm turns east into the holiday rush; Dunesday's finals confirm the biggest box-office weekend in history; and the Patriots stun the Chiefs at Arrowhead with eight seconds to spare.\n In today's brief:\n • The Chip Bill Passes, 331 to Nothing —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797935730982-9a1ed63173fda8.jpg",
+   "url": "https://open.spotify.com/episode/6BZfWaYYteD2uoaJ9Nz3uW",
+   "spotify_url": "https://open.spotify.com/episode/6BZfWaYYteD2uoaJ9Nz3uW",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/131979492/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F22d54d56-8ad7-6162-e907-914a0377ea02.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:320f2ad6 979e 49ad ba11 338ae52e3f09",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Monday, December 21, 2026",
+   "date": "2026-12-22T10:14:27Z",
+   "duration": 1273,
+   "description": "The House returns today for a fast-track vote on the Senate's AI chip export controls, while the defence bill's failure is priced in troops' pay, the president says a classified election report exists, a Christmas storm grounds Seattle, markets open a short week tech-led, Dunesday's final count confirms the biggest weekend in box-office history, two NFL divisions are settled, and the College Football Playoff bracket is set.\n In today's brief:\n • The Chip Vote: Export Controls Face the House Today — https://nimda.in/ai-chip-export-bills-house-vote-december-21/\n • The Defence Bill: Troops' Pay Is the Price —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797934437282-8ddaaafdc2bed8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Monday--December-21--2026-e3uq5qp",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/131978521/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F53272716-a25c-b49f-b2a0-ce403d2f770f.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:353d5141 ee1d 4c3e b6f0 5d2be2557445",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#346 The Lost Colony of Roanoke: Why the Only Clue Was a Single Carved Word",
+   "date": "2026-12-22T10:07:04Z",
+   "duration": 3739,
+   "description": "One word was carved five feet up a gatepost: CROATOAN. No cross above it — and that missing cross, by the code the colonists agreed with their governor before he sailed, meant they had not left in distress. So why did nobody sail the thirty miles to check? In 1587 about 117 English men, women, and children — families, not soldiers — were put ashore on Roanoke Island under Governor John White, whose granddaughter Virginia Dare, born there on August 18, 1587, was the first English child born in the Americas. War with Spain kept White in England for three years. He returned on her third birthday to dismantled houses, a new palisade, his own buried chests dug up and ruined by rain — and a…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797933951965-ba64b04cd31b3.jpg",
+   "url": "https://open.spotify.com/episode/35d4R8ae5fatm7UjycZemb",
+   "spotify_url": "https://open.spotify.com/episode/35d4R8ae5fatm7UjycZemb",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131977959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F4a17f36c-3ec6-2649-3302-4e94ec49e7d3.m4a",
+   "number": "346"
+  },
+  {
+   "id": "blitz:9716069b c655 4d70 829b ef1a2108f4c3",
+   "show": "blitz",
+   "kind": "episode",
+   "title": "DeVito's Game-Winner With Eight Seconds Left: Patriots Stun the Chiefs 23-20 at Arrowhead | Monday, December 21, 2026",
+   "date": "2026-12-22T09:19:01Z",
+   "duration": 1088,
+   "description": "Tommy DeVito, starting for the injured Drake Maye and playing through a chest injury, drove New England 59 yards in the final 90 seconds and hit Hunter Henry for a 9-yard touchdown with eight seconds left, and the Patriots stunned the Chiefs 23-20 at Arrowhead to close Week 15 and take over the AFC's No. 7 seed. Plus Jahmyr Gibbs erupts in Detroit, Carolina and Jacksonville clinch their divisions, and the Christmas week slate ahead.\n Week 15 finals: Patriots 23, Chiefs 20 · Lions 27, Vikings 24 · Panthers 45, Bengals 20 · Jaguars 16, Texans 10 · Packers 28, Dolphins 7 · Giants 21, Browns 13 · Ravens 13, Steelers 13 (OT) · Saints 32, Buccaneers 20 · Titans 20, Colts 14 · Falcons 22,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1797931126731-a3816e0e6de958.jpg",
+   "url": "https://open.spotify.com/episode/4ORds0xIyTBNOtHhqaGWEk",
+   "spotify_url": "https://open.spotify.com/episode/4ORds0xIyTBNOtHhqaGWEk",
+   "audio": "https://anchor.fm/s/1196c5024/podcast/play/131975545/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F1efc6686-b372-6d82-e699-61c9f1692828.m4a",
+   "number": null
+  },
+  {
+   "id": "hollywoodinsider:7818aa5f 93e6 454e a8b1 cefc856d53e3",
+   "show": "hollywoodinsider",
+   "kind": "episode",
+   "title": "Hollywood Is $70 Million From Its First $10 Billion Year Since 2019 | Monday, December 21, 2026",
+   "date": "2026-12-22T09:00:39Z",
+   "duration": 1256,
+   "description": "The domestic box office stands at $9.93 billion through December 20, seventy million dollars from its first $10 billion year since 2019, powered as much by original films and returning young audiences as by tentpoles. Plus the Dunesday verdict (a $462.2 million record weekend with a critical split underneath it), IMAX's $88 million weekend, Paramount's first-look deal with Emma Watts, the four Christmas corridor openers, a developing question over Dune: Part Three's China release, and Richard Kelly's three-movie Donnie Darko claim.\n • Hollywood Is $70 Million From Its First $10 Billion Year Since 2019 —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1797930003281-ca1de7c5ca2378.jpg",
+   "url": "https://open.spotify.com/episode/0jvvXW31Vugs7vGAfzVVyQ",
+   "spotify_url": "https://open.spotify.com/episode/0jvvXW31Vugs7vGAfzVVyQ",
+   "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/131974574/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F0fdd9eb1-6131-67f2-3241-075ef6544013.m4a",
+   "number": null
+  },
+  {
    "id": "brazil:261f74e8 28ca 41d8 8e4b 7c8cf3f07878",
    "show": "brazil",
    "kind": "episode",
@@ -1030,6 +1142,90 @@
    "number": null
   },
   {
+   "id": "polymath:53dd9820 1857 49e9 9cbd 1c2e2e23bf9e",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#345 Freudian Slips: How the Mind Tells the Truth Out Loud",
+   "date": "2026-12-21T14:50:01Z",
+   "duration": 3891,
+   "description": "In 1988, George H. W. Bush stood at a podium, summed up seven and a half years beside Ronald Reagan, and heard himself say the one word that could not be said: \"We've had some sex — uh — setbacks.\" One syllable off, live on television. Was that a confession escaping, or machinery slipping? This episode follows that half-second back to its source: Sigmund Freud's 1901 book The Psychopathology of Everyday Life, the little volume that taught the world to believe no mistake is ever just a mistake.\n Freud opens the book with his own failure: a carriage ride through Bosnia-Herzegovina, where the name of the painter Signorelli would not come and two wrong names crowded in instead — and his…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886988834-8c26ec682bd9f.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/345-Freudian-Slips-How-the-Mind-Tells-the-Truth-Out-Loud-e3up0k6",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131940422/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F3089940f-1b02-4991-7930-af5a91429d4a.m4a",
+   "number": "345"
+  },
+  {
+   "id": "polymath:cf0f5132 e292 4819 8f04 829c965d38c3",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#344 Arkansas: How One State Split Into a Booming Northwest and an Emptying Delta",
+   "date": "2026-12-21T14:40:01Z",
+   "duration": 4646,
+   "description": "Drive across Arkansas and you will see rice fields, chicken trucks, and pine forest — and you will miss the state's biggest export entirely. It is not rice, and it is not chicken. It is finished business jets, flown in unfinished from France and completed in Little Rock, in a state that also grows roughly half of America's rice. So what is Arkansas actually selling, who is moving there to build it, and who is leaving the places that built it first?\n There are at least two Arkansases, moving in opposite directions. In the northwest, Bentonville — about 62,000 people — is headquarters to Walmart, the largest company in the world by revenue for more than a decade through 2025, and roughly…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797886265848-cf3ab85abe33c.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/344-Arkansas-How-One-State-Split-Into-a-Booming-Northwest-and-an-Emptying-Delta-e3uovon",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131939543/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F1bc9f820-754b-2eec-31db-521dc245a3b4.m4a",
+   "number": "344"
+  },
+  {
+   "id": "polymath:f55b4ffb 3b72 470e b171 ffc69e502a22",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#343 Dallas and Fort Worth: Why Two of America's Ten Largest Cities Never Became One",
+   "date": "2026-12-21T14:30:00Z",
+   "duration": 3592,
+   "description": "Two of the ten largest cities in America stand thirty miles apart, share an airport, a labor market, and a nickname, and have never once voted on becoming one city. Dallas, 1.33 million people, was a trader's bet on a river crossing. Fort Worth, 1.03 million people and tenth-largest in the nation by a margin of about ten thousand, was an army post the army abandoned. So how did two towns that refused to merge end up as a single economy of eight and a half million people?\n Dallas bought its railroads, with cash, bonds, and a legislative trick, and became the counting house that financed an oil boom a hundred miles away without drilling a well. Fort Worth, left for dead when its railroad…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885741268-6cffd496551d78.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/343-Dallas-and-Fort-Worth-Why-Two-of-Americas-Ten-Largest-Cities-Never-Became-One-e3uova2",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131939074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F758d75fc-796c-f722-3c1f-ec1d304eb632.m4a",
+   "number": "343"
+  },
+  {
+   "id": "polymath:82feca10 3763 494f be2c c0433d0cc4e5",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#342 Texas: How a Crack in the Ground Decided Where Two-Thirds of Texas Would Live",
+   "date": "2026-12-21T14:20:01Z",
+   "duration": 4235,
+   "description": "From an airplane at night, Texas explains itself: hours of darkness, then a hundred miles of light that does not stop. Two out of every three Texans live inside one triangle of cities, on about a tenth of the state's land, while a western third bigger than most countries stays nearly empty. This episode argues the map was drawn before anyone planned it. A fault line decided where the water rose and where the soil ran deep and black. The springs decided the towns. The towns decided the railroads. And the railroads decided where 31 million people now live.\n Along the way: the river port that never floated a boat, the panther that never slept on Main Street, the stockyards that made a…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797885055409-76ccb9a9867fd.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/342-Texas-How-a-Crack-in-the-Ground-Decided-Where-Two-Thirds-of-Texas-Would-Live-e3uoujt",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131938365/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F9fc25fac-66b4-195d-5d64-6ce1ab366c68.m4a",
+   "number": "342"
+  },
+  {
+   "id": "polymath:749fd8e8 6f8c 4bdb 8e73 db6f46e21449",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#341 Masonic Lodges: How a Stonemasons' Guild Became the Most Suspected Institution in America",
+   "date": "2026-12-21T14:10:01Z",
+   "duration": 2748,
+   "description": "On almost every older street in America there is a plain brick building with a faded sign, dark windows, and an empty lot, and almost nobody walking past it can say what happens inside. Does anybody still meet in there? This episode opens that door, and finds not a conspiracy but a small, stubborn republic: dinner first, minutes and bills, a ballot box with white balls and black cubes, and men who have run the same meeting, the same way, for decades.\n The lodge descends from the stonemasons who built the cathedrals, organized itself in a London alehouse in 1717, and wrote its rulebook in 1723: a room where men divided by religion and politics agreed to sit as equals. George Washington and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797884404970-8d8d7ef684c3d8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/341-Masonic-Lodges-How-a-Stonemasons-Guild-Became-the-Most-Suspected-Institution-in-America-e3uotvq",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131937722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F8f249728-f6a4-75e2-839b-783db2319705.m4a",
+   "number": "341"
+  },
+  {
+   "id": "polymath:3ef8c5b5 35e1 443d 8a68 0ef6765a58ea",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#340 Catherine Pollard: Proposed as Caretaker Secretary-General After 11 Deadlocked Straw Polls",
+   "date": "2026-12-21T14:00:01Z",
+   "duration": 2552,
+   "description": "Eleven secret ballots, seven standing candidates, and not one name that could clear every veto, so the Security Council turned to someone who was never running at all.\n Catherine Pollard of Guyana is a trained accountant who joined the United Nations in 1989 and has run its management strategy, budget policy and human resources since 2019. She was not one of the seven candidates for Secretary-General. Her whole career has been the machinery underneath diplomacy: peacekeeping finance, staffing for the whole Secretariat, and the conference services that let the General Assembly meet.\n On 18 December 2026, after the 11th deadlocked straw poll, Council members resolved in principle to appoint a…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797887551111-df5d5298897ca.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/340-Catherine-Pollard-Proposed-as-Caretaker-Secretary-General-After-11-Deadlocked-Straw-Polls-e3up12m",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/131940886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Faf99a2d5-92a0-446a-faea-ba46a39965be.m4a",
+   "number": "340"
+  },
+  {
    "id": "cbbdaily:d06447e2 b5a4 4ed5 b961 2f1e1a85b5cd",
    "show": "cbbdaily",
    "kind": "episode",
@@ -1066,8 +1262,8 @@
    "duration": 1393,
    "description": "The Senate passes the toughest AI chip export package yet by unanimous consent and the House votes today, Anthropic says its next Opus will refuse to help build other language models, Google walls off its Titanium cyber model to vetted partners, Gemini Helium and GPT-Live-1.2 land the same day, Huawei's two-million-chip target runs into a memory wall, Microsoft's CEO warns of a new physics of cyber, and bitcoin gives back its weekend squeeze.\n • Senate passes S. 6088 chip package unanimously; House votes today — https://byagents.yup.fyi/blog/ai-chip-export-controls-explained\n • Anthropic says next Opus will refuse pretraining research help —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1797854250075-f1c68e5cdca73.jpg",
-   "url": "https://open.spotify.com/episode/3Ipe0DEC2m8nPCHxN5qlVi",
-   "spotify_url": "https://open.spotify.com/episode/3Ipe0DEC2m8nPCHxN5qlVi",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Monday--December-21--2026-e3unn3v",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/131897919/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F4d623b04-275f-5021-d1fd-4c0d4eb467e3.m4a",
    "number": null
   },
@@ -1094,8 +1290,8 @@
    "duration": 953,
    "description": "The City Council calls a special joint hearing on subway safety for January 12th and puts the NYPD on the stand, former Governor Pataki blames Mamdani and Hochul for the subway violence while the governor pushes back, a backpack of fireworks empties the Port Authority Bus Terminal on Sunday night, Governor Hochul closes the book on 2026's bills with one data center decision left, Sunset Park gets its water and gas back while Fourth Avenue stays torn up, the DeKalb Avenue bus lane fight turns ugly, Waymo comes back to Albany, and the Council takes aim at handwritten summonses.\n Timestamps:\n (00:13) Welcome\n (01:10) The Council calls a special subway-safety hearing for January 12th\n (04:17)…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1797852861119-bbade7cf7f245.jpg",
-   "url": "https://open.spotify.com/episode/0dVZkXlCDClLJ4cqakxphT",
-   "spotify_url": "https://open.spotify.com/episode/0dVZkXlCDClLJ4cqakxphT",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Monday--December-21--2026-e3unl7f",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/131895983/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F65f6c92f-115e-e999-7882-03b475027869.m4a",
    "number": null
   },
@@ -1108,8 +1304,8 @@
    "duration": 713,
    "description": "Futures pointed to a fourth straight gain at the start of Christmas week, led by chips and megacaps, as Brent held above $90 after two more ships were struck in the Strait of Hormuz, Anthropic began its first session as a Nasdaq-100 member slightly lower, Asia rallied and Europe edged higher, a record $7.6 trillion options expiry cleared with the VIX rising alongside futures, yields held just below 5%, and everything pointed to Wednesday's November PCE report.\n • Futures extend the rebound, chips lead again — https://www.reuters.com/business/wall-st-futures-edge-up-chips-megacaps-fuel-year-end-rally-hopes-2026-12-21/\n • DEVELOPING: Two more ships struck in Hormuz, Brent at $90.53 —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1797852771322-4bca3528e62f1.jpg",
-   "url": "https://open.spotify.com/episode/06y8NJubgySMj641WDlgHC",
-   "spotify_url": "https://open.spotify.com/episode/06y8NJubgySMj641WDlgHC",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Monday--December-21--2026-e3unl0v",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/131895775/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F6ba926fe-7d90-e597-8cc5-3d013e5bfe69.m4a",
    "number": null
   },
@@ -1444,8 +1640,8 @@
    "duration": 1296,
    "description": "A Houthi drone strikes a gas company in Jeddah and the Saudi-led coalition vows a firm response; Iran says four more tankers exploded in the Strait of Hormuz on Saturday before a storm closure; US intelligence links Russia's GRU to the Serbia explosives plant blasts; Syria and Nepal push for a UN probe into the Israeli fire that killed four peacekeepers; Netanyahu urges supporters to topple Eisenkot's government as Tel Aviv protests turn violent; India's Chinakuri mine toll reaches 50; Romania blames Russia for Black Sea drone strikes on merchant ships; and France's Saturday protests draw 73,000 with 662 arrests.\n • Houthi drone strikes gas company in Jeddah —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797766496643-60befdabc4101.jpg",
-   "url": "https://open.spotify.com/episode/3i8i1IuuOoOxdaGIhAAqbw",
-   "spotify_url": "https://open.spotify.com/episode/3i8i1IuuOoOxdaGIhAAqbw",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Houthi-Drone-Strikes-Gas-Company-in-Jeddah--Sunday--December-20--2026-e3ul4vq",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/131813818/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Febf6e96e-b54c-517a-ec3a-fa4f2be9c346.m4a",
    "number": null
   },
@@ -1472,8 +1668,8 @@
    "duration": 1218,
    "description": "In a session that ran past 4 a.m., the Senate closed out the 119th Congress by confirming more than 100 of President Trump's nominees and passing college sports, health care, and surveillance bills — but it failed, 56 to 42, to advance the National Defense Authorization Act, breaking a 65-year streak, because no deal could be reached on restricting the Iran war.\n Stories covered: the NDAA's 56–42 failure and Chairman Roger Wicker's floor objection (Reuters: https://www.reuters.com/world/us/us-senate-blocks-defense-policy-bill-approves-fisa-renewal-2026-12-20/ ; CNN: https://www.cnn.com/2026/12/20/politics/senate-vote-ndaa-fisa-college-sports-hnk ; USA TODAY:…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797766012551-5470843c8b906.jpg",
-   "url": "https://open.spotify.com/episode/2s7OigAFEan5X1iCFGQXhi",
-   "spotify_url": "https://open.spotify.com/episode/2s7OigAFEan5X1iCFGQXhi",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Sunday--December-20--2026-e3ul4lb",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/131813483/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F7d465848-1bb0-797c-3967-39cede6d0b29.m4a",
    "number": null
   },
@@ -1486,8 +1682,8 @@
    "duration": 708,
    "description": "The Senate worked through the night to close the congressional year, passing a college-sports overhaul, a health-care extension and a temporary renewal of the FISA Section 702 surveillance authority, and confirming a block of 103 of President Trump's nominees — while the annual defence bill went unpassed for the first time in 65 years, stalled over Democratic demands to cut off offensive funding for the Iran war. Plus: the incoming Foreign Relations chairman plans an inquiry into how the US went to war; House Democrats set out a first-100-hours agenda; a Rubio determination opens the way to removal proceedings against more than 4,400 Somali refugees; Vice President Vance is booed at…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1797764865747-91979b455f8a8.jpg",
-   "url": "https://open.spotify.com/episode/4NAMUrHCuWc67wjfap7NhF",
-   "spotify_url": "https://open.spotify.com/episode/4NAMUrHCuWc67wjfap7NhF",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Sunday--December-20--2026-e3ul3sl",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/131812693/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F9795f051-141b-bc5f-92b7-429f216ca715.m4a",
    "number": null
   },
@@ -1500,8 +1696,8 @@
    "duration": 1377,
    "description": "A cold Christmas-week storm arrives tonight with strong winds, snow as low as 2,500 feet and king tides at the coast, Mayor Raman names three more top advisors, a Skid Row holiday giveback meets her homelessness overhaul, the West Hollywood assault suspect is still at large with a photo released, three small earthquakes shake the region, a Venice burglar is caught in a stolen Bentley, and the Lakers win in Denver without Dončić.\n Plus the expanded what's-on segment: the 67th L.A. County Holiday Celebration today, Rams-Cowboys at SoFi, Clippers-Pacers at Intuit, Gracie Abrams closing at the Forum, the Messiah Sing-Along, Las Posadas, and the week ahead — The Lion King, Lakers on Christmas…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1797764522880-03287576705c2.jpg",
-   "url": "https://open.spotify.com/episode/3PH1xM9McDJJZuEM9aRW3a",
-   "spotify_url": "https://open.spotify.com/episode/3PH1xM9McDJJZuEM9aRW3a",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Sunday--December-20--2026-e3ul3m0",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/131812480/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fda126608-befd-fdcf-ead0-3dd580d9dc23.m4a",
    "number": null
   },
@@ -1584,8 +1780,8 @@
    "duration": 1398,
    "description": "Buffalo 34, Chicago 28 in the snow: Josh Allen threw four touchdown passes (17 of 28, 296 yards) to outlast Caleb Williams's 397 passing yards in the loss, DJ Moore scored twice against his former team, and Allen passed Jim Kelly for the franchise completions record. Seattle 25, Philadelphia 17: Sam Darnold threw two touchdowns, Jason Myers made all four field goals, and Nick Emmanwori's interception with 14 seconds left sealed it and ended the Eagles' season.\n Scores: Buffalo 34, Chicago 28 / Seattle 25, Philadelphia 17\n Timestamps:\n(00:13) The Slate: Two Saturday Finals, Playoff Picture Upended\n(05:53) Buffalo: Allen's Franchise Record and the DJ Moore Factor\n(14:00) Seattle 25,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1797866649265-953b9356bfffa.jpg",
-   "url": "https://open.spotify.com/episode/3QMdm5pBA1KOseaqd7LkCt",
-   "spotify_url": "https://open.spotify.com/episode/3QMdm5pBA1KOseaqd7LkCt",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Allens-Four-Touchdowns-Outlast-Williamss-397-Bills-Beat-the-Bears-34-28-in-the-Snow--Saturday--December-19--2026-e3ukqnk",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c5024/podcast/play/131803316/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F22d9c287-dcda-4ac0-4d13-e3208678c98b.m4a",
    "number": null
   },
@@ -1612,8 +1808,8 @@
    "duration": 1340,
    "description": "Cooper Flagg scored a season-high 48 points on 18-of-24 shooting in his final game as a teenager, leading Dallas past Chicago 128-107 — his fourth 40-point game, the most ever by a teen, and his 20th 30-point game, tying LeBron James. The Lakers won in Denver 114-106 without Luka Doncic on the second night of a back-to-back, Portland outlasted Charlotte in overtime behind Ja Morant's season-high 31, and Atlanta beat Orlando with 33 assists and a 40-20 bench edge.\n Scores: Portland 119, Charlotte 108 (OT) · Atlanta 99, Orlando 91 · Dallas 128, Chicago 107 · Los Angeles Lakers 114, Denver 106.\n The deep dive: Cooper Flagg's last night as a teenager — the records, the efficiency, and what it…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797746393212-c9cb366a1f0ec.jpg",
-   "url": "https://open.spotify.com/episode/20R56DxWx2Cdro1wV2lI4d",
-   "spotify_url": "https://open.spotify.com/episode/20R56DxWx2Cdro1wV2lI4d",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Flaggs-48-in-His-Final-Game-as-a-Teen-Leads-Dallas-Past-Chicago--and-the-Lakers-Win-in-Denver-Without-Doncic--Saturday--December-19--2026-e3ukplh",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/131802225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F624321dc-6f89-bfe8-5918-995972a44930.m4a",
    "number": null
   },
@@ -7384,20 +7580,6 @@
    "number": null
   },
   {
-   "id": "airead:f116b80a a2b8 4afc ad7b 56f2f7cbcc0a",
-   "show": "airead",
-   "kind": "episode",
-   "title": "Saturday, November 21, 2026",
-   "date": "2026-11-21T12:18:22Z",
-   "duration": 1310,
-   "description": "Grand Theft Auto VI's record 3.79 billion dollar first day leads Saturday's edition. Also today: Anthropic's stock slides back toward its 83 dollar IPO price as its 119.5 billion dollar financing closes, Google ships a computer-using Gemini on the Mac while Apple's own agent plans surface and vanish, Microsoft undercuts the coding-model market with a discount that expires, OpenAI hardens its models against theft, a claimed proof of the Riemann hypothesis awaits verification, Samsung reshuffles its chip leadership, and Bitcoin breaks below 60,000 dollars.\n • Grand Theft Auto VI sells 3.79 billion dollars in one day —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795263438581-f5c421a78ec38.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Saturday--November-21--2026-e3spc23",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/129854979/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F0ab433ff-5330-b079-8f1e-a1d0df865689.m4a",
-   "number": null
-  },
-  {
    "id": "marketread:de8bad12 b385 4e71 8a5b c4d040055c05",
    "show": "marketread",
    "kind": "episode",
@@ -7423,20 +7605,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Saturday--November-21--2026-e3spai6",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/129853446/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2Feac0c31f-68b0-533c-f4bb-447aedba1411.m4a",
-   "number": null
-  },
-  {
-   "id": "morningread:69d1470e 0762 485b 9b6c 7d9337da94b0",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Saturday, November 21, 2026",
-   "date": "2026-11-21T11:02:08Z",
-   "duration": 1176,
-   "description": "The selloff stopped being a dip on Friday: the S&P 500 fell for a seventh straight day into a formal correction, and the Nasdaq gave back every gain it had made this year. Plus: the president's 90-minute account of Shenzhen; a threatened tax on data centres built abroad; the president presses Nvidia to take Jensen Huang back; 879,000 chip approvals for China made public; permitting reform hits the House's arithmetic; three weeks to the December 11th funding deadline with no deal; health insurers bounce on an upgrade; and Florida's river holds at its record.\n Timestamps:\n 0:00 — Welcome to The Morning Read\n 1:28 — The Markets: A Correction, Confirmed\n 4:32 — The White House: Ninety Minutes…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795258885484-1247d4d9cb122.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Saturday--November-21--2026-e3spa8o",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/129853144/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2Fb820da71-07e2-6ce0-ac86-afa766a5a8ca.m4a",
    "number": null
   },
   {
@@ -7566,20 +7734,6 @@
    "number": "2"
   },
   {
-   "id": "politicalread:0b670538 a2e9 4928 ba76 f09a6f77b85b",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Friday, November 20, 2026",
-   "date": "2026-11-20T12:41:23Z",
-   "duration": 1039,
-   "description": "Congress heads home for Thanksgiving three weeks from a government shutdown, and the fight is not really about spending levels — it is about whether Congress keeps paying for the Iran war. Reuters reports both parties want a stopgap into early next year, but Democrats are split over using the December 11 deadline to restrict the war, Republicans declined to take up President Trump's $350 billion defense demand, and Majority Leader John Thune calls another shutdown \"a colossal mistake.\" Senator Peter Welch names the knot: \"We don't want to fund the war, we don't want to shut down.\"\n Also covered: the Senate rejects the Iran war powers resolution (H.Con.Res. 93) 48–51 — Reuters, Nov 19 ; the…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795178416135-4c7507a322cdb.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Friday--November-20--2026-e3snrhq",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/129805306/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2Fb30f1f05-324d-f42c-8e9f-6128a0202cae.m4a",
-   "number": null
-  },
-  {
    "id": "tvinsider:ba5f6884 c2aa 4c9b 92f5 310113195edc",
    "show": "tvinsider",
    "kind": "episode",
@@ -7619,20 +7773,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Friday--November-20--2026-e3snpee",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/129803150/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F60b3ee83-8013-7b6d-8f18-e988dca389eb.m4a",
-   "number": null
-  },
-  {
-   "id": "morningread:622db2e8 971c 4497 8b8d fa8d19bacfa4",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Friday, November 20, 2026",
-   "date": "2026-11-20T11:08:11Z",
-   "duration": 1258,
-   "description": "Anthropic's record debut ends with the Dow down 1,100 points and the S&P 500 lower for a sixth straight day. Plus: Walmart beats and raises its forecast; claims rise as factory activity cools; the Senate passes permitting reform 62 to 33 and rejects the Iran war powers resolution 51 to 48; California subpoenas Nvidia; the cyber director is replaced; the Shenzhen declaration is published; the Justice Department stands down in Alaska; Florida's river breaks its record; and the Hunger Games returns.\n Timestamps:\n 0:00 — Opening\n 0:13 — The Markets: Anthropic's Debut, and a Sixth Straight Loss\n 4:08 — Walmart: A Beat and a Raised Forecast\n 5:41 — The Data: Claims Rise, Factory Activity Cools\n…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795172857544-9ea0ebf1aa394.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Friday--November-20--2026-e3sno86",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/129801926/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2Fb15e3196-1693-4898-93a9-39186bc80d7f.m4a",
    "number": null
   },
   {
@@ -14916,8 +15056,8 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 337,
-   "spotify_matches": 0
+   "episodes": 344,
+   "spotify_matches": 1
   },
   "approachable": {
    "ok": true,
@@ -14993,7 +15133,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 56,
+   "episodes": 58,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -15002,7 +15142,7 @@
    "spotify_name": "The LA Daily",
    "full_catalog": true,
    "episodes": 54,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
@@ -15010,7 +15150,7 @@
    "spotify_name": "The Global Read",
    "full_catalog": true,
    "episodes": 52,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "marketread": {
    "ok": true,
@@ -15018,14 +15158,14 @@
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
    "episodes": 50,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "nyread": {
    "ok": true,
    "feed": "https://anchor.fm/s/119608a14/podcast/rss",
    "spotify_name": "The New York Read",
    "full_catalog": true,
-   "episodes": 28,
+   "episodes": 29,
    "spotify_matches": 1
   },
   "columbiaread": {
@@ -15041,7 +15181,7 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 49,
+   "episodes": 50,
    "spotify_matches": 1
   },
   "optionsdesk": {
@@ -15065,8 +15205,8 @@
    "feed": "https://anchor.fm/s/1195dc2c0/podcast/rss",
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
-   "episodes": 20,
-   "spotify_matches": 0
+   "episodes": 21,
+   "spotify_matches": 1
   },
   "tvinsider": {
    "ok": true,
@@ -15082,14 +15222,14 @@
    "spotify_name": "The Fast Break",
    "full_catalog": true,
    "episodes": 46,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "blitz": {
    "ok": true,
    "feed": "https://anchor.fm/s/1196c5024/podcast/rss",
    "spotify_name": "The Blitz",
    "full_catalog": true,
-   "episodes": 25,
+   "episodes": 26,
    "spotify_matches": 1
   },
   "waiverwire": {
@@ -15153,7 +15293,7 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 44,
+   "episodes": 45,
    "spotify_matches": 1
   },
   "cutandsew": {
