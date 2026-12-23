@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T02:39:47Z",
+ "generated_at": "2026-12-23T10:31:16Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-22T10:07:04Z",
-   "count": 344
+   "latest": "2026-12-22T20:36:56Z",
+   "count": 345
   },
   {
    "key": "approachable",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-21T15:39:25Z",
-   "count": 47
+   "latest": "2026-12-22T22:40:46Z",
+   "count": 48
   },
   {
    "key": "morningread",
@@ -655,8 +655,8 @@
    "complete": true,
    "art": "assets/art/waiverwire.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-   "latest": "2026-12-21T13:34:25Z",
-   "count": 28
+   "latest": "2026-12-22T22:53:16Z",
+   "count": 29
   },
   {
    "key": "celticsdaily",
@@ -709,8 +709,8 @@
    "complete": true,
    "art": "assets/art/coltsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-   "latest": "2026-12-20T21:30:43Z",
-   "count": 23
+   "latest": "2026-12-22T23:06:33Z",
+   "count": 24
   },
   {
    "key": "cfbdaily",
@@ -736,8 +736,8 @@
    "complete": true,
    "art": "assets/art/cfbdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
-   "latest": "2026-12-20T05:55:18Z",
-   "count": 26
+   "latest": "2026-12-23T06:59:33Z",
+   "count": 27
   },
   {
    "key": "cbbdaily",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-22T10:44:17Z",
-   "count": 46
+   "latest": "2026-12-23T09:27:34Z",
+   "count": 47
   },
   {
    "key": "cutandsew",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-16T13:27:00Z",
    "count": 4
   },
@@ -890,8 +890,8 @@
    "complete": true,
    "art": "assets/art/coverup.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47156478/47156478-1793826230120-ca706eed6ae58.jpg",
-   "latest": "2026-12-20T17:50:02Z",
-   "count": 24
+   "latest": "2026-12-22T23:16:45Z",
+   "count": 26
   },
   {
    "key": "coldopen",
@@ -974,6 +974,118 @@
  ],
  "episodes": [
   {
+   "id": "politicalread:6ec051db b724 4ed8 9e73 bdbd9c4bfe2f",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Wednesday, December 23, 2026",
+   "date": "2026-12-23T09:27:34Z",
+   "duration": 671,
+   "description": "Asked on Tuesday whether he will sign the AI chip export-controls bill that Congress passed without a single no vote — 331 to 0 in the House, unanimously in the Senate — President Trump answered, \"We'll see,\" and told the Wall Street Journal the bill could harm the U.S. chips industry. By Wednesday morning, Beijing was reported to be weighing broad new rare-earth export restrictions, including a possible outright ban, in retaliation, with the January 10 truce expiry approaching.\n Stories covered today: Trump's \"We'll see\" on the chip bill and the veto-override math (Reuters, Dec 22) —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798018020954-6e29e451e92e18.jpg",
+   "url": "https://open.spotify.com/episode/7GqYgd0LkBwqVBdQSMiLHM",
+   "spotify_url": "https://open.spotify.com/episode/7GqYgd0LkBwqVBdQSMiLHM",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/132052864/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Ff285e681-6fc7-f176-4af0-ae67244f609b.m4a",
+   "number": null
+  },
+  {
+   "id": "cfbdaily:ab62e8fd b00c 469f 9258 b594cb7b6f1d",
+   "show": "cfbdaily",
+   "kind": "episode",
+   "title": "Unbeaten Utah Is an Underdog, Georgia Is Odds-On, and the Quarterfinals Are Set | Tuesday, December 22, 2026",
+   "date": "2026-12-23T06:59:33Z",
+   "duration": 714,
+   "description": "The first round is finished and the quarterfinals are set — and the market has already split from the committee: unbeaten No. 2 Utah is a 1.5-point underdog to Miami in the Fiesta Bowl, No. 1 Georgia is an odds-on favorite to win the whole tournament at minus 102, and No. 11 Iowa draws Notre Dame in the Cotton Bowl. Plus Heisman winner Jeremiah Smith's still-open draft decision, Wake Forest hiring Matt Entz while its interim coach prepares for the Rose Bowl, the January portal market forming around Bryce Underwood, and South Carolina one week from Birmingham.\n Segments: Synthesis: What the First Round Proved • The Playoff Picture: The Quarterfinals and the Lines • The Awards Watch: The…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1798009152408-69fc4d8bf14f38.jpg",
+   "url": "https://open.spotify.com/episode/6YCTwTaWVG14kVIxDysG9P",
+   "spotify_url": "https://open.spotify.com/episode/6YCTwTaWVG14kVIxDysG9P",
+   "audio": "https://anchor.fm/s/119609a7c/podcast/play/132046216/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F0b3ae0c9-acd4-1a2b-a231-7821e821422a.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:f45effe6 0a6b 4a0a a207 0e2d5b3aa488",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Cover-Ups to Watch — December 22, 2026: Congress Overrode the Veto and the Lawsuits Began",
+   "date": "2026-12-22T23:16:45Z",
+   "duration": 941,
+   "description": "The document is a veto message, dated December 16, 2026: \"I am returning herewith without my approval H.R. 185, the Epstein Files Transparency Act II.\" It was delivered less than an hour before the bill would have become law without a signature — and by the next afternoon, both chambers of Congress had overridden it, and the lawsuits the new law created were being filed. This tracking episode follows that sequence from the documents alone: the veto message, the roll calls, the complaints, and the letters.\n Also this week: the White House's \"Epstein Victims Bill of Rights\" fact sheet (December 17), California Attorney General Bonta's demand letter (December 18), Judge Engelmayer's order…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797981391596-73dcc440dcf768.jpg",
+   "url": "https://open.spotify.com/episode/6nPmFRnJfrOE3kWZsiwZlb",
+   "spotify_url": "https://open.spotify.com/episode/6nPmFRnJfrOE3kWZsiwZlb",
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/132026246/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Ff1008601-0d4f-1b74-62d7-4ae1fcb485f3.m4a",
+   "number": null
+  },
+  {
+   "id": "coltsdaily:d7c8e889 e339 4683 90f3 c022f829ee55",
+   "show": "coltsdaily",
+   "kind": "episode",
+   "title": "Eliminated and Auditioning: Allen and Stewart May Be Done, Indianapolis Is 4-10 | Tuesday, December 22, 2026",
+   "date": "2026-12-22T23:06:33Z",
+   "duration": 1257,
+   "description": "Indianapolis is 4-10 and eliminated from the playoffs after Sunday in Tennessee, and Tuesday is about the fallout: Shane Steichen's self-criticism and final-three audition, season-threatening injuries to C.J. Allen and Grover Stewart, Justin Walley in concussion protocol, Spencer Shrader's extension through 2029, and why the deep ball disappearing took the whole offense with it.\n Segments: the elimination fallout, the injury and Shrader news, the deep segment on Anthony Richardson Sr. and the missing intermediate game, and the look-ahead to Cincinnati at Lucas Oil Stadium on Saturday.\n Unofficial and independent; not affiliated with the Indianapolis Colts or the NFL.\n Part of the Curious &…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797980766020-af1e30168564c8.jpg",
+   "url": "https://open.spotify.com/episode/3H5RmtHCuoYHmhWTztSJnY",
+   "spotify_url": "https://open.spotify.com/episode/3H5RmtHCuoYHmhWTztSJnY",
+   "audio": "https://anchor.fm/s/119609694/podcast/play/132025760/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fa07d308f-4dae-706c-25ce-1ff1d5dd0b44.m4a",
+   "number": null
+  },
+  {
+   "id": "waiverwire:c21be288 165a 403c 94a3 91f57ead6d70",
+   "show": "waiverwire",
+   "kind": "episode",
+   "title": "DeVito Stuns the Chiefs at the Gun, and Emanuel Wilson Tops the Week 16 Waiver Board | Tuesday, December 22, 2026",
+   "date": "2026-12-22T22:53:16Z",
+   "duration": 1335,
+   "description": "It's semifinal week, and the waiver wire is the season now. Monday night closed with Tommy DeVito driving New England 59 yards in the final 90 seconds to beat Kansas City 23-20 at Arrowhead — and Tuesday morning opens with the deepest running-back board of the year: Zach Charbonnet's concussion puts Emanuel Wilson at the top of the claims, with Samaje Perine, Brian Robinson Jr. and Tank Bigsby behind him, and Harrison Wallace leading a receiver room reshaped by injuries. Every price below is given on the basis its source used, and every disagreement between the boards is presented honestly, never blended.\n In this edition: the MNF fallout · the running-back board — Wilson, Perine, Robinson,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1797979949452-57dbf9af6f9158.jpg",
+   "url": "https://open.spotify.com/episode/6dKdbWDyJ4BQ8LrBn5lEx9",
+   "spotify_url": "https://open.spotify.com/episode/6dKdbWDyJ4BQ8LrBn5lEx9",
+   "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/132025027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F9965196b-69f3-360a-9a48-a1270b1c20a9.m4a",
+   "number": null
+  },
+  {
+   "id": "dominatedconvo:58d2f956 f411 4f6a a673 607e78c5f666",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Lauren Boebert Resigns From Congress 13 Days Early | Tuesday, December 22, 2026",
+   "date": "2026-12-22T22:40:46Z",
+   "duration": 1360,
+   "description": "Lauren Boebert quit Congress on the House floor Monday, 13 days early and minutes after the final votes of the 119th Congress — a resignation timed, by her own account, to the paycheck. The same day brought a stranger transaction: the Trump administration's agreement to sell the American Red Cross headquarters, a building Congress set aside for the Red Cross in 1913, to the Trump library foundation for $25 million against assessments north of $100 million, with the Red Cross saying it was blindsided. Plus the one vote everyone agreed on, Claude 5.6's clean sweep of the trending board, and PlayStation deleting its own Christmas post.\n 0:19 Welcome — Tuesday, December 22\n 1:41 Boebert resigns…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797979229771-7e7a451024e7a8.jpg",
+   "url": "https://open.spotify.com/episode/6nts09Wsp2rT74lVNAqAHL",
+   "spotify_url": "https://open.spotify.com/episode/6nts09Wsp2rT74lVNAqAHL",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/132024398/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F5b603ab3-7879-eca1-fe89-d0175b9c45c6.m4a",
+   "number": null
+  },
+  {
+   "id": "coverup:354efc7b b9f9 4d4b a467 22b8edaa8102",
+   "show": "coverup",
+   "kind": "episode",
+   "title": "Ep. 22 — The Keating Five: The Meeting Was the Message",
+   "date": "2026-12-22T22:22:29Z",
+   "duration": 2716,
+   "description": "On April 2 and April 9, 1987, five United States senators met behind closed doors with the federal regulators investigating Lincoln Savings and Loan — first with Federal Home Loan Bank Board chairman Edwin Gray, then for two hours with the San Francisco examiners who held jurisdiction. The senators were Alan Cranston of California, Dennis DeConcini of Arizona, John Glenn of Ohio, John McCain of Arizona, and Donald Riegle of Michigan. Charles Keating, Lincoln's chairman, had given about $1.3 million in contributions to the five and affiliated entities. The examiners recommended seizing Lincoln in May 1987. It was not seized until April 14, 1989, after two more years of growth and the sale of…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797978127251-13d0526445f618.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--22--The-Keating-Five-The-Meeting-Was-the-Message-e3urhn0",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119aba9b8/podcast/play/132023456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F12fbbc23-96fd-0c3b-2bf3-c1a74f7ee6ea.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:fb82304c 0441 4312 a922 02f1738de674",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
+   "date": "2026-12-22T20:36:56Z",
+   "duration": 2981,
+   "description": "A costume designer told a fashion magazine that a movie emperor's fifty-pound robe was inspired by a design she saw the Dalai Lama wear — and within days the film's Beijing premiere was cancelled, the studio's China arm had apologized for a \"misunderstanding,\" and China's Foreign Ministry was calling a 91-year-old monk a separatist on the record. Jacqueline West had said nothing about Tibet, independence, or China. So why did one sentence do all that? This episode follows the robe. Who Tenzin Gyatso actually is: enthroned at four, head of state at fifteen, exiled at twenty-three, a Nobel laureate who formally renounced independence decades ago and is still called a separatist for it. The…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797971733040-3adcdc7305eb4.jpg",
+   "url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
+   "spotify_url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132016534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Faf5cd571-c227-ca0c-72b5-571912c8fbd0.m4a",
+   "number": null
+  },
+  {
    "id": "globalread:a8b21337 db7f 4240 82e2 26ee2064b363",
    "show": "globalread",
    "kind": "episode",
@@ -1038,8 +1150,8 @@
    "duration": 1209,
    "description": "On its final day in session, the House passed the AI chip export-controls bill 331 to 0, sending to President Trump's desk a 98-page measure no member of either chamber voted against — banning Blackwell-class chip sales to China, requiring location verification on exported advanced chips, and raising penalties — and by Tuesday morning Beijing was vowing countermeasures if he signs it.\n Timestamps\n0:13 Welcome and the day's contrast\n1:27 The lead: 331 to 0, the chip bill on Trump's desk\n6:45 Beijing answers: \"resolutely take countermeasures\"\n8:25 The defense bill fight and Trump's \"Hope Certificate\"\n11:05 Today at Mar-a-Lago: Trump meets Eisenkot at 5 p.m.\n13:27 Vance jeered at AmericaFest…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1797935961672-f12ddd261ae128.jpg",
-   "url": "https://open.spotify.com/episode/5m8IzzCpzDNj0FYvEI9M1n",
-   "spotify_url": "https://open.spotify.com/episode/5m8IzzCpzDNj0FYvEI9M1n",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Tuesday--December-22--2026-e3uq6v7",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/131979687/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Ffa87ce70-e32d-c2ad-48ad-7ef461ed5bde.m4a",
    "number": null
   },
@@ -1948,8 +2060,8 @@
    "duration": 832,
    "description": "Miami beat Texas Tech 35-33 in double overtime at Hard Rock Stadium to close the College Football Playoff first round — Darian Mensah's touchdown and two-point conversion in the second overtime held up when Texas Tech's final conversion failed. Plus Iowa's 25-24 upset of Tennessee at Neyland, Texas's 44-18 rout of Boise State, BYU's Friday-night elimination of defending champion Indiana, and the FCS semifinals that set Montana State against South Dakota State for the title.\n Segments: the synthesis — what the first round changed; key results and what they mean; the awards watch — Heisman winner Jeremiah Smith and the finalists still playing; the playoff picture with the quarterfinals set;…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1797746084440-069402adb8e29.jpg",
-   "url": "https://open.spotify.com/episode/02jCgy08fRnh1U4r90ZdvB",
-   "spotify_url": "https://open.spotify.com/episode/02jCgy08fRnh1U4r90ZdvB",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/Miami-Survives-Texas-Tech-in-Double-Overtime--Iowa-Stuns-Tennessee--and-the-Quarterfinals-Are-Set--Saturday--December-19--2026-e3ukpib",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/131802123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fc74370a7-9303-823a-24d4-d45d3fbfe942.m4a",
    "number": null
   },
@@ -7510,20 +7622,6 @@
    "number": null
   },
   {
-   "id": "politicalread:6a594d16 42d4 46ae a19c 99328f13db83",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Sunday, November 22, 2026",
-   "date": "2026-11-22T12:34:07Z",
-   "duration": 1072,
-   "description": "Chuck Schumer led Senate Democrats to a decisive 56-seat majority in the midterms — and now progressives are telling him to step aside for it. Reuters reports the first contested Senate Democratic leadership race since 1994: Schumer, who turns 76 on Monday and says \"I will be elected majority leader,\" against Chris Van Hollen, who says the caucus needs new leadership before the December 1 secret ballot. Sixteen senators have publicly committed to Schumer; six to Van Hollen; the rest will decide it in private.\n Also today: President Trump's Friday executive order requiring federal contractors to notify the White House before answering Congress; Trump's Saturday offer to work with Democrats…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795350790966-25939bb275738.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Sunday--November-22--2026-e3sqknp",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/129896633/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2F8d539698-d5a4-79d9-466d-7bc61afbfafa.m4a",
-   "number": null
-  },
-  {
    "id": "airead:e28b2bf5 d7fb 47a1 8ebc b779d06cbdb9",
    "show": "airead",
    "kind": "episode",
@@ -7676,20 +7774,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/129867167/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F7acba0ea-67ed-9cf5-ec2b-edad0aaa6124.m4a",
    "number": "279"
-  },
-  {
-   "id": "dominatedconvo:d81ebfd5 ddab 4a79 a8c8 120977292f8f",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "An Anthropic Mathematician Says Claude Helped Prove the Riemann Hypothesis | Saturday, November 21, 2026",
-   "date": "2026-11-21T15:17:05Z",
-   "duration": 1228,
-   "description": "An Anthropic mathematician says he and Claude have proved the Riemann hypothesis, the most famous unsolved problem in mathematics, and the internet is now checking the claim. Plus the week's verdicts land at once: Rockstar posts GTA 6's official number, $3.79 billion in a day, the biggest entertainment launch in history; the stock market delivers the opposite verdict, with the S&P down 3.7 percent and Anthropic's stock nearly back to its IPO price; the new Hunger Games heads for a $110 million opening; and a federal jury convicts the man who started the Palisades Fire. Bubbling up: the Pirate Shop Token's Treasure Hours Saturday, the My Moon My Man soft-launch format at number one, and…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795274159918-3505a3609956d.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/An-Anthropic-Mathematician-Says-Claude-Helped-Prove-the-Riemann-Hypothesis--Saturday--November-21--2026-e3spgvc",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/129860012/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F66008327-0464-fdf5-fe61-206e8ee32c10.m4a",
-   "number": null
   },
   {
    "id": "fastbreak:d156b85e 1b16 4f23 9f49 165559c94031",
@@ -8077,7 +8161,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -13058,7 +13142,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15070,8 +15154,8 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 344,
-   "spotify_matches": 0
+   "episodes": 345,
+   "spotify_matches": 1
   },
   "approachable": {
    "ok": true,
@@ -15139,8 +15223,8 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 47,
-   "spotify_matches": 0
+   "episodes": 48,
+   "spotify_matches": 1
   },
   "morningread": {
    "ok": true,
@@ -15251,8 +15335,8 @@
    "feed": "https://anchor.fm/s/1198cbdb4/podcast/rss",
    "spotify_name": "The Waiver Wire",
    "full_catalog": true,
-   "episodes": 28,
-   "spotify_matches": 0
+   "episodes": 29,
+   "spotify_matches": 1
   },
   "celticsdaily": {
    "ok": true,
@@ -15267,15 +15351,15 @@
    "feed": "https://anchor.fm/s/119609694/podcast/rss",
    "spotify_name": "Colts Daily",
    "full_catalog": true,
-   "episodes": 23,
-   "spotify_matches": 0
+   "episodes": 24,
+   "spotify_matches": 1
   },
   "cfbdaily": {
    "ok": true,
    "feed": "https://anchor.fm/s/119609a7c/podcast/rss",
    "spotify_name": "College Football Daily",
    "full_catalog": true,
-   "episodes": 26,
+   "episodes": 27,
    "spotify_matches": 1
   },
   "cbbdaily": {
@@ -15307,7 +15391,7 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 46,
+   "episodes": 47,
    "spotify_matches": 1
   },
   "cutandsew": {
@@ -15323,8 +15407,8 @@
    "feed": "https://anchor.fm/s/119aba9b8/podcast/rss",
    "spotify_name": "The Cover-Up",
    "full_catalog": true,
-   "episodes": 24,
-   "spotify_matches": 0
+   "episodes": 26,
+   "spotify_matches": 1
   },
   "coldopen": {
    "ok": true,
