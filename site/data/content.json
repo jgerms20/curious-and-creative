@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T22:14:18Z",
+ "generated_at": "2026-12-23T02:39:47Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-22T20:36:56Z",
-   "count": 345
+   "latest": "2026-12-22T10:07:04Z",
+   "count": 344
   },
   {
    "key": "approachable",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -366,8 +366,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
-   "latest": "2026-12-20T11:35:27Z",
-   "count": 52
+   "latest": "2026-12-22T12:04:59Z",
+   "count": 54
   },
   {
    "key": "marketread",
@@ -419,7 +419,7 @@
    "description": "New York City, every morning. City Hall and Albany decisions that land in the five boroughs, the MTA, housing, public safety, business, and the culture and openings worth knowing — in about twenty minutes. Part of the Curious & Creative network.",
    "complete": true,
    "art": "assets/art/nyread.jpg",
-   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1793317404312-7d947985276bd.jpg",
+   "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
    "latest": "2026-12-22T11:39:18Z",
    "count": 29
   },
@@ -601,7 +601,7 @@
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
    "latest": "2026-12-22T09:33:30Z",
-   "count": 47
+   "count": 48
   },
   {
    "key": "blitz",
@@ -628,7 +628,7 @@
    "art": "assets/art/blitz.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
    "latest": "2026-12-22T09:19:01Z",
-   "count": 26
+   "count": 27
   },
   {
    "key": "waiverwire",
@@ -974,17 +974,17 @@
  ],
  "episodes": [
   {
-   "id": "polymath:fb82304c 0441 4312 a922 02f1738de674",
-   "show": "polymath",
+   "id": "globalread:a8b21337 db7f 4240 82e2 26ee2064b363",
+   "show": "globalread",
    "kind": "episode",
-   "title": "#347 The Dalai Lama: How a Costume Designer's Sentence Cancelled a Film Premiere in Beijing",
-   "date": "2026-12-22T20:36:56Z",
-   "duration": 2981,
-   "description": "A costume designer told a fashion magazine that a movie emperor's fifty-pound robe was inspired by a design she saw the Dalai Lama wear — and within days the film's Beijing premiere was cancelled, the studio's China arm had apologized for a \"misunderstanding,\" and China's Foreign Ministry was calling a 91-year-old monk a separatist on the record. Jacqueline West had said nothing about Tibet, independence, or China. So why did one sentence do all that? This episode follows the robe. Who Tenzin Gyatso actually is: enthroned at four, head of state at fifteen, exiled at twenty-three, a Nobel laureate who formally renounced independence decades ago and is still called a separatist for it. The…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1797971733040-3adcdc7305eb4.jpg",
-   "url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
-   "spotify_url": "https://open.spotify.com/episode/2RxQgRhhLGMNiymq93BhKn",
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/132016534/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Faf5cd571-c227-ca0c-72b5-571912c8fbd0.m4a",
+   "title": "UN Council Picks Pollard as Caretaker Leader | Tuesday, December 22, 2026",
+   "date": "2026-12-22T12:04:59Z",
+   "duration": 897,
+   "description": "The United Nations installs a caretaker because its members cannot agree on a leader, Israeli shells hit a UN warehouse in Gaza on the eve of a first Trump-Eisenkot meeting in Florida, oil holds steady as Saudi exports offset the Hormuz attacks, Russian strikes cut power across Ukraine two days before the Christmas truce, the US House votes unanimously to tighten AI chip controls on China, famine is declared likely in South Sudan's Jonglei State, the WHO warns violence could keep Congo's Ebola outbreak raging, and EU investigators land in Serbia.\n • UN Security Council recommends Catherine Pollard as caretaker leader —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797941047944-8c97c4df82cde.jpg",
+   "url": "https://open.spotify.com/episode/2aJ0tTSv4sS9GeGnVifQ1R",
+   "spotify_url": "https://open.spotify.com/episode/2aJ0tTSv4sS9GeGnVifQ1R",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/131984962/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F6bcc231c-6b5f-15ec-17f3-7972d5c7d5a5.m4a",
    "number": null
   },
   {
@@ -1083,6 +1083,20 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Tuesday--December-22--2026-e3uq6ko",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/131979352/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F87b4021a-7977-623e-601f-8bd4207b6495.m4a",
+   "number": null
+  },
+  {
+   "id": "globalread:31f934cf ffc7 46b6 aa7f 22a8959c9703",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "Houthis Strike Jazan Port, Killing One Worker | Monday, December 21, 2026",
+   "date": "2026-12-22T10:28:11Z",
+   "duration": 976,
+   "description": "A Houthi projectile kills a worker at Jazan port a day after the Jeddah strike, two more ships are hit in the Strait of Hormuz, Ukraine says the Crimean Bridge is fully halted, Poland foils a Russian-ordered arson plot in Gdansk, Thailand rescues 240 migrants from island camps, South Korean students plan a march against the chief justice's impeachment, Eisenkot vows no surrender after Tel Aviv's protests, Ecuador's El Niño flood toll rises to 19, and nineteen Orinoco crocodiles go home to the Tomo River.\n In today's brief:\n • A Houthi Projectile Kills One Worker at Saudi Arabia's Jazan Port, a Day After the Jeddah Strike —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1797935269200-7f0d6f06657c8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Houthis-Strike-Jazan-Port--Killing-One-Worker--Monday--December-21--2026-e3uq6ff",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/131979183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F8dec7b4c-aa1b-1a44-87b3-f20430ed578d.m4a",
    "number": null
   },
   {
@@ -1206,8 +1220,8 @@
    "duration": 1322,
    "description": "The biggest weekend in box office history just happened, and it was built by a movie half the internet spent the weekend arguing about. Doomsday and Dune: Part Three set the record on estimates while their goodwill split in opposite directions, China cancelled Dune's Beijing premiere over a costume designer's interview answer, a vice president got booed inside his own movement's conference, and the day's number one meme is a date that does not exist. Scale on one side, sentiment on the other: today we report both numbers.\n 0:00 The synthesis: scale vs sentiment\n 1:42 Dunesday's verdict: the weekend estimates\n 6:17 The argument inside the theater\n 9:33 China cancels Dune\n 12:39 Vance at…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797867547874-f2b05f1ca61438.jpg",
-   "url": "https://open.spotify.com/episode/6Yi8L6CGs82des5NOuQ4re",
-   "spotify_url": "https://open.spotify.com/episode/6Yi8L6CGs82des5NOuQ4re",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Dunesday-Just-Had-the-Biggest-Weekend-in-Box-Office-History-and-Half-the-Internet-Still-Isnt-Sure-It-Liked-It--Sunday--December-20--2026-e3uo9j4",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/131916836/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fb2bac8ac-e38f-ea62-4cc4-32176bde8d3d.m4a",
    "number": null
   },
@@ -1332,8 +1346,8 @@
    "duration": 1074,
    "description": "Week 15, the opening round of the fantasy playoffs, delivered a Carolina explosion, a Sunday night takeover in Detroit, and a wave of injuries that reshapes semifinal rosters. This Monday Studs, Duds & News edition judges every performance by one question: what does it change for a Week 16 semifinal roster in 12-team PPR?\n In this edition: the playoff frame · Studs — Bryce Young, Tetairoa McMillan and Chuba Hubbard in Carolina's 45-20 win, Jahmyr Gibbs after Amon-Ra St. Brown's exit, Sean Tucker, Bhayshul Tuten and Brock Bowers · Duds — CeeDee Lamb, Jonathan Taylor, Breece Hall and Baker Mayfield, with the Taylor and Mayfield figure conflicts presented honestly · the injury fallout — St.…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1797860034882-ce77cdc0362c1.jpg",
-   "url": "https://open.spotify.com/episode/37fwtysIzkZf265p9LY2QF",
-   "spotify_url": "https://open.spotify.com/episode/37fwtysIzkZf265p9LY2QF",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2051/episodes/Young--McMillan-and-Hubbard-Go-Nuclear--Gibbs-Takes-Sunday-Night--and-St--Brown-and-Brown-Go-Down-Week-15-Studs--Duds--News--Monday--December-21--2026-e3unuvo",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/131905976/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fc4732460-7f67-aaa1-8e4f-5503face0b35.m4a",
    "number": null
   },
@@ -1422,6 +1436,20 @@
    "number": null
   },
   {
+   "id": "fastbreak:39f402ef 5904 429c 923e 81a5f5bb6984",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Tatum's 35 and George's 30 Push Boston's Streak to Nine, and Giannis Stuffs the Sheet for Miami | Sunday, December 20, 2026",
+   "date": "2026-12-20T21:41:00Z",
+   "duration": 811,
+   "description": "Jayson Tatum's 35 points and Paul George's 30 lift Boston past Detroit 118-115 for a ninth straight win, and Giannis Antetokounmpo stuffs the sheet — 33 points, 10 rebounds and six blocks — to lead Miami over Sacramento. Plus Devin Booker's 35 leads Phoenix in Memphis, Shai Gilgeous-Alexander's 34 leads a short-handed Oklahoma City in Atlanta, and the rest of a 10-game Sunday slate.\n Finals: Brooklyn 105, Washington 102; Toronto 108, Houston 106; Phoenix 105, Memphis 96; Cleveland 119, Utah 115; Miami 119, Sacramento 107; Oklahoma City 120, Atlanta 110; San Antonio 109, New Orleans 96; Boston 118, Detroit 115; Golden State 116, Milwaukee 101; Indiana 132, LA Clippers 124.\n The deep dive:…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797975786116-ed5e9be92d1f2.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Tatums-35-and-Georges-30-Push-Bostons-Streak-to-Nine--and-Giannis-Stuffs-the-Sheet-for-Miami--Sunday--December-20--2026-e3urffj",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/132021171/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fe52800ef-2613-30b7-7731-5a87f58ef9e0.m4a",
+   "number": null
+  },
+  {
    "id": "coltsdaily:3a10498b a918 4bb1 84dc 29915f68e3a9",
    "show": "coltsdaily",
    "kind": "episode",
@@ -1430,9 +1458,23 @@
    "duration": 707,
    "description": "The Indianapolis Colts fell behind 20-0 in Nashville, clawed back to 20-14, and drove to the Tennessee 10-yard line in the final minute before the comeback died on downs, as the Tennessee Titans completed the season sweep with a 20-14 win. Cam Ward threw for 249 yards and two first-half touchdowns, Tony Pollard ran 25 times for 143 yards, Anthony Richardson finished 18 of 32 for 145 yards with a rushing touchdown, and Jonathan Taylor was held to 16 rushing yards on 11 carries.\n Segments: the recap in depth, how the 20-0 hole was dug and why the comeback died at the 10; Ward's first half, Pollard's day, and Richardson's two games in one; the injuries to Walley, Allen, and Stewart and what…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797802192149-896f69c00fd9a.jpg",
-   "url": "https://open.spotify.com/episode/4qlWQi3YzjisWzpZSdqE2a",
-   "spotify_url": "https://open.spotify.com/episode/4qlWQi3YzjisWzpZSdqE2a",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/20-0-Down--Ball-at-the-10--Still-a-Loss-Tennessee-Sweeps-Indianapolis--Indianapolis-Is-4-10--Sunday--December-20--2026-e3um1v9",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609694/podcast/play/131843497/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2Fac8c2690-ca0b-0c08-1a11-ec2a34a1fa59.m4a",
+   "number": null
+  },
+  {
+   "id": "blitz:fc97fdf9 5922 4d02 9837 5afd16028480",
+   "show": "blitz",
+   "kind": "episode",
+   "title": "Bryce Young Throws for 340 and Four Scores to Clinch the South, and Gibbs Runs Detroit Into a First-Place Tie | Sunday, December 20, 2026",
+   "date": "2026-12-20T21:30:00Z",
+   "duration": 1190,
+   "description": "The day belonged to Bryce Young: 340 yards and four touchdowns in a 45-20 rout of Cincinnati that clinched Carolina's second straight NFC South title. Right behind him, Jahmyr Gibbs came back from an ankle injury to run for 133 yards and two scores — including a 57-yard breakaway — as Detroit beat Minnesota 27-24 on Sunday night to move into a tie atop the NFC North. Plus Jacksonville clinching the AFC South without Trevor Lawrence, Denver's 31-30 escape in Las Vegas, the full Sunday scoreboard, the injury list, and the playoff picture with three weeks to play.\n Timestamps:\n (00:19) Welcome — Sunday, December 20: a wild Week 15\n (01:19) The Gibbs show: 133 yards and two scores as Detroit…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1797975107695-8cebe58e19f528.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Bryce-Young-Throws-for-340-and-Four-Scores-to-Clinch-the-South--and-Gibbs-Runs-Detroit-Into-a-First-Place-Tie--Sunday--December-20--2026-e3ureg4",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/1196c5024/podcast/play/132020164/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F55f65203-41de-f33c-e43a-9ca88454b2dd.m4a",
    "number": null
   },
   {
@@ -1444,8 +1486,8 @@
    "duration": 2915,
    "description": "On April 25, 2014, Flint, Michigan — a city run by a state-appointed emergency manager — switched its drinking water from Detroit's treated Lake Huron supply to the Flint River, an interim cost-saving measure while a new pipeline was built. No corrosion control was added. The state environmental regulator had advised it was not required; the governor's own task force later said there was no justification for that advice. Lead leached from the city's old service lines for roughly eighteen months, while residents who complained of brown, foul water were told it met standards. In September 2015, outside researchers reported a citywide lead level above the federal action level, and pediatrician…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47156478/47156478-1797788975071-1b59b1c2c42e48.jpg",
-   "url": "https://open.spotify.com/episode/08xjgHufz46U1nZJq2zmdq",
-   "spotify_url": "https://open.spotify.com/episode/08xjgHufz46U1nZJq2zmdq",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20517/episodes/Ep--21--Flint-Water-The-Paper-Said-the-Water-Was-Safe-e3ullak",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119aba9b8/podcast/play/131830548/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-20%2F154d5c4f-6af6-945e-735b-9613141c87ef.m4a",
    "number": null
   },
@@ -6832,7 +6874,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -7650,20 +7692,6 @@
    "number": null
   },
   {
-   "id": "globalread:5ae0917b 8e1b 4db6 a0ae 1dadd51c7cad",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "COP31 Runs Past Its Deadline With No Deal | Saturday, November 21, 2026",
-   "date": "2026-11-21T10:41:09Z",
-   "duration": 1027,
-   "description": "The COP31 climate talks in Antalya run past their Friday deadline with the closing plenary suspended and fossil fuels stripped from the draft, Ukraine counts nine dead from Friday's record barrage as Washington pushes for a deal by January, a four-trillion-dollar sell-off rolls from Asia's chip stocks to Wall Street, a magnitude 6.8 earthquake shakes Peru's Andes, oil posts a third weekly loss despite a tanker fire near Hormuz, Gauteng's coalition deal reaches the weekend unsigned, scientists explain why Congo's Ebola outbreak hides as malaria and kills seven in ten infected small children, France deploys 70,000 officers for a sixth Saturday of protests, and Israel's Lieberman says an…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795257641036-476ccf397088d.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/COP31-Runs-Past-Its-Deadline-With-No-Deal--Saturday--November-21--2026-e3sp9rn",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/129852727/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F6fe3d60d-fb19-a584-b67c-72d4b0ab4e2d.m4a",
-   "number": null
-  },
-  {
    "id": "fastbreak:d156b85e 1b16 4f23 9f49 165559c94031",
    "show": "fastbreak",
    "kind": "episode",
@@ -7815,20 +7843,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Friday--November-20--2026-e3snpee",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/129803150/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F60b3ee83-8013-7b6d-8f18-e988dca389eb.m4a",
-   "number": null
-  },
-  {
-   "id": "globalread:593561fa f175 4f01 8d47 867c4dd041e1",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Russia Pounds Kyiv Hours After Shenzhen Peace Declaration | Friday, November 20, 2026",
-   "date": "2026-11-20T10:47:03Z",
-   "duration": 691,
-   "description": "Russia fires more than 100 missiles and some 400 drones at Ukraine hours after the Shenzhen peace declaration, damaging three Kyiv bridges and leaving the grid extremely critical, the declaration's own text promises nuclear-risk dialogue with no timetable and no mention of Ukraine, Europe's leaders say they are ready to talk to Moscow while the EU summons Russia's envoy over damaged embassies, COP31 reaches its final day with fossil fuels stripped from the draft, oil edges up on tanker incidents and a strike on Riyadh as the IEA says Hormuz has changed energy markets for good, Asian markets head for their worst week since 2020 despite Anthropic's record IPO, Bangladesh counts arrests after…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795171541085-1b64cf39ba3b3.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Russia-Pounds-Kyiv-Hours-After-Shenzhen-Peace-Declaration--Friday--November-20--2026-e3snni6",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/129801222/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F1461aa14-4caf-2175-cd18-ca3287696395.m4a",
    "number": null
   },
   {
@@ -7997,20 +8011,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/Both-Tackles-Out--Anderson-Waiting-Colts-Walk-Into-Houston-Short-Handed--Indianapolis-Is-3-7--Thursday--November-19--2026-e3sm54b",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609694/podcast/play/129749579/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F24e6397f-4140-f7b3-2eff-f8bd5327d0c3.m4a",
-   "number": null
-  },
-  {
-   "id": "fastbreak:a73ff4ee 216a 4604 b653 89c06975f801",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Wednesday, November 18, 2026",
-   "date": "2026-11-19T06:10:15Z",
-   "duration": 1275,
-   "description": "Keyonte George scored 30 points with 10 assists as the Utah Jazz — 2-13 entering the night and missing Lauri Markkanen — beat the Lakers 109-97 in Los Angeles to end the league's longest winning streak at nine games, on a 12-game Wednesday when Boston blew a 17-point lead in Denver and Philadelphia opened up first place in the East at 13-3.\n Scores: Jazz 109, Lakers 97 · Nuggets 105, Celtics 101 · 76ers 121, Magic 116 · Heat 137, Bucks 130 · Grizzlies 124, Cavaliers 121 · Hawks 117, Thunder 112 · Mavericks 116, Warriors 94 · Rockets 119, Pacers 104 · Pistons 122, Pelicans 109 · Suns 128, Kings 107 · Bulls 137, Nets 107 · Wizards 103, Raptors 99.\n The deep dive: The top of the league wobbled…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795068562803-ca44ad08341e4.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Wednesday--November-18--2026-e3slm10",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/129734112/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2Fdfd1296e-bc2e-238c-9081-7efd30d48ccc.m4a",
    "number": null
   },
   {
@@ -13058,7 +13058,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15070,8 +15070,8 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 345,
-   "spotify_matches": 1
+   "episodes": 344,
+   "spotify_matches": 0
   },
   "approachable": {
    "ok": true,
@@ -15140,7 +15140,7 @@
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
    "episodes": 47,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "morningread": {
    "ok": true,
@@ -15163,8 +15163,8 @@
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 52,
-   "spotify_matches": 0
+   "episodes": 54,
+   "spotify_matches": 1
   },
   "marketread": {
    "ok": true,
@@ -15235,7 +15235,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 47,
+   "episodes": 48,
    "spotify_matches": 1
   },
   "blitz": {
@@ -15243,7 +15243,7 @@
    "feed": "https://anchor.fm/s/1196c5024/podcast/rss",
    "spotify_name": "The Blitz",
    "full_catalog": true,
-   "episodes": 26,
+   "episodes": 27,
    "spotify_matches": 1
   },
   "waiverwire": {
@@ -15252,7 +15252,7 @@
    "spotify_name": "The Waiver Wire",
    "full_catalog": true,
    "episodes": 28,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "celticsdaily": {
    "ok": true,
@@ -15268,7 +15268,7 @@
    "spotify_name": "Colts Daily",
    "full_catalog": true,
    "episodes": 23,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cfbdaily": {
    "ok": true,
@@ -15324,7 +15324,7 @@
    "spotify_name": "The Cover-Up",
    "full_catalog": true,
    "episodes": 24,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "coldopen": {
    "ok": true,
