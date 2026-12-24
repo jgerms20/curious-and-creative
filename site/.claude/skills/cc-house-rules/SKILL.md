@@ -20,10 +20,22 @@ Joshua shouldn't have to re-explain these. If a request conflicts with a rule, a
 - Team titles: Joshua McKenzie German, Founder & CEO (joshua@curiousandcreative.co); Janel Moore, Co-founder & COO.
 - The founder-experience sentence is replaced by a floating logo row labeled "Our founders' agency experience" (Levi's, Gatorade, DoorDash, DIRECTV, Sephora, MLB, BMW). Real SVGs live in `assets/logos/`; brands without a file render as a styled wordmark until Joshua supplies the official logo.
 - **SCAiL is removed** from the footer and About.
-- Photography is **Joshua German Photography, @joshuagermanphoto** (replaces @viewsbygerm).
+- Photography is **Views by Germ, @viewsbygerm** (Dec 24 brief; this reverses the brief Nov 19 rename to Joshua German Photography).
 - Every show card shows art: shows without a cover get the generated `CC.placeholderArt` cover (category color, show name).
 - **Podcast Services** (`pages/podcast-services.html`, Nov 25): partner-facing page inside Productions (not in the top nav; linked from Productions, the homepage capability strip, footer). Claim: "Better questions, on air." Stats only from verified data: "25+ shows", "280+ episodes of The Eclectic Polymath Podcast", "daily and weekly, produced fully in-house". Janel is not named on this page; Joshua may be.
 - Do not edit show entries in `data/shows.json`; Umar's data update lands separately.
+
+
+## Dec 24 brief (Joshua's company rundown): overrides anything below that conflicts
+- Source of truth: the "Curious & Creative — Company Rundown and Website Brief" (Dec 24, 2026). Descriptor, verbatim: "An AI-native creative services company." Tagline: "The best ideas begin with a question..." Hero headline "Curious first. Then creative." stays.
+- **Janel Moore is not public yet.** Never name her or her role in public copy (pages, meta, alt text, bylines). In the UI her shows group as "Originals" and the hub show as "The hub show"; `CC.PUBLIC_HOSTS` strips her from host lists; `hostsRaw` keeps the data for grouping. Joshua German is the public face: Founder & CEO.
+- Contact: admin@curiousandcreative.co, 803-391-9850, Los Angeles, CA (service area, no address). Instagram hub @curiousandcreative_; Polymath @eclectic_polymath; photography is **Views by Germ, @viewsbygerm** (a C&C service, not a separate company). Joshua's site: joshuamgerman.com.
+- Network families on the site: News & Reads / The Business of… / Culture / Sports (display mapping in cc.js; investigative shows show under Culture). Never hard-code show/episode counts: use `[data-stat]`, `[data-show-count]`, `[data-net-eps]`, which floor live data.
+- Partnerships: present the door, route to admin@, never publish prices.
+- Productions proof: the 10 Principles case study (`pages/10-principles.html`). Do not publish the client's budget figure.
+- Strategy: services per brief + Business Builder (Levels 0–2, higher in development; pilots Running Around Columbia and Bryan @freshkutsb). Luz Films is a prospect: never on the site.
+- SCAiL: at most one line in Joshua's bio. Use the real logo file (`assets/brand/cc-logo.png`, transparent), never a redrawn mark.
+- Visual system v2: ruled editorial section titles (no tilted pills), card-system colors (green #2F6B33, pink #C23878), radii 10/16px, dark "door" cards.
 
 ## Who's who
 - **Joshua German** and **Janel Moore** are the co-founders.

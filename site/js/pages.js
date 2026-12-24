@@ -222,7 +222,7 @@
     if (!host) return;
     const money = (c) => (c == null ? "" : `$${(c / 100).toFixed(c % 100 ? 2 : 0)}`);
     // the shop carries prints and art only
-    const GROUPS = [["prints", "Photo prints", "Joshua's photographs, printed to hang.", ["prints"]], ["art", "Art", "Original work from Janel and Joshua.", ["janel-art", "joshua-art"]]];
+    const GROUPS = [["prints", "Photo prints", "Joshua's photographs, printed to hang.", ["prints"]], ["art", "Art", "Original artwork.", ["janel-art", "joshua-art"]]];
     const itemHTML = (it) => {
       const href = it.buy_url || (it.status === "coming-soon" ? `mailto:admin@curiousandcreative.co?subject=${encodeURIComponent("Notify me: " + it.title)}` : "");
       const label = it.status === "sold-out" ? "Sold out" : it.status === "coming-soon" ? "Notify me" : it.price_cents != null ? `Buy · ${money(it.price_cents)}` : "See details";
@@ -253,7 +253,7 @@
   const sorter = (data, onPick) => {
     const counts = { joshua: 0, janel: 0, shared: 0, hybrid: 0, ai: 0 };
     data.shows.forEach((x) => CC.showTags(x).forEach((t) => counts[t]++));
-    const opts = [["all", "Everything", data.shows.length], ["shared", "Together", counts.shared], ["joshua", "Joshua", counts.joshua], ["janel", "Janel", counts.janel], ["hybrid", "Hybrid", counts.hybrid], ["ai", "AI-generated", counts.ai]];
+    const opts = [["all", "Everything", data.shows.length], ["shared", "Hub show", counts.shared], ["joshua", "Joshua", counts.joshua], ["janel", "Originals", counts.janel], ["hybrid", "Hybrid", counts.hybrid], ["ai", "AI-generated", counts.ai]];
     const el = document.createElement("div");
     el.className = "sorter";
     el.setAttribute("role", "group");
@@ -329,6 +329,8 @@
     if (!src) return;
     fetch(url("data/writing.json"), { cache: "no-cache" }).then((r) => (r.ok ? r.json() : null)).catch(() => null).then((w) => {
       w = w || { sources: [], posts: [] };
+      const pub = (x) => !/janel/i.test((x && x.author) || "");
+      w.sources = (w.sources || []).filter(pub); w.posts = (w.posts || []).filter(pub); w.letterboxd = (w.letterboxd || []).filter(pub);
       src.innerHTML = w.sources.map((s) => `<article class="wsrc" data-host="${esc(s.key)}">
         <span class="host-tag"><span class="host-dot"></span>${esc(s.author)}</span>
         <h3>${esc(s.title || `${s.author} on Substack`)}</h3>

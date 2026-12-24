@@ -31,20 +31,28 @@
     const leg = document.getElementById("leg-covers");
     if (leg) leg.innerHTML = ordered.slice(0, 12).map((s) => `<img src="${esc(CC.art(s))}" alt="" loading="lazy">`).join("");
 
-    // shows grouped by vertical: flagships first, then each category in the registry's order
-    const wall = document.getElementById("cover-wall");
-    if (!wall) return;
-    if (!ordered.length) { wall.hidden = true; return; }
-    const cats = CC.categories || {};
-    const groups = [["Flagships", ordered.filter(big)]].concat(
-      Object.entries(cats).map(([k, label]) => [label, ordered.filter((s) => !big(s) && s.category === k).concat(ordered.filter((s) => (big(s) || s.category !== k) && (s.also_in || []).includes(k)))]));
-    const rest = ordered.filter((s) => !big(s) && !cats[s.category] && !(s.also_in || []).some((k) => cats[k]));
-    if (rest.length) groups.push(["More shows", rest]);
-    // the real show cards, one swipeable row per vertical
-    wall.innerHTML = groups.filter(([, list]) => list.length).map(([label, list]) => `<section class="vert">
-      <div class="vert__head"><h3 class="vert__k">${esc(label)} <span>${list.length}</span></h3><a class="pill-more" href="${esc(CC.url("pages/shows.html"))}">See all →</a></div>
-      <div class="vert__cards">${list.map((s) => CC.showCard(s, data)).join("")}</div>
-    </section>`).join("");
+    // flagships as real show cards; everything else as families with counts (the full list lives on the Network page)
+    const flag = document.getElementById("flagrow");
+    if (flag) flag.innerHTML = ordered.filter(big).map((s) => CC.showCard(s, data)).join("");
+    const fams = document.getElementById("families");
+    if (fams) {
+      const cats = CC.categories || {};
+      fams.innerHTML = Object.entries(cats).map(([k, label]) => {
+        const list = (data.shows || []).filter((s) => s.tier === "secondary" && s.category === k);
+        if (!list.length) return "";
+        return `<li><a href="${esc(CC.url(`pages/shows.html#cat-${k}`))}"><span class="fams__covers" aria-hidden="true">${list.slice(0, 4).map((s) => `<img src="${esc(CC.art(s))}" alt="" loading="lazy">`).join("")}</span><b>${esc(label)}</b><small>${list.length} shows</small></a></li>`;
+      }).join("");
+    }
+  });
+
+  /* ---------------- live numbers (never hard-coded) ---------------- */
+  CC.ready.then((data) => {
+    const shows = (data.shows || []).length;
+    const eps = (data.shows || []).reduce((n, s) => n + (s.count || 0), 0);
+    const poly = ((data.byKey || {}).polymath || {}).count || 0;
+    const floor = (n, step) => (Math.floor(n / step) * step).toLocaleString("en-US") + "+";
+    const val = { shows: shows ? String(shows) : null, episodes: eps >= 100 ? floor(eps, 100) : null, polymath: poly >= 10 ? floor(poly, 10) : null };
+    document.querySelectorAll("[data-stat]").forEach((el) => { const v = val[el.dataset.stat]; if (v) el.textContent = v; });
   });
 
   /* ---------------- 4. the Studio: photo mosaic from photos.json ---------------- */
