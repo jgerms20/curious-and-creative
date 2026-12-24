@@ -1099,3 +1099,67 @@ a.ncard__latest:hover { text-decoration: underline; }
 .dshows img { width: 28px; height: 28px; border-radius: 7px; object-fit: cover; flex: 0 0 auto; }
 .dshows__all { color: rgba(255,255,255,.55) !important; font-size: .8rem !important; }
 @media (prefers-reduced-motion: reduce) { .dmenu__tog span::after { transition: none; } }
+
+/* =====================================================================
+   v2 (Dec 24, 2026): "AI-native creative services company"
+   Sharper, editorial, more professional. Card-system colors, real logo,
+   ruled section titles instead of tilted pills, tighter corners.
+   ===================================================================== */
+:root {
+  --wm-green: #2F6B33;          /* Joshua's card back */
+  --wm-pink: #C23878;           /* card-system pink */
+  --brand-green: #2F6B33;
+  --brand-pink: #C23878;
+  --paper: #FBFAF7;
+  --paper-2: #F2EFE8;
+  --card-r: 10px;
+  --box-r: 16px;
+}
+:root[data-theme="dark"] { --wm-green: #6FBF72; --wm-pink: #F06AA6; --paper-2: #1B181D; }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --wm-green: #6FBF72; --wm-pink: #F06AA6; } }
+
+/* the real logo, never a redrawn mark */
+.wordmark { display: inline-flex; align-items: center; }
+.wordmark__logo { display: block; height: 46px; width: auto; }
+.ftr__bar .wordmark__logo { height: 34px; }
+.drawer__top .wordmark__logo { height: 44px; }
+
+/* section titles: a ruled, editorial label in place of the tilted pill */
+.pill-title {
+  display: flex; align-items: center; gap: .6em;
+  background: none !important; color: var(--ink) !important;
+  padding: 0; border-radius: 0; transform: none;
+  font-size: clamp(1.5rem, 3vw, 2.4rem); font-stretch: 78%; letter-spacing: -.005em;
+}
+.pill-title::before { content: ""; flex: 0 0 auto; width: .62em; height: .62em; background: var(--rule, var(--ink)); }
+.pill-title--pink { --rule: var(--brand-pink); }
+.pill-title--green { --rule: var(--brand-green); }
+.pill-title--gold { --rule: var(--gold); }
+.pill-title--grape { --rule: var(--grape); }
+span.pill-title, .phead > .pill-title, .lhero .pill-title, .evfeat__copy .pill-title, .podfeat .pill-title, .webfeat .pill-title { font-size: .82rem; letter-spacing: .14em; font-stretch: 100%; font-weight: 850; }
+.evfeat__copy .pill-title, .legs-lab .pill-title, .mfo--dark .pill-title { color: #fff !important; }
+.pill-row { border-top: 2px solid var(--ink); padding-top: 1rem; margin-top: clamp(3rem, 7vw, 5rem); }
+
+/* buttons: squarer, heavier */
+.btn { border-radius: 8px; }
+
+/* footer: a full-width bar with the company line */
+.ftr__bar { border-radius: var(--box-r); }
+.ftr__meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .4rem 1.5rem; margin-top: .9rem; padding: 0 .25rem; font-size: .88rem; color: var(--ink-soft); }
+.ftr__meta b { color: var(--ink); }
+.ftr__meta a { border-bottom: 1px solid var(--line-strong); }
+.ftr__meta a:hover { color: var(--ink); border-color: currentColor; }
+@media (max-width: 640px) { .ftr__meta { justify-content: center; text-align: center; } }
+
+/* v2: Network page additions */
+.netstd { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 1rem; margin-top: clamp(2rem, 5vw, 3rem); padding-top: 1rem; border-top: 2px solid var(--ink); }
+.netstd__list { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem 2rem; flex: 1 1 640px; }
+.netstd__list b { display: block; font-weight: 900; font-stretch: 80%; text-transform: uppercase; font-size: 1.1rem; }
+.netstd__list span { color: var(--ink-soft); }
+@media (max-width: 760px) { .netstd__list { grid-template-columns: 1fr; } }
+.partner { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1.2rem 2rem; margin-top: clamp(3rem, 7vw, 5rem); padding: clamp(1.4rem, 4vw, 2.6rem); border-radius: var(--box-r); background: var(--box); color: #fff; }
+.partner .eyebrow { color: #F7D86A; }
+.partner__title { margin-top: .4rem; font-size: clamp(1.9rem, 4.4vw, 3.2rem); font-weight: 900; font-stretch: 72%; text-transform: uppercase; line-height: .92; }
+.partner p { margin-top: .6rem; max-width: 60ch; color: rgba(255,255,255,.82); }
+.logos__word--redbaron { font-stretch: 75%; text-transform: uppercase; letter-spacing: .02em; }
+.ftr { margin-left: auto; margin-right: auto; }

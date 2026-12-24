@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>The Curious &amp; Creative Company — Media network, productions, and strategy in Los Angeles</title>
-  <meta name="description" content="Curious & Creative is a Los Angeles creative company that runs a media network of shows and social channels, produces photography, video, and podcasts for clients, and helps brands and teams turn cultural insight and practical AI into work people can use." />
+  <title>Curious &amp; Creative — An AI-native creative services company in Los Angeles</title>
+  <meta name="description" content="Curious &amp; Creative is an AI-native creative services company in Los Angeles: a podcast network, a production company for events, photography, and video, and a strategy practice for brand, marketing, and advertising." />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://curiousandcreative.co/" />
   <meta property="og:title" content="Curious &amp; Creative" />
@@ -29,86 +29,115 @@
 <body data-page="index" data-root="./">
 <div data-cc="header"></div>
 
-<main id="main" class="home">
+<main id="main" class="home home--v2">
 
-  <!-- 1. PITCH + THE THREE LEGS -->
-  <section class="wrap intro" aria-labelledby="intro-h">
-    <div class="intro__copy">
-      <p class="intro__kicker"><span class="intro__mark" aria-hidden="true"></span>The Curious &amp; Creative Company</p>
-      <h1 class="intro__title" id="intro-h"><b>Curious first.</b> <span>Then creative.</span></h1>
-      <p class="intro__line">The best ideas begin with better questions. We are an AI-native creative company in Los Angeles: a media network, a production company, and a strategy practice.</p>
-      <div class="intro__actions">
-        <a class="btn btn--dark" href="#contact">Start an inquiry</a>
-        <a class="btn btn--ghost" href="pages/about.html">Who we are</a>
+  <!-- 1. HERO: what C&C is, in one screen -->
+  <section class="wrap hx" aria-labelledby="intro-h">
+    <div class="hx__copy">
+      <p class="hx__kicker">An AI-native creative services company <span aria-hidden="true">·</span> Los Angeles</p>
+      <h1 class="hx__title" id="intro-h"><b>Curious first.</b> <span>Then creative.</span></h1>
+      <p class="hx__tag">The best ideas begin with a question…</p>
+      <p class="hx__line">Three companies under one roof: a podcast network, a production company, and a strategy practice. Human-led, built on modern tools, with a person accountable for everything we ship.</p>
+      <div class="hx__actions">
+        <a class="btn btn--dark" href="#contact">Start a project</a>
+        <a class="btn btn--ghost" href="pages/10-principles.html">See our latest event</a>
       </div>
     </div>
-    <figure class="hero-duo">
-      <img src="assets/people/duo.jpg" alt="Joshua German and Janel Moore, founders of Curious &amp; Creative, standing in front of a bookshelf." fetchpriority="high" />
+    <figure class="hx__photo">
+      <img src="assets/people/duo.jpg" alt="The Curious &amp; Creative team in front of a wall of bookshelves." fetchpriority="high" />
     </figure>
+    <ul class="hx__stats" aria-label="Curious &amp; Creative in numbers">
+      <li><b data-stat="shows">30+</b><span>shows on the network</span></li>
+      <li><b data-stat="episodes">1,200+</b><span>published episodes</span></li>
+      <li><b>~70</b><span>guests at our latest production</span></li>
+      <li><b>LA</b><span>based, working everywhere</span></li>
+    </ul>
+  </section>
 
-    <ol class="legs" aria-label="The three parts of the company">
-      <li class="leg leg--network">
+  <!-- 2. THE THREE COMPANIES -->
+  <section class="wrap" aria-labelledby="doors-h">
+    <div class="pill-row"><h2 class="pill-title" id="doors-h">Three companies, one through-line</h2></div>
+    <ol class="doors">
+      <li class="door door--net">
         <a href="pages/shows.html">
-          <span class="leg__visual leg__covers" id="leg-covers" aria-hidden="true"></span>
-          <span class="leg__body">
-            <span class="leg__num" aria-hidden="true">01</span>
-            <h2 class="leg__title">Curious &amp; Creative Network</h2>
-            <span class="leg__sum">Original shows and the channels around them.</span>
-            <span class="leg__go">Explore <span aria-hidden="true">→</span></span>
+          <span class="door__media door__covers" id="leg-covers" aria-hidden="true"></span>
+          <span class="door__body">
+            <span class="door__num" aria-hidden="true">01</span>
+            <h3 class="door__title">Curious &amp; Creative Network</h3>
+            <p>A podcast network of <span data-stat="shows">30+</span> shows under one standard. Handmade flagships and focused daily beats.</p>
+            <span class="door__go">The Network <span aria-hidden="true">→</span></span>
           </span>
         </a>
       </li>
-      <li class="leg leg--studio">
+      <li class="door door--pro">
         <a href="pages/studio.html">
-          <span class="leg__visual"><img src="assets/photos/events-jmg_2228-sm.jpg" alt="" loading="lazy" /></span>
-          <span class="leg__body">
-            <span class="leg__num" aria-hidden="true">02</span>
-            <h2 class="leg__title">Curious &amp; Creative Productions</h2>
-            <span class="leg__sum">Events, photo and video, editing, podcasts, websites, and branding for clients.</span>
-            <span class="leg__go">Explore <span aria-hidden="true">→</span></span>
+          <span class="door__media"><img src="assets/photos/events-jmg_2228-sm.jpg" alt="" loading="lazy" /></span>
+          <span class="door__body">
+            <span class="door__num" aria-hidden="true">02</span>
+            <h3 class="door__title">Curious &amp; Creative Productions</h3>
+            <p>Events, photography, and video. Things that happen in real life: a brief and a date, met.</p>
+            <span class="door__go">Productions <span aria-hidden="true">→</span></span>
           </span>
         </a>
       </li>
-      <li class="leg leg--consult">
+      <li class="door door--str">
         <a href="pages/consultancy.html">
-          <span class="leg__visual leg__visual--strat"><span class="stratile" aria-hidden="true"><span class="stratile__k">Strategy</span><span class="stratile__big stratile__big--sm">Find the problem worth solving.</span></span></span>
-          <span class="leg__body">
-            <span class="leg__num" aria-hidden="true">03</span>
-            <h2 class="leg__title">Curious &amp; Creative Strategy</h2>
-            <span class="leg__sum">Research, forecasting, audiences, and campaigns for brands and teams.</span>
-            <span class="leg__go">Explore <span aria-hidden="true">→</span></span>
+          <span class="door__media door__type" aria-hidden="true"><span>Brand.</span><span>Campaigns.</span><span>Business Builder.</span></span>
+          <span class="door__body">
+            <span class="door__num" aria-hidden="true">03</span>
+            <h3 class="door__title">Curious &amp; Creative Strategy</h3>
+            <p>Brand, marketing, and advertising strategy. Senior-level thinking without the agency overhead.</p>
+            <span class="door__go">Strategy <span aria-hidden="true">→</span></span>
           </span>
         </a>
       </li>
     </ol>
-
-    <nav class="capstrip" aria-label="Podcast services">
-      <a class="capstrip__k" href="pages/podcast-services.html">Podcast services →</a>
-      <a href="pages/podcast-services.html#services">Show Development</a>
-      <a href="pages/podcast-services.html#services">End-to-End Production</a>
-      <a href="pages/podcast-services.html#services">Video Production Strategy</a>
-      <a href="pages/podcast-services.html#services">Marketing &amp; Audience Growth</a>
-      <a href="pages/podcast-services.html#services">Production Management</a>
-      <a href="pages/podcast-services.html#services">Training &amp; Consulting</a>
-    </nav>
   </section>
 
-  <!-- 2. SELECTED PROOF (company work only; renders nothing until cases exist) -->
+  <!-- 3. PROOF -->
+  <section class="wrap" id="proof" aria-labelledby="proof-h">
+    <div class="pill-row"><h2 class="pill-title pill-title--pink" id="proof-h">Recent proof</h2></div>
+    <div class="proof2">
+      <a class="proof2__case" href="pages/10-principles.html">
+        <span class="proof2__k">Productions · Case study</span>
+        <b class="proof2__title">10 Principles</b>
+        <span class="proof2__meta">LifeisaSims · Fluent, Culver City · Dec 12, 2026</span>
+        <span class="proof2__line">An invite-only design showcase for about 70 guests. We ran the full production: vendors, budget, run of show, load-in to strike.</span>
+        <span class="proof2__go">Read the case study →</span>
+      </a>
+      <div class="proof2__net">
+        <span class="proof2__k">Network · By the numbers</span>
+        <dl class="proof2__nums">
+          <div><dt>Shows</dt><dd data-stat="shows">30+</dd></div>
+          <div><dt>Episodes</dt><dd data-stat="episodes">1,200+</dd></div>
+          <div><dt>Eclectic Polymath</dt><dd data-stat="polymath">300+</dd></div>
+        </dl>
+        <a class="proof2__go" href="pages/shows.html">Every show →</a>
+      </div>
+      <a class="proof2__photo" href="pages/studio.html#photography">
+        <img src="assets/photos/events-jmg_2254.jpg" alt="A concert crowd under intersecting beams of stage light." loading="lazy" />
+        <span><span class="proof2__k">Photography · Views by Germ</span><b>Events and nightlife, hospitality, apparel.</b></span>
+      </a>
+    </div>
+  </section>
+
+  <!-- 3b. SELECTED WORK (case rail; renders nothing until cases exist) -->
   <section class="wrap" id="work" data-slot="cases" aria-labelledby="work-h">
     <div class="pill-row"><h2 class="pill-title" id="work-h">Selected work</h2></div>
     <div class="proof" id="proof-rail"></div>
   </section>
 
-  <!-- 3. THE NETWORK: shows by vertical -->
+  <!-- 4. THE NETWORK: flagships + families -->
   <section class="wrap" id="network" aria-labelledby="network-h">
     <div class="pill-row">
       <h2 class="pill-title pill-title--gold" id="network-h">Curious &amp; Creative Network</h2>
       <a class="pill-more" href="pages/shows.html">Every show →</a>
     </div>
-    <p class="sec-line">Original shows and the channels around them.</p>
-    <div class="verts" id="cover-wall" aria-label="Shows on the Network, by vertical"></div>
+    <p class="sec-line">Accuracy is the product. Entertainment is a principle, not a compromise. Humans set the standard.</p>
+    <div class="flagrow" id="flagrow" aria-label="Flagship shows"></div>
+    <ul class="fams" id="families" aria-label="Show families"></ul>
     <div class="net-foot">
-      <a class="btn btn--dark" href="pages/shows.html">Every show</a>
+      <a class="btn btn--dark" href="mailto:admin@curiousandcreative.co?subject=Network%20partnership">Advertise or partner with the network</a>
       <div class="nl" id="newsletter">
         <span class="eyebrow">The newsletter</span>
         <h3 class="nl__title">New shows and episodes, in your inbox</h3>
@@ -121,7 +150,7 @@
     </div>
   </section>
 
-  <!-- 4. THE STUDIO: photo mosaic + the six services -->
+  <!-- 5. PRODUCTIONS -->
   <section class="wrap" id="studio" aria-labelledby="studio-h">
     <div class="pill-row">
       <h2 class="pill-title pill-title--green" id="studio-h">Curious &amp; Creative Productions</h2>
@@ -129,87 +158,79 @@
     </div>
     <div class="mosaic" id="studio-mosaic"></div>
     <ul class="svc-chips" aria-label="Productions services">
-      <li><a href="pages/studio.html#events">Events</a></li>
-      <li><a href="pages/studio.html#photography">Photography &amp; Videography</a></li>
-      <li><a href="pages/studio.html#editing">Editing &amp; Post</a></li>
-      <li><a href="pages/studio.html#podcast">Podcast Production</a></li>
-      <li><a href="pages/studio.html#websites">Websites &amp; Branding</a></li>
-      <li><a href="pages/studio.html#packages">Packages</a></li>
+      <li><a href="pages/studio.html#events">Event production</a></li>
+      <li><a href="pages/studio.html#photography">Event &amp; nightlife photography</a></li>
+      <li><a href="pages/studio.html#photography">Hospitality &amp; restaurants</a></li>
+      <li><a href="pages/studio.html#photography">Apparel &amp; product</a></li>
+      <li><a href="pages/studio.html#editing">Content capture &amp; recaps</a></li>
+      <li><a href="pages/podcast-services.html">Podcast production</a></li>
     </ul>
-    <p class="sec-cta"><a class="btn" href="pages/studio.html">See Productions</a></p>
   </section>
 
-  <!-- 5. STRATEGY: needs-based offers -->
+  <!-- 6. STRATEGY -->
   <section class="wrap" id="consultancy" aria-labelledby="consult-h">
     <div class="pill-row">
       <h2 class="pill-title pill-title--grape" id="consult-h">Curious &amp; Creative Strategy</h2>
-      <a class="pill-more" href="pages/consultancy.html">What we do →</a>
+      <a class="pill-more" href="pages/consultancy.html">See Strategy →</a>
     </div>
-    <p class="sec-line">Research, forecasting, audiences, and campaigns for brands and teams.</p>
-    <div class="consult">
-      <a class="lab lab--strat" href="pages/consultancy.html">
-        <span class="stratile stratile--big"><span class="stratile__k">Strategy</span><span class="stratile__big">Find the problem worth solving. Then decide what to do next.</span></span>
-      </a>
-      <ol class="ways" aria-label="What we do">
-        <li><a href="pages/consultancy.html#offers"><span aria-hidden="true">A</span>Research &amp; Polling</a></li>
-        <li><a href="pages/consultancy.html#offers"><span aria-hidden="true">B</span>Forecasting</a></li>
-        <li><a href="pages/consultancy.html#offers"><span aria-hidden="true">C</span>Audience Strategy</a></li>
-        <li><a href="pages/consultancy.html#offers"><span aria-hidden="true">D</span>Campaign Strategy</a></li>
+    <div class="strat2">
+      <ol class="strat2__list" aria-label="Strategy services">
+        <li><a href="pages/consultancy.html#offers">Brand strategy &amp; positioning</a></li>
+        <li><a href="pages/consultancy.html#offers">Communications &amp; connections strategy</a></li>
+        <li><a href="pages/consultancy.html#offers">Campaign concepts &amp; content strategy</a></li>
+        <li><a href="pages/consultancy.html#offers">Marketing systems &amp; AI workflow enablement</a></li>
+        <li><a href="pages/consultancy.html#offers">Film &amp; entertainment marketing</a></li>
       </ol>
+      <a class="strat2__bb" href="pages/consultancy.html#builder">
+        <span class="proof2__k">New · For small businesses</span>
+        <b>Business Builder</b>
+        <span>From zero to an established brand, level by level: logo, site, and the starter kit; then systems; then growth.</span>
+        <span class="proof2__go">How it works →</span>
+      </a>
     </div>
-    <p class="sec-cta"><a class="btn btn--grape" href="pages/consultancy.html">See Strategy</a></p>
   </section>
 
-  <!-- 6. TEAM -->
+  <!-- 7. WHO'S BEHIND IT -->
   <section class="wrap" id="team" aria-labelledby="team-h">
-    <div class="pill-row">
-      <h2 class="pill-title pill-title--pink" id="team-h">The team</h2>
-      <a class="pill-more" href="pages/about.html">Our story →</a>
-    </div>
-    <div class="team">
-      <article class="founder">
-        <img class="founder__photo" src="assets/people/joshua.jpg" alt="Portrait of Joshua German" loading="lazy" />
-        <h3 class="founder__name">Joshua McKenzie German</h3>
-        <p class="founder__role">Founder &amp; CEO</p>
-        <p>Creative strategy, production, editorial.</p>
-        <nav aria-label="Joshua German elsewhere"><a href="mailto:joshua@curiousandcreative.co">joshua@curiousandcreative.co</a><a href="https://joshuamgerman.com" target="_blank" rel="noopener">Website</a><a href="https://www.linkedin.com/in/joshua-german/" target="_blank" rel="noopener">LinkedIn</a></nav>
-      </article>
-      <article class="founder">
-        <img class="founder__photo" src="assets/people/janel.jpg" alt="Portrait of Janel Moore" loading="lazy" />
-        <h3 class="founder__name">Janel Moore</h3>
-        <p class="founder__role">Co-founder &amp; COO</p>
-        <p>Technology, finance, campaigns, and host of Too Much to Tweet.</p>
-        <nav aria-label="Janel Moore elsewhere"><a href="https://www.linkedin.com/in/janel-moore/" target="_blank" rel="noopener">LinkedIn</a><a href="pages/shows.html#tmtt">Too Much to Tweet</a></nav>
-      </article>
-    </div>
-  </section>
-
-  <!-- 6b. FOUNDER EXPERIENCE (its own section, never mixed with company work) -->
-  <section class="wrap" id="founder-experience" aria-labelledby="fx-h">
-    <div class="fx">
-      <h2 class="fx__label" id="fx-h">Our founders&#39; agency experience</h2>
-      <ul class="logos" aria-label="Brands our founders worked on at agencies">
-        <li><span class="logos__word logos__word--levis">Levi&#39;s</span></li>
-        <li><span class="logos__word logos__word--gatorade">Gatorade</span></li>
-        <li><img src="assets/logos/doordash.svg" alt="DoorDash" loading="lazy" /></li>
-        <li><span class="logos__word logos__word--directv">DIRECTV</span></li>
-        <li><span class="logos__word logos__word--sephora">Sephora</span></li>
-        <li><img src="assets/logos/mlb.svg" alt="MLB" loading="lazy" /></li>
-        <li><img src="assets/logos/bmw.svg" alt="BMW" loading="lazy" /></li>
-      </ul>
+    <div class="pill-row"><h2 class="pill-title pill-title--pink" id="team-h">Led by Joshua German</h2><a class="pill-more" href="pages/about.html">About us →</a></div>
+    <div class="lead2">
+      <img class="lead2__photo" src="assets/people/joshua.jpg" alt="Portrait of Joshua German" loading="lazy" />
+      <div class="lead2__copy">
+        <p class="lead2__role">Founder &amp; CEO</p>
+        <p class="lead2__bio">Strategist, producer, photographer, and host of The Eclectic Polymath Podcast. Formerly a senior connections strategist at TBWA\Chiat\Day LA, with earlier strategy roles at Wieden+Kennedy and Goodby Silverstein &amp; Partners.</p>
+        <p class="lead2__links"><a href="mailto:joshua@curiousandcreative.co">joshua@curiousandcreative.co</a><a href="https://joshuamgerman.com" target="_blank" rel="noopener">joshuamgerman.com</a><a href="https://www.linkedin.com/in/joshua-german/" target="_blank" rel="noopener">LinkedIn</a></p>
+      </div>
+      <div class="lead2__xp">
+        <h3 class="fx__label">Agency experience</h3>
+        <ul class="logos" aria-label="Brands Joshua worked on at agencies">
+          <li><span class="logos__word logos__word--levis">Levi&#39;s</span></li>
+          <li><span class="logos__word logos__word--gatorade">Gatorade</span></li>
+          <li><img src="assets/logos/doordash.svg" alt="DoorDash" loading="lazy" /></li>
+          <li><span class="logos__word logos__word--directv">DIRECTV</span></li>
+          <li><span class="logos__word logos__word--sephora">Sephora</span></li>
+          <li><span class="logos__word logos__word--redbaron">Red Baron</span></li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <!-- 7. CONTACT -->
+  <!-- 8. CONTACT -->
   <section class="wrap" id="contact" aria-labelledby="contact-h">
     <div class="pill-row"><h2 class="pill-title" id="contact-h">Contact</h2></div>
     <div class="contact">
-      <p class="contact__intro">Tell us what you're building.</p>
+      <div class="contact__intro">
+        <p class="contact__big">Tell us what you&#39;re building.</p>
+        <ul class="contact__lines">
+          <li><a href="mailto:admin@curiousandcreative.co">admin@curiousandcreative.co</a></li>
+          <li><a href="tel:+18033919850">803-391-9850</a></li>
+          <li>Los Angeles, CA</li>
+          <li><a href="https://www.instagram.com/curiousandcreative_/" target="_blank" rel="noopener">Instagram @curiousandcreative_</a></li>
+        </ul>
+      </div>
       <div class="contact__side">
         <div class="contact__form" id="inquiry">
           <p class="contact__fallback"><a class="btn btn--dark" href="pages/contact.html">Start an inquiry</a></p>
         </div>
-        <p class="contact__mail">Or email <a href="mailto:admin@curiousandcreative.co">admin@curiousandcreative.co</a></p>
       </div>
     </div>
   </section>

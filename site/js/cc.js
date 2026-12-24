@@ -44,12 +44,12 @@
   // nav: true = top nav (in order); footer: false = search and drawer only
   const PAGES = [
     { label: "Home", href: "index.html", footer: false, words: "home front page latest" },
-    { label: "About", href: "pages/about.html", nav: true, words: "about our story who joshua janel founders co-founders team company" },
+    { label: "About", href: "pages/about.html", nav: true, words: "about our story who joshua german founder ceo team company" },
     { label: "Our Standards", href: "pages/manifesto.html", nav: true, words: "our standards manifesto mission ai-native ai native taste standards accuracy journalism principles corrections request a show ideas" },
     { label: "Network", full: "Curious & Creative Network", group: "cc", href: "pages/shows.html", nav: true, menu: "shows", words: "the network media network shows podcasts social channels hosts curious + creative network listen episodes spotify apple youtube flagship regular culture news reads sports industry jazz riff morning read la daily global read business of hollywood fast break gamecocks daily columbia zeitgeist opening bell tech read primetime political read bracketology cut and sew cover-up cold open cooked books following the money investigative journalism" },
     { label: "Productions", full: "Curious & Creative Productions", group: "cc", href: "pages/studio.html", nav: true, words: "productions curious and creative productions events event planning event production event coverage packages branding brand identity content the studio production photography event coverage events videography video editing podcast production websites website build hire work with us" },
     { label: "Strategy", full: "Curious & Creative Strategy", group: "cc", href: "pages/consultancy.html", nav: true, words: "strategy consulting consultancy research data polling surveys forecasting forecast trends audience campaign brand strategy cultural strategy culture audience content systems podcast strategy ai workflow ai enablement training gen alpha intelligence lab research cultural opportunity sprint ai workflow audit podcast strategy sprint fractional creative strategy" },
-    { label: "Shop", nav: true, href: "pages/shop.html", words: "shop store buy order prints art artwork janel joshua" },
+    { label: "Shop", nav: true, href: "pages/shop.html", words: "shop store buy order prints art artwork joshua" },
     { label: "Contact", href: "pages/contact.html", nav: true, words: "contact email inquiry hello hire work with us pitch guest press request a show" },
     { label: "Podcast Services", footer: false, href: "pages/podcast-services.html", words: "podcast services start a podcast podcast production company show development end-to-end production video production strategy marketing audience growth production management training consulting workshops partner hire" },
     { label: "Archive", footer: false, href: "pages/archive.html", words: "archive every episode all back catalog history" },
@@ -72,7 +72,7 @@
 
   /* ---------------- chrome: header / drawer / search / footer ---------------- */
   const navLink = (href, label) => {
-    const here = page && (href === `pages/${page}.html` || (page === "index" && href === "index.html") || (page === "podcast-services" && href === "pages/studio.html") || ((page === "writing" || page === "videos") && href === "pages/consultancy.html") || (page === "archive" && href === "pages/shows.html"));
+    const here = page && (href === `pages/${page}.html` || (page === "index" && href === "index.html") || ((page === "podcast-services" || page === "10-principles") && href === "pages/studio.html") || ((page === "writing" || page === "videos") && href === "pages/consultancy.html") || (page === "archive" && href === "pages/shows.html"));
     return `<a href="${url(href)}"${here ? ' aria-current="page"' : ""}>${label}</a>`;
   };
   // a nav item with a dropdown panel (filled once the data loads); opens on hover or keyboard focus
@@ -88,11 +88,11 @@
 
   // the hamburger drawer: seven sections, each folding in its sub-pages (Nov 13 consolidation)
   const MENU = [
-    { label: "About", href: "pages/about.html", kids: [["Our story", "pages/about.html#about-story-h"], ["The team", "pages/about.html#team"], ["Founders' experience", "pages/about.html#about-xp-h"]] },
+    { label: "About", href: "pages/about.html", kids: [["Our story", "pages/about.html#about-story-h"], ["Joshua German", "pages/about.html#team"], ["Agency experience", "pages/about.html#about-xp-h"]] },
     { label: "Our Standards", href: "pages/manifesto.html", kids: [["The manifesto", "pages/manifesto.html"], ["How the Network holds to it", "pages/manifesto.html#standards"], ["Request a show", "pages/manifesto.html#request"]] },
     { label: "Curious & Creative Network", href: "pages/shows.html", shows: true, kids: [["All shows", "pages/shows.html#shows-list"], ["Network map", "pages/shows.html#network"], ["Newsletter", "pages/shows.html#newsletter"]] },
-    { label: "Productions", href: "pages/studio.html", kids: [["Events", "pages/studio.html#events"], ["Photography", "pages/studio.html#photography"], ["Editing & post", "pages/studio.html#editing"], ["Podcast services", "pages/podcast-services.html"], ["Websites & branding", "pages/studio.html#websites"], ["Packages", "pages/studio.html#packages"]] },
-    { label: "Strategy", href: "pages/consultancy.html", kids: [["What we do", "pages/consultancy.html#offers"], ["Research we build", "pages/consultancy.html#lab"], ["How we work", "pages/consultancy.html#engage"]], pov: [["Writing", "pages/writing.html"], ["Videos", "pages/videos.html"]] },
+    { label: "Productions", href: "pages/studio.html", kids: [["Events", "pages/studio.html#events"], ["Case study: 10 Principles", "pages/10-principles.html"], ["Photography", "pages/studio.html#photography"], ["Editing & post", "pages/studio.html#editing"], ["Podcast services", "pages/podcast-services.html"], ["Websites & branding", "pages/studio.html#websites"], ["Packages", "pages/studio.html#packages"]] },
+    { label: "Strategy", href: "pages/consultancy.html", kids: [["What we do", "pages/consultancy.html#offers"], ["Business Builder", "pages/consultancy.html#builder"], ["Research we build", "pages/consultancy.html#lab"], ["How we work", "pages/consultancy.html#engage"]], pov: [["Writing", "pages/writing.html"], ["Videos", "pages/videos.html"]] },
     { label: "Shop", href: "pages/shop.html", note: "Prints and art" },
     { label: "Contact", href: "pages/contact.html", note: "admin@curiousandcreative.co" },
   ];
@@ -113,7 +113,7 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="hdr" id="hdr">
       <div class="hdr__bar wrap">
-        <a class="wordmark" href="${url("index.html")}" aria-label="The Curious &amp; Creative Company — home"><span class="the">The</span><span class="g">Curious</span><span class="a">&amp;</span><span class="p">Creative</span><span class="co">Co.</span></a>
+        <a class="wordmark" href="${url("index.html")}" aria-label="Curious &amp; Creative, home"><img class="wordmark__logo" src="${url("assets/brand/cc-logo-sm.png")}" alt="Curious &amp; Creative" width="76" height="42"></a>
         <button class="hdr__search" type="button" data-open-search aria-haspopup="dialog">${icon.search}<span>Discover anything</span><kbd>/</kbd></button>
         <nav class="hdr__links" aria-label="Primary">${navHTML()}</nav>
         <button class="icon-btn hdr__search-mobile" type="button" data-open-search aria-label="Search">${icon.search}</button>
@@ -125,25 +125,30 @@
   const footer = `
     <footer class="ftr wrap">
       <div class="ftr__bar">
-        <a class="wordmark" href="${url("index.html")}"><span class="the">The</span><span class="g">Curious</span><span class="a">&amp;</span><span class="p">Creative</span><span class="co">Co.</span></a>
+        <a class="wordmark" href="${url("index.html")}" aria-label="Curious &amp; Creative, home"><img class="wordmark__logo" src="${url("assets/brand/cc-logo-sm.png")}" alt="Curious &amp; Creative" width="76" height="42"></a>
         <nav class="ftr__links" aria-label="Footer">${PAGES.filter((p) => p.footer !== false).map((p) => `<a href="${url(p.href)}">${fullName({ label: p.label })}</a>`).join("")}</nav>
-        <p class="ftr__copy">© ${new Date().getFullYear()} The Curious &amp; Creative Company</p>
+        <p class="ftr__copy">© ${new Date().getFullYear()} Curious &amp; Creative</p>
       </div>
-      <p class="ftr__sign">Built curious. Made creative. · <a href="${url("backstage/")}" style="opacity:.7">Team</a></p>
+      <div class="ftr__meta">
+        <p><b>An AI-native creative services company.</b> Los Angeles, CA.</p>
+        <p><a href="mailto:admin@curiousandcreative.co">admin@curiousandcreative.co</a> · <a href="tel:+18033919850">803-391-9850</a> · <a href="https://www.instagram.com/curiousandcreative_/" target="_blank" rel="noopener">Instagram @curiousandcreative_</a></p>
+      </div>
+      <p class="ftr__sign">The best ideas begin with a question… · <a href="${url("backstage/")}" style="opacity:.7">Team</a></p>
     </footer>`;
 
   const drawer = `
     <div class="scrim" data-close-drawer></div>
     <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
       <div class="drawer__top">
-        <a class="wordmark" href="${url("index.html")}"><span class="the" style="color:#fff">The</span><span class="g" style="color:#5BD36B">Curious</span><span class="a">&amp;</span><span class="p" style="color:#FF6FB0">Creative</span><span class="co">Co.</span></a>
+        <a class="wordmark" href="${url("index.html")}" aria-label="Curious &amp; Creative, home"><img class="wordmark__logo" src="${url("assets/brand/cc-logo-sm.png")}" alt="Curious &amp; Creative" width="76" height="42"></a>
         <button class="icon-btn" type="button" data-close-drawer aria-label="Close menu">${icon.close}</button>
       </div>
       <nav class="drawer__nav" aria-label="Menu">${drawerNav()}</nav>
       <div class="drawer__social">
         <a href="mailto:admin@curiousandcreative.co">Email us</a>
         <a href="${url("index.html#newsletter")}">Newsletter</a>
-        <a href="https://joshuamgerman.com" target="_blank" rel="noopener">joshuamgerman.com</a>
+        <a href="https://www.instagram.com/curiousandcreative_/" target="_blank" rel="noopener">Instagram</a>
+        <a href="tel:+18033919850">803-391-9850</a>
       </div>
     </aside>
     <div class="search" id="search" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
@@ -351,13 +356,13 @@
   CC.hostGroup = (s) => {
     if (s && s.ai === "full") return "ai";
     if (isHybrid(s)) return "hybrid";
-    const h = ((s && s.hosts) || []).join(" ").toLowerCase();
+    const h = ((s && (s.hostsRaw || s.hosts)) || []).join(" ").toLowerCase();
     const jo = h.includes("joshua"), ja = h.includes("janel");
     return jo && ja ? "shared" : ja ? "janel" : "joshua";
   };
   // every group a show belongs to, for the sorter (a hybrid also counts under its host)
   CC.showTags = (s) => {
-    const h = ((s && s.hosts) || []).join(" ").toLowerCase();
+    const h = ((s && (s.hostsRaw || s.hosts)) || []).join(" ").toLowerCase();
     const t = new Set([CC.hostGroup(s)]);
     if (h.includes("joshua") && !h.includes("janel")) t.add("joshua");
     if (h.includes("janel") && !h.includes("joshua")) t.add("janel");
@@ -366,11 +371,13 @@
   const firstName = (n) => (n || "").split(" ")[0];
   CC.showByline = (s) => {
     if (!s) return "";
-    if (isHybrid(s)) return `Hybrid · ${(s.hosts || []).map(firstName).join(" & ") || "Joshua"} + AI`;
+    if (isHybrid(s)) return `Hybrid · ${CC.PUBLIC_HOSTS(s.hosts).map(firstName).join(" & ") || "Joshua"} + AI`;
     if (s.ai === "full") return "AI-generated";
     return CC.HOST_LABEL[CC.hostGroup(s)];
   };
-  CC.HOST_LABEL = { joshua: "Joshua", janel: "Janel", shared: "Joshua & Janel", ai: "AI-generated", hybrid: "Hybrid · human + AI" };
+  CC.HOST_LABEL = { joshua: "Joshua", janel: "Original", shared: "The hub show", ai: "AI-generated", hybrid: "Hybrid · human + AI" };
+  // public copy names Joshua only (Dec 24 brief); other hosts stay in the data for grouping
+  CC.PUBLIC_HOSTS = (hosts) => (hosts || []).filter((h) => !/janel/i.test(h));
   CC.showHref = (s) => url(s && s.page ? s.page : `pages/shows.html#${s && s.key}`);
   // a designed cover for a show whose art hasn't come through yet: never a blank card
   const PH_COLORS = { news: ["#46C7E8", "#141115"], culture: ["#EC3F8E", "#FFFFFF"], industry: ["#8E6FE0", "#FFFFFF"], sports: ["#37B34A", "#141115"] };
@@ -439,15 +446,18 @@
     const regList = ((registry && registry.shows) || []).filter((s) => s.active !== false); // active:false = off the network, pages kept
     const reg = Object.fromEntries(regList.map((s) => [s.key, s]));
     const fetched = Object.fromEntries((data.shows || []).map((s) => [s.key, s]));
-    CC.categories = (registry && registry.categories) || {};
+    // public families (Dec 24 brief): News & Reads / The Business of… / Culture / Sports.
+    // Display-only: the registry's own categories stay as Umar maintains them.
+    CC.categories = { news: "News & Reads", industry: "The Business of…", culture: "Culture", sports: "Sports" };
+    const FAMILY = { investigative: "culture" };
     data.shows = regList.length ? regList.map((r) => {
       const s = fetched[r.key] || { count: 0, spotify_url: r.spotify && `https://open.spotify.com/show/${r.spotify}` };
       return { ...s, key: r.key, kind: r.kind || s.kind, ai: r.ai || s.ai, tier: r.tier || s.tier || "primary", feature: r.feature ?? s.feature, flagship: r.flagship ?? s.flagship,
         name: r.name || s.name, short: r.short || s.short, tagline: r.tagline || s.tagline, about: r.about || s.about, hosts: r.hosts || s.hosts, principal: r.principal || s.principal,
-        category: r.category, also_in: r.also_in || [], cadence: r.cadence, archive: r.archive ?? s.archive, spotify_url: s.spotify_url || r.spotify_url || (r.spotify && `https://open.spotify.com/show/${r.spotify}`) };
+        category: FAMILY[r.category] || r.category, also_in: r.also_in || [], cadence: r.cadence, archive: r.archive ?? s.archive, spotify_url: s.spotify_url || r.spotify_url || (r.spotify && `https://open.spotify.com/show/${r.spotify}`) };
     }) : data.shows || [];
     const pagesOf = (showPages && showPages.pages) || {};
-    data.shows.forEach((s) => { s.page = pagesOf[s.key]; if (!s.art) { s.art = CC.placeholderArt(s); s.artPlaceholder = true; } });
+    data.shows.forEach((s) => { s.hostsRaw = s.hosts; s.hosts = CC.PUBLIC_HOSTS(s.hosts); s.page = pagesOf[s.key]; if (!s.art) { s.art = CC.placeholderArt(s); s.artPlaceholder = true; } });
     const live = new Set(data.shows.map((s) => s.key));
     data.episodes = (data.episodes || []).filter((e) => live.has(e.show));
     const allPhotos = (photos && photos.photos) || [];
@@ -458,6 +468,7 @@
     data.secondary = data.shows.filter((x) => x.tier === "secondary");
     // counts quoted in copy come from the data, so they never go stale
     document.querySelectorAll("[data-show-count]").forEach((el) => { el.textContent = data.shows.length; });
+    { const eps = data.shows.reduce((n, s) => n + (s.count || 0), 0); if (eps >= 100) document.querySelectorAll("[data-net-eps]").forEach((el) => { el.textContent = (Math.floor(eps / 100) * 100).toLocaleString("en-US") + "+"; }); }
     document.querySelectorAll("[data-show-episodes]").forEach((el) => { const n = (data.byKey[el.dataset.showEpisodes] || {}).count; if (n) el.textContent = n; });
     CC.isPrimary = (k) => (data.byKey[k] || {}).tier !== "secondary";
     CC.data = data;
@@ -514,7 +525,7 @@
     const soon = (s) => !s.archive && !s.count && s.kind !== "youtube";
 
     // makers on the inner orbit
-    const makers = { joshua: [...at(150, 200), "Joshua", "assets/people/joshua.jpg"], janel: [...at(150, 340), "Janel", "assets/people/janel.jpg"], ai: [...at(165, 90), "AI-generated"] };
+    const makers = { joshua: [...at(150, 200), "Joshua", "assets/people/joshua.jpg"], janel: [...at(150, 340), "Originals"], ai: [...at(165, 90), "AI-generated"] };
 
     // flagships across the upper orbit: Joshua's on the left, the shared flagship at the top, Janel's on the right
     const flag = data.shows.filter((s) => s.tier !== "secondary");
@@ -569,9 +580,9 @@
     }).join("");
     const makerNodes = Object.entries(makers).map(([k, [x, y, name, src]]) => (k === "ai"
       ? `<g class="web__node web__node--ai" data-node="ai" tabindex="0" aria-label="AI-generated"><circle cx="${x}" cy="${y}" r="34"/><path transform="translate(${x} ${y}) scale(.85)" d="M0-22 5-5 22 0 5 5 0 22-5 5-22 0-5-5Z"/>${text(x, y - 46, "web__label", name)}</g>`
-      : `<a class="web__node web__node--host" href="${url("pages/about.html")}" data-node="${k}" aria-label="${name}"><clipPath id="wp${k}"><circle cx="${x}" cy="${y}" r="34"/></clipPath><circle class="web__ring" cx="${x}" cy="${y}" r="38"/><image href="${esc(url(src))}" x="${x - 34}" y="${y - 34}" width="68" height="68" clip-path="url(#wp${k})" preserveAspectRatio="xMidYMid slice"/>${text(x, y + 56, "web__label", name)}</a>`)).join("");
+      : `<a class="web__node web__node--host" href="${url("pages/about.html")}" data-node="${k}" aria-label="${name}"><clipPath id="wp${k}"><circle cx="${x}" cy="${y}" r="34"/></clipPath><circle class="web__ring" cx="${x}" cy="${y}" r="38"/>${src ? `<image href="${esc(url(src))}" x="${x - 34}" y="${y - 34}" width="68" height="68" clip-path="url(#wp${k})" preserveAspectRatio="xMidYMid slice"/>` : `<circle cx="${x}" cy="${y}" r="34" class="web__noart"/>${text(x, y + 6, "web__initials", "C&C")}`}${text(x, y + 56, "web__label", name)}</a>`)).join("");
     const hub = `<g class="web__hub"><clipPath id="whub"><circle cx="${C[0]}" cy="${C[1]}" r="58"/></clipPath><circle class="web__hub-glow" cx="${C[0]}" cy="${C[1]}" r="86"/><circle class="web__hub-ring" cx="${C[0]}" cy="${C[1]}" r="63"/><image href="${esc(url("assets/brand/cc-logo.jpg"))}" x="${C[0] - 58}" y="${C[1] - 58}" width="116" height="116" clip-path="url(#whub)" preserveAspectRatio="xMidYMid slice"/></g>`;
-    return `<svg class="web web--orbit" viewBox="0 0 ${W} ${H}" role="img" aria-label="Curious &amp; Creative Network: ${data.shows.length} shows. Flagships orbit Joshua and Janel; ${regular.length} regular shows orbit their categories.">${stars}${orbits}${edges}${makerNodes}${planetNodes}${openNode}${flagNodes}${hub}</svg>`;
+    return `<svg class="web web--orbit" viewBox="0 0 ${W} ${H}" role="img" aria-label="Curious &amp; Creative Network: ${data.shows.length} shows. Flagships orbit their hosts; ${regular.length} regular shows orbit their categories.">${stars}${orbits}${edges}${makerNodes}${planetNodes}${openNode}${flagNodes}${hub}</svg>`;
   };
   CC.wireNetwork = (root) => {
     const svg = root.querySelector(".web");
