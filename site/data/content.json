@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T19:01:34Z",
+ "generated_at": "2026-12-24T23:39:13Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -232,7 +232,7 @@
    "feed": "https://anchor.fm/s/119157f24/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/0eKxqwy7sMDyNXkCRR2IMN",
    "feed_title": "Once Upon a Time in Harlem",
-   "description": "Once Upon a Time in Harlem is a deep-dive documentary podcast about the Harlem Renaissance — one person, one place, or one thing at a time. The poets and pianists, yes, but also the librarian who introduced them to each other, the numbers banker who paid for the prizes, the salon where the arguments happened, and the ballroom where the dance was invented. Inspired by William and David Greaves' film of the same name. A Curious & Creative production.",
+   "description": "Once Upon a Time in Harlem is a deep-dive documentary podcast about the Harlem Renaissance — one person, one place, or one thing at a time. The poets and pianists, yes, but also the librarian who introduced them to each other, the numbers banker who paid for the prizes, the salon where the arguments happened, and the ballroom where the dance was invented. Inspired by William and David Greaves' film of the same name. A Curious + Creative production.",
    "complete": true,
    "art": "assets/art/harlem.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47058065/47058065-1792877027478-e10b06672d3e3.jpg",
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-23T10:46:56Z",
-   "count": 59
+   "latest": "2026-12-24T20:41:32Z",
+   "count": 60
   },
   {
    "key": "ladaily",
@@ -339,8 +339,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-   "latest": "2026-12-23T10:45:58Z",
-   "count": 57
+   "latest": "2026-12-24T20:53:34Z",
+   "count": 58
   },
   {
    "key": "globalread",
@@ -366,8 +366,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
-   "latest": "2026-12-23T10:42:27Z",
-   "count": 55
+   "latest": "2026-12-24T20:48:07Z",
+   "count": 56
   },
   {
    "key": "marketread",
@@ -420,8 +420,8 @@
    "complete": true,
    "art": "assets/art/nyread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
-   "latest": "2026-12-23T11:24:54Z",
-   "count": 30
+   "latest": "2026-12-24T20:57:38Z",
+   "count": 31
   },
   {
    "key": "columbiaread",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-22T09:33:30Z",
-   "count": 49
+   "latest": "2026-12-24T20:34:58Z",
+   "count": 50
   },
   {
    "key": "blitz",
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-21T04:57:33Z",
-   "count": 27
+   "latest": "2026-12-24T20:33:10Z",
+   "count": 28
   },
   {
    "key": "coltsdaily",
@@ -709,8 +709,8 @@
    "complete": true,
    "art": "assets/art/coltsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-   "latest": "2026-12-22T23:06:33Z",
-   "count": 24
+   "latest": "2026-12-24T13:24:27Z",
+   "count": 25
   },
   {
    "key": "cfbdaily",
@@ -789,8 +789,8 @@
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
-   "latest": "2026-12-21T03:21:59Z",
-   "count": 33
+   "latest": "2026-12-24T20:36:36Z",
+   "count": 34
   },
   {
    "key": "gamecockshoops",
@@ -863,8 +863,8 @@
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
    "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
-   "latest": "2026-12-16T13:27:00Z",
-   "count": 4
+   "latest": "2026-12-24T20:23:00Z",
+   "count": 5
   },
   {
    "key": "coverup",
@@ -974,6 +974,117 @@
  ],
  "episodes": [
   {
+   "id": "nyread:ba583b3c c62b 4ed3 bf6a a5f2f0da4744",
+   "show": "nyread",
+   "kind": "episode",
+   "title": "Thursday, December 24, 2026",
+   "date": "2026-12-24T20:57:38Z",
+   "duration": 1020,
+   "description": "Christmas Eve in New York arrives with a flood watch through Christmas morning and the heaviest rain this morning, plus the Get Home Safe federal agenda from Rep. Grace Meng and Mayor Mamdani, Governor Hochul signing the data center pause into law, a criminal probe at St. John's Episcopal Hospital, a missing Brooklyn nightclubgoer found dead in Newtown Creek, the city's 2027 Legionnaires' plan after 13 deaths in 2026, a small Hudson Valley earthquake, and Christmas Eve caroling, the Nutcracker, and the Rockettes.\n • The Christmas Eve storm is here — https://www.nyc.gov/site/em/about/press-releases/20261222_pr-NYCEM-Issues-TA-Ahead-Of-Heavy-Rain-And-Gusty-Winds.page?utm_source=chatgpt.com\n •…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798145834467-2551af597e4cd.jpg",
+   "url": "https://open.spotify.com/episode/3Gve3H4JYqGQ2QwxWENSGP",
+   "spotify_url": "https://open.spotify.com/episode/3Gve3H4JYqGQ2QwxWENSGP",
+   "audio": "https://anchor.fm/s/119608a14/podcast/play/132158088/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fc91b4bd2-d4fe-ef71-c83a-dc58f364d98a.m4a",
+   "number": null
+  },
+  {
+   "id": "ladaily:e6ec788c edff 4c46 b85f 2654bb2a2cb9",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Thursday, December 24, 2026",
+   "date": "2026-12-24T20:53:34Z",
+   "duration": 1225,
+   "description": "Luka Doncic leaves the Lakers' 132-110 loss to Denver with a right quad contusion and his Christmas Day status against LeBron James and the 76ers is in doubt, the Police Commission bars pretext stops for nine minor violations, a court ruling could spare thousands of permanent housing programs, Governor-elect Becerra names former LAUSD leader Karla Estrada as California's first education commissioner, Kaiser and its nurses dispute a post-strike lockout, Erewhon sets its Palisades return, and the Clippers finally win one.\n Plus the expanded what's-on segment: Las Posadas' final night on Olvera Street, the Nutcracker at the Dolby and the Nutcracker Suite downtown, Die Hard in 70mm and Home…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798145593870-f8f464cfeda1d.jpg",
+   "url": "https://open.spotify.com/episode/6A26XniMPkIfa0p0lkAj2C",
+   "spotify_url": "https://open.spotify.com/episode/6A26XniMPkIfa0p0lkAj2C",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/132157951/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F8603ab40-4b4e-982e-ef98-ece098401919.m4a",
+   "number": null
+  },
+  {
+   "id": "globalread:073736f1 87fe 4c16 b1df 397a836ac91c",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "US Monitors Christmas Ceasefire in Ukraine | Thursday, December 24, 2026",
+   "date": "2026-12-24T20:48:07Z",
+   "duration": 1370,
+   "description": "The United States launches a monitoring mechanism for the Christmas ceasefire in Ukraine as drone strikes kill two inside Russia, Israeli strikes kill five in Gaza, the Saudi-led coalition intercepts a Houthi missile, two tankers are attacked off Basra, Hezbollah pauses its protests for Christmas, the UN names a caretaker leader, Washington and Beijing extend their trade truce, and Kyiv premieres a Christmas Eve ballet in a theatre a Russian drone already hit.\n • US launches monitoring mechanism for Christmas ceasefire in Ukraine — https://www.reuters.com/world/europe/us-monitor-christmas-ceasefire-ukraine-kyiv-says-2026-12-24/\n • Ukrainian drone strikes kill two in Russia, governors say…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1798145268032-10e6830d674da8.jpg",
+   "url": "https://open.spotify.com/episode/50CrJMszDya4iORxdyxqCi",
+   "spotify_url": "https://open.spotify.com/episode/50CrJMszDya4iORxdyxqCi",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/132157757/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Ff9d2b64c-3994-9ce6-1c9e-b6d3cac4d825.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:565de1bf 4770 4845 bf98 e913ad948915",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Thursday, December 24, 2026",
+   "date": "2026-12-24T20:41:32Z",
+   "duration": 848,
+   "description": "President Trump signs the first comprehensive farm bill since 2018 at Mar-a-Lago and talks about working with the incoming Democratic Congress, Washington and Beijing extend the trade truce to July 2027, inflation runs hot while growth holds at 4.3 percent, the Dow closes back above 50,000, a Christmas ceasefire takes hold in Ukraine, Winter Storm Arabella reaches the East Coast, and today is the Justice Department's Epstein records deadline.\n Stories: The farm bill is law · Washington and Beijing extend the trade truce · Inflation hot, growth strong, jobs steady · The Dow back above 50,000 · A Christmas ceasefire in Ukraine (developing) · Winter Storm Arabella · The Epstein deadline · And…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798144868936-78da6d23d41f18.jpg",
+   "url": "https://open.spotify.com/episode/3MuR02hNx6Z1fgboaFbpuw",
+   "spotify_url": "https://open.spotify.com/episode/3MuR02hNx6Z1fgboaFbpuw",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/132157516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F61eb1677-b234-f7c6-dcf1-45a54d920021.m4a",
+   "number": null
+  },
+  {
+   "id": "gamecocksdaily:c8478b62 bf4c 4b55 95c1 2ae4ddda60be",
+   "show": "gamecocksdaily",
+   "kind": "episode",
+   "title": "A Paris-Era Record 98, While No. 1 Stays Perfect: South Carolina Is 11-2 | Wednesday, December 23, 2026",
+   "date": "2026-12-24T20:36:36Z",
+   "duration": 731,
+   "description": "South Carolina's men scored a Lamont Paris-era record 98 points in Tuesday's 98-62 rout of North Carolina Central to reach 11-2, while the No. 1 women sit at 15-0 and football counts down to the Birmingham Bowl.\n Inside: the men's 98-62 win over NC Central and what the Paris-era scoring high, 24 assists, and 38 bench points actually mean / the deep segment on whether offense can be this team's identity / the women at 15-0 and No. 1, home for Gardner-Webb on Dec. 28 before SEC play opens against Alabama on New Year's Eve / football: six days to the Birmingham Bowl vs. East Carolina, the settled opt-out list, Sellers playing and returning, and the Jason Barnes hire / Around Carolina: a…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1798144577161-e5457338860ba8.jpg",
+   "url": "https://open.spotify.com/episode/1eIyM7ryvW2nCziX9KVaVF",
+   "spotify_url": "https://open.spotify.com/episode/1eIyM7ryvW2nCziX9KVaVF",
+   "audio": "https://anchor.fm/s/1196d625c/podcast/play/132157334/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F0dca94fa-2325-26c8-924d-412e282aaded.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:1f007c74 c40c 4362 bf65 ac6fab1d0821",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Murray's 39 and Denver's 22 Threes Rout the Lakers as Doncic Exits Hurt, and Flagg Scores 39 in Sacramento | Wednesday, December 23, 2026",
+   "date": "2026-12-24T20:34:58Z",
+   "duration": 1314,
+   "description": "Jamal Murray scored 39 points and Denver hit a season-high 22 three-pointers to rout the Lakers 132-110 in Los Angeles, on a night the Lakers also lost Luka Doncic to a right quad contusion in the third quarter. Cooper Flagg scored 39 in Sacramento, Boston needed overtime to beat Portland for its tenth straight win, and Chicago's bench set a franchise record in Miami. All 15 games from the full pre-Christmas slate, the standouts, the streaks and injuries, and the Christmas Day slate ahead.\n Stories: Murray's 39 and Denver's 22 threes · Doncic's quad contusion (developing) · Flagg's 39 in Sacramento · Boston 107, Portland 104 in overtime · Miller's 35 in Orlando · Harden passes Isiah Thomas…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798144477213-af5b7171ae2a8.jpg",
+   "url": "https://open.spotify.com/episode/4mbqtg0aDbsC9ma52KNwxJ",
+   "spotify_url": "https://open.spotify.com/episode/4mbqtg0aDbsC9ma52KNwxJ",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/132157275/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F2c100a1e-08b4-68b5-1a0c-c9a9d92219e3.m4a",
+   "number": null
+  },
+  {
+   "id": "celticsdaily:3ce0efdb 2e3d 415d 9744 f7784430d6ee",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Celtics Beat the Trail Blazers 107-104 in Overtime: Tatum's Clutch Finish, Boston Is 22-8 | Wednesday, December 23, 2026",
+   "date": "2026-12-24T20:33:10Z",
+   "duration": 1030,
+   "description": "The Boston Celtics beat the Portland Trail Blazers 107-104 in overtime at TD Garden on Wednesday night, surviving an 11-point halftime hole and a six-point deficit with 67 seconds left in regulation. Jayson Tatum scored 26 points, tying the game with a step-through layup at the end of the fourth, kicking to Baylor Scheierman for the go-ahead triple in overtime, and banking in the dagger three for a 101-95 lead. Paul George added 21 points, Neemias Queta returned from his knee contusion with 17 points and 16 rebounds, and Derrick White grabbed the offensive rebound that ended it. Deni Avdija led Portland, playing without Damian Lillard, Ja Morant, and Shaedon Sharpe, with 27 points, 12…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798144372056-ea802f1b7edc3.jpg",
+   "url": "https://open.spotify.com/episode/06JvaBO8a6kZxyL0AKlJ1j",
+   "spotify_url": "https://open.spotify.com/episode/06JvaBO8a6kZxyL0AKlJ1j",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/132157210/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fe896de43-2950-bfac-94cd-b9cd9720552e.m4a",
+   "number": null
+  },
+  {
+   "id": "cutandsew:2wjk3g7kmqsaWUowvOTXgc",
+   "show": "cutandsew",
+   "kind": "episode",
+   "title": "Armani's First Owners Are Official: L'Oréal Takes 10 Percent | Wednesday, December 23, 2026",
+   "date": "2026-12-24T20:23:00Z",
+   "duration": 821,
+   "description": "",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
+   "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
+   "spotify_video": false
+  },
+  {
    "id": "brazil:ce20cbd7 e1e2 45b4 ab03 d3c505786c49",
    "show": "brazil",
    "kind": "episode",
@@ -1027,6 +1138,20 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Clint-Eastwood-Died-at-96-and-the-Trend-Board-Became-His-Filmography--Wednesday--December-23--2026-e3uv7fv",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/132144063/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F02c66abc-1fc9-cfad-9ad2-ea48972d57e8.m4a",
+   "number": null
+  },
+  {
+   "id": "coltsdaily:e6085661 7cae 4d0b ac62 896b6c3ec4e6",
+   "show": "coltsdaily",
+   "kind": "episode",
+   "title": "Two More Starters Done: A Thinned Defense Gets Burrow Next, Indianapolis Is 4-10 | Thursday, December 24, 2026",
+   "date": "2026-12-24T13:24:27Z",
+   "duration": 741,
+   "description": "Indianapolis is 4-10 and eliminated, and Thursday is the confirmed fallout: CJ Allen and Grover Stewart are on season-ending injured reserve, Justin Walley is in concussion protocol, Alec Pierce is unlikely to play again in 2026, and Spencer Shrader's extension is worth $15.6 million through 2029, all with Joe Burrow and the league's top passing offense coming to Lucas Oil Stadium on Saturday.\n Segments: the Allen and Stewart IR news, Wednesday's practice report, the deep segment on a defense that has lost its middle, and the look-ahead to Cincinnati.\n Unofficial and independent; not affiliated with the Indianapolis Colts or the NFL.\n Part of the Curious & Creative network. Back with the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1798118636235-85d983fb4391c8.jpg",
+   "url": "https://open.spotify.com/episode/40F2VuWdvss9JnYuUXqbgj",
+   "spotify_url": "https://open.spotify.com/episode/40F2VuWdvss9JnYuUXqbgj",
+   "audio": "https://anchor.fm/s/119609694/podcast/play/132135853/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F29562100-1a3a-2491-7875-18eff798f94b.m4a",
    "number": null
   },
   {
@@ -1122,8 +1247,8 @@
    "duration": 1271,
    "description": "A flood watch covers all five boroughs tonight as the Christmas Eve storm bears down on peak holiday travel, City Hall releases 91,000 more September 11th records, a $2 million anti-hate campaign launches amid the subway safety fight, Washington ends federal funding for social adult day care, today is the deadline on Albany's data center bill, the teachers union sues over a pension clawback, the attorney general sues the Empower ride app for its records, and a fifteen-year-old dies subway surfing on the J train.\n • Christmas Eve storm and flood watch over holiday travel — https://www.newyorkexplained.com/briefs/2026-12-23/\n • City Hall releases 91,000 additional September 11th records —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798025071654-a347a6e8838858.jpg",
-   "url": "https://open.spotify.com/episode/0jIYKokwkifVpWxrzjIE1o",
-   "spotify_url": "https://open.spotify.com/episode/0jIYKokwkifVpWxrzjIE1o",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Wednesday--December-23--2026-e3usk24",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/132058628/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F71a6e16e-daf3-4640-9af1-af8ab9132c66.m4a",
    "number": null
   },
@@ -1136,8 +1261,8 @@
    "duration": 1356,
    "description": "President Trump tells Israel's new prime minister there is no immediate plan for Iran and confirms the end of nearly four billion dollars in annual aid, as a Christmas storm bears down on the middle of the country. Plus: the Red Cross headquarters is sold to the president's own library foundation; consumer confidence gives back November; Nvidia is downgraded and proposes renting its chips; Oakland's former mayor is convicted on all counts; SpaceX catches the whole rocket; two state House races are decided in court and by concession; and Clint Eastwood dies at ninety-six.\n In today's brief:\n • No Immediate Plan for Iran, and No More Aid —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798022772013-e18d3cc3c923f8.jpg",
-   "url": "https://open.spotify.com/episode/4BoxG8UkxZk9t5gMlexuOq",
-   "spotify_url": "https://open.spotify.com/episode/4BoxG8UkxZk9t5gMlexuOq",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Wednesday--December-23--2026-e3usi2f",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/132056591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F606e2f08-7d21-22c4-c177-be3326243409.m4a",
    "number": null
   },
@@ -1150,8 +1275,8 @@
    "duration": 1233,
    "description": "Clint Eastwood, the Hollywood icon and Oscar-winning director, has died at 96 — plus Mayor Raman and Controller Mejia open a Project Homekey investigation into why only 60% of 3,106 publicly funded homes are occupied, a Metro E Line train and a Metro bus collide in Exposition Park, California fines 30 mortgage lenders $15.75 million over wildfire survivors' insurance payouts, king tides take over the shoreline through Saturday, West Hollywood's daytime attacks reach the City Council, and the Kings score nine goals while UCLA and USC both win with 82.\n Plus the expanded what's-on segment: Die Hard in 70mm at the Egyptian tonight, Clippers-Warriors at the Intuit Dome, Jane Monheit at Blue…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798022736004-80337abef62178.jpg",
-   "url": "https://open.spotify.com/episode/0RLmJLl0J9Wh1J3WrninNL",
-   "spotify_url": "https://open.spotify.com/episode/0RLmJLl0J9Wh1J3WrninNL",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Wednesday--December-23--2026-e3usi1r",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/132056571/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F66d1723b-3c59-d45d-9278-54b61c709ad7.m4a",
    "number": null
   },
@@ -1164,8 +1289,8 @@
    "duration": 735,
    "description": "Russia launched one of its heaviest missile attacks in weeks on Ukraine hours before the first Christmas ceasefire, killing at least fourteen. Also today: a camp attack in Sanaa kills seventeen as the Houthis and the Saudi-backed government trade blame, Trump tells Eisenkot there is no immediate plan on Iran, the EU and IMF send Ukraine fresh billions, Hezbollah blocks roads across Lebanon, Nepal brings home four fallen peacekeepers, India's mine recovery stalls underwater, South Korean students march on parliament, and Portugal raises a national cyber alert.\n • Russia launches a heavy missile attack on Ukraine hours before the Christmas ceasefire —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1798022511850-a55dca7e9b11d8.jpg",
-   "url": "https://open.spotify.com/episode/7jPVtsyLx2lVmlWRHHdFhb",
-   "spotify_url": "https://open.spotify.com/episode/7jPVtsyLx2lVmlWRHHdFhb",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Russia-Pounds-Ukraine-Hours-Before-Christmas-Ceasefire--Wednesday--December-23--2026-e3ushp5",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/132056293/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Fdd97edef-9104-aad0-c140-c42890233a7c.m4a",
    "number": null
   },
@@ -1178,8 +1303,8 @@
    "duration": 671,
    "description": "Asked on Tuesday whether he will sign the AI chip export-controls bill that Congress passed without a single no vote — 331 to 0 in the House, unanimously in the Senate — President Trump answered, \"We'll see,\" and told the Wall Street Journal the bill could harm the U.S. chips industry. By Wednesday morning, Beijing was reported to be weighing broad new rare-earth export restrictions, including a possible outright ban, in retaliation, with the January 10 truce expiry approaching.\n Stories covered today: Trump's \"We'll see\" on the chip bill and the veto-override math (Reuters, Dec 22) —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798018020954-6e29e451e92e18.jpg",
-   "url": "https://open.spotify.com/episode/7GqYgd0LkBwqVBdQSMiLHM",
-   "spotify_url": "https://open.spotify.com/episode/7GqYgd0LkBwqVBdQSMiLHM",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Wednesday--December-23--2026-e3usee0",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/132052864/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2Ff285e681-6fc7-f176-4af0-ae67244f609b.m4a",
    "number": null
   },
@@ -1444,8 +1569,8 @@
    "duration": 1210,
    "description": "San Antonio proved the most dangerous weapon in the NBA might be the system itself, winning big in Milwaukee with Victor Wembanyama watching from the bench. On the same night, Luka Doncic's 39 lifted the Lakers past Indiana 109-108 for a fifth straight win, and Devin Booker's 40 led Phoenix in Minnesota, with Norman Powell also dropping 40 in Miami's win over Chicago.\n Finals: Lakers 109, Pacers 108 · Suns 119, Timberwolves 113 · Heat 128, Bulls 122 · Spurs 118, Bucks 103 · Nuggets 126, Clippers 88 · Magic 136, Kings 103 · Cavaliers 107, Knicks 100 · Hornets 107, 76ers 96 · Nets 112, Trail Blazers 95 · Grizzlies 102, Pelicans 90\n The deep segment: how the Spurs keep winning without their…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1797931992786-881d21c67dbbd.jpg",
-   "url": "https://open.spotify.com/episode/3GeWkYkmQEuyll9CXXpdAV",
-   "spotify_url": "https://open.spotify.com/episode/3GeWkYkmQEuyll9CXXpdAV",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Doncics-39-Lifts-the-Lakers-Past-Indiana-for-a-Fifth-Straight-Win--and-Bookers-40-Leads-Phoenix-in-Minnesota--Monday--December-21--2026-e3uq3ks",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/131976284/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fc491ba8a-824c-ffae-61df-b997774621b1.m4a",
    "number": null
   },
@@ -1738,8 +1863,8 @@
    "duration": 1147,
    "description": "The Boston Celtics beat the Detroit Pistons 118-115 at TD Garden on Sunday night, surviving a 14-point first-quarter hole and a one-point game in the final 30 seconds. Jayson Tatum scored 35 points with nine rebounds, 14 of them in the fourth quarter, including threes at 1:10 and with 13 seconds left that closed the game out. Paul George shot Boston back into it with 30 points on 12-of-18 shooting, Mitchell Robinson added 12 points, 11 rebounds, and five blocks off the bench, and Boston won the glass 52-37. Daniss Jenkins led Detroit, playing without Cade Cunningham and Jalen Duren, with 23 points. Boston is 21-8, best in the East, winners of nine straight.\n Inside: Detroit's 16-0…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1797829025348-d0c8f4afaf342.jpg",
-   "url": "https://open.spotify.com/episode/0kTlG1TtuW3yD1H3ZFJ5uk",
-   "spotify_url": "https://open.spotify.com/episode/0kTlG1TtuW3yD1H3ZFJ5uk",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Pistons-118-115-Tatums-Late-Threes-Close-It-Out--Boston-Is-21-8--Sunday--December-20--2026-e3umsij",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/131870739/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F524b8732-bb96-d58d-e045-4030b4cc2a7a.m4a",
    "number": null
   },
@@ -1752,8 +1877,8 @@
    "duration": 1260,
    "description": "No. 1 South Carolina 114, Notre Dame 81 in Las Vegas: a wire-to-wire, 33-point rout of a top-five team on the second night of a back-to-back. Agot Makeer scored a career-high 23, the Gamecocks hit 14 three-pointers and outrebounded Notre Dame 47-22, and the perfect start runs to 15-0.\n Inside: what decided it (the 37-point second quarter, eight threes in the period, and a 60-37 halftime lead) / Makeer's second career high in four days, Tessa Johnson's 20, Joyce Edwards' 19 and Chloe Kitts' 16-minute double-double / Hannah Hidalgo's 28 and why the shape of her night tells the story / what a perfect Players Era weekend means for the season / Look Forward: Gardner-Webb on Dec. 28, the men's…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1797823293901-896965654ddeb.jpg",
-   "url": "https://open.spotify.com/episode/3NlEeYxZXjlqaVWI82wIXL",
-   "spotify_url": "https://open.spotify.com/episode/3NlEeYxZXjlqaVWI82wIXL",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Makeers-Career-High-23-Buries-Notre-Dame--Bowl-Week-Arrives-Next-South-Carolina-Is-15-0--Sunday--December-20--2026-e3ummss",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/131864924/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F7ba7647a-898f-0d16-63f5-27f63f375f48.m4a",
    "number": null
   },
@@ -3025,7 +3150,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -5951,7 +6076,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -7622,48 +7747,6 @@
    "number": null
   },
   {
-   "id": "globalread:b3aca9bd 1510 4145 8291 ec031b405f64",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Russian Corvette Sinks at Benghazi After Suspected Drone Attack | Monday, November 23, 2026",
-   "date": "2026-11-23T10:38:20Z",
-   "duration": 1440,
-   "description": "A Russian corvette sinks in Benghazi after a suspected sea drone attack; COP31 collapses with no deal; the AI sell-off goes global; a Russian strike on Dymer kills at least ten; two more supertankers ablaze near Hormuz; drones kill five children in Khartoum; Indonesia's factory fire toll rises; Israel's coalition talks end without a deal; and BepiColombo arrives at Mercury.\n Timestamps:\n 0:13 Welcome and the day's headlines\n 1:16 Russian corvette Merkury sinks at Benghazi (developing)\n 4:06 COP31 collapses with no deal\n 7:28 AI sell-off goes global; Nikkei falls 5%\n 10:24 Russian strike on Dymer kills at least 10\n 12:59 Tankers ablaze near Hormuz; the diesel shortage\n 15:27 Drones kill five…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795430282003-09438425832a7.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Russian-Corvette-Sinks-at-Benghazi-After-Suspected-Drone-Attack--Monday--November-23--2026-e3ss4pa",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/129945834/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F733847db-6e21-3a9b-8720-5bca0fdd24e3.m4a",
-   "number": null
-  },
-  {
-   "id": "morningread:0b175b36 244c 4f3d bbbb b57ab9718724",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Monday, November 23, 2026",
-   "date": "2026-11-23T10:36:22Z",
-   "duration": 835,
-   "description": "Iran says two more supertankers hit mines east of Hormuz and the president says he is inclined to strike Iran again after the new year, while oil barely moves. Plus: Delta's weight-and-balance outage delays more than 1,600 flights on the first weekend of the Thanksgiving rush; stock futures bounce after Wall Street's worst week since March 2020 as the Treasury secretary warns the Fed against over-tightening; the intelligence chief confirms the Nvidia-linked Megaspeed probe; a classified memo restricts the US-Canada defence relationship; a checkout breach copies card numbers and security codes; Florida's record crest arrives; and the Army and a court race two clocks in Iowa.\n Timestamps:\n…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795430167060-62291446e3673.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Monday--November-23--2026-e3ss4n1",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/129945761/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F9b76f287-2924-8729-c3f4-439d48d115ef.m4a",
-   "number": null
-  },
-  {
-   "id": "ladaily:f69d5734 df3d 4fb2 bb85 fcb8838c9c98",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Monday, November 23, 2026",
-   "date": "2026-11-23T10:33:01Z",
-   "duration": 1020,
-   "description": "Deadline day in Los Angeles: public comment on the Sepulveda Transit Corridor's rail-yard sites closes today with Congresswoman Rivas's request for an extension to January still unanswered on Metro's own page. The king-tide Coastal Flood Advisory is in effect from 3 a.m., with forecast peaks of 8.2 to 8.6 feet Wednesday and Thursday; Chiquita Canyon's fight escalates to a demand for long-term relocation for every Val Verde and Castaic resident who wants to leave; the Council starts the special-election roadmap for Raman's District 4 seat; District 9 stays at 87 votes with a Wednesday 5 p.m. cure deadline and county certification planned for Friday; Pathway Home brings 26 people indoors in…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795429940578-286675ac6f338.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Monday--November-23--2026-e3ss4ik",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/129945620/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2Ff60019d8-4f2f-a9ea-8169-98d8edb96f81.m4a",
-   "number": null
-  },
-  {
    "id": "polymath:1e606778 7206 43b2 a93a 6fbc30a4e048",
    "show": "polymath",
    "kind": "episode",
@@ -7858,20 +7941,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/129867167/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F7acba0ea-67ed-9cf5-ec2b-edad0aaa6124.m4a",
    "number": "279"
-  },
-  {
-   "id": "fastbreak:d156b85e 1b16 4f23 9f49 165559c94031",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Friday, November 20, 2026",
-   "date": "2026-11-21T06:41:57Z",
-   "duration": 1457,
-   "description": "James Harden scored 51 points — his 26th career 50-point game, passing Kobe Bryant for third in NBA history — as Cleveland beat Indiana 128-119 on a nine-game NBA Cup Friday that also saw Shai Gilgeous-Alexander score 40 in a Thunder comeback and Franz Wagner hit a game-winner for Orlando in Brooklyn.\n Scores: Hawks 111, Hornets 97 · Magic 113, Nets 111 · Cavaliers 128, Pacers 119 · Raptors 105, Pistons 102 · Wizards 98, Bulls 94 · Thunder 126, Pelicans 120 · Suns 111, Jazz 101 · Nuggets 133, Rockets 124 · Lakers 106, Kings 104.\n The deep dive: Fifty-one at thirty-seven — Harden passes Kobe on the 50-point list, what it means for Cleveland, and a Cup picture that snapped into focus across…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795243279670-26e009093b44f.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Friday--November-20--2026-e3sp4tk",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/129847668/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-21%2F2eb7dd78-a67c-6835-2cba-0cb740c0c4d7.m4a",
-   "number": null
   },
   {
    "id": "polymath:8555e773 6989 4482 a36a 2ab8eb58c739",
@@ -10001,20 +10070,6 @@
    "number": null
   },
   {
-   "id": "gamecocksdaily:88d0f1a7 5760 4811 b444 74cd7eafd71d",
-   "show": "gamecocksdaily",
-   "kind": "episode",
-   "title": "One Win From a Bowl, Revenge Next: South Carolina Is 5-3 | Sunday, November 1, 2026",
-   "date": "2026-11-01T13:39:38Z",
-   "duration": 1232,
-   "description": "South Carolina is 5-3 and one win from a bowl after the 42-25 statement at Oklahoma, and now Texas A&M comes to Williams-Brice on Saturday, November 7 (3 p.m. ET, ESPN) with last year's 31-30 heartbreak still fresh.\n Inside: what the Oklahoma win changes and the full Texas A&M preview / the news block: Matt Fuller's likely season-ending injury and the backfield plan, Troy Pikes' first-half suspension, and the turnover warning / the deep segment on Dylan Stewart against a struggling Marcel Reed / the road ahead to Arkansas, Georgia, and Clemson.\n Unofficial and independent; not affiliated with the University of South Carolina or the SEC.\n Part of the Curious & Creative network. Back with the…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1793808120409-326e3fc06a471.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/One-Win-From-a-Bowl--Revenge-Next-South-Carolina-Is-5-3--Sunday--November-1--2026-e3rhsf3",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1196d625c/podcast/play/128561059/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2F393bcc7e-fc33-5379-f29b-1ddb843ada9b.m4a",
-   "number": null
-  },
-  {
    "id": "coltsdaily:f50a6e5b 20f9 4700 891b 0518a8944334",
    "show": "coltsdaily",
    "kind": "episode",
@@ -10488,20 +10543,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms200/episodes/Friday--October-30--2026-e3rdd16",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dae0c/podcast/play/128414182/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F14f86d8e-a1a8-9b33-72a1-a3b77edf3188.m4a",
-   "number": null
-  },
-  {
-   "id": "nyread:2857e14d 040c 43a1 8fdd ad5329173b0b",
-   "show": "nyread",
-   "kind": "episode",
-   "title": "Thursday, October 29, 2026",
-   "date": "2026-10-30T01:37:05Z",
-   "duration": 1300,
-   "description": "City Hall cancels the $225 million joint public safety training facility, SNAP shoppers get 40 percent more in Health Bucks, and early voting surges — plus the five ballot questions, the Third Avenue redesign, new MTA fare gates, the Chinatown jail ruling, and the 2027 minimum wage freeze.\n Stories: Public safety training facility cancelled • Health Bucks increase • Early voting surge • Five ballot questions • Third Avenue redesign • MTA fare gates • Chinatown jail late-night work halted • Minimum wage freeze • Halloween, the clocks, and marathon Sunday\n Part of the Curious & Creative network. Back tomorrow morning.",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1793324178566-6f7a1f9b892ee.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Thursday--October-29--2026-e3rcljb",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119608a14/podcast/play/128390187/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F0eb19533-9e32-fa21-22ee-7ada47bad765.m4a",
    "number": null
   },
   {
@@ -15273,7 +15314,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 59,
+   "episodes": 60,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -15281,7 +15322,7 @@
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 57,
+   "episodes": 58,
    "spotify_matches": 1
   },
   "globalread": {
@@ -15289,7 +15330,7 @@
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 55,
+   "episodes": 56,
    "spotify_matches": 1
   },
   "marketread": {
@@ -15305,7 +15346,7 @@
    "feed": "https://anchor.fm/s/119608a14/podcast/rss",
    "spotify_name": "The New York Read",
    "full_catalog": true,
-   "episodes": 30,
+   "episodes": 31,
    "spotify_matches": 1
   },
   "columbiaread": {
@@ -15361,7 +15402,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 49,
+   "episodes": 50,
    "spotify_matches": 1
   },
   "blitz": {
@@ -15385,7 +15426,7 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 27,
+   "episodes": 28,
    "spotify_matches": 1
   },
   "coltsdaily": {
@@ -15393,8 +15434,8 @@
    "feed": "https://anchor.fm/s/119609694/podcast/rss",
    "spotify_name": "Colts Daily",
    "full_catalog": true,
-   "episodes": 24,
-   "spotify_matches": 0
+   "episodes": 25,
+   "spotify_matches": 1
   },
   "cfbdaily": {
    "ok": true,
@@ -15417,7 +15458,7 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
-   "episodes": 33,
+   "episodes": 34,
    "spotify_matches": 1
   },
   "gamecockshoops": {
@@ -15434,15 +15475,15 @@
    "spotify_name": "The Political Read",
    "full_catalog": true,
    "episodes": 47,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cutandsew": {
    "ok": true,
    "feed": null,
    "spotify_name": "The Business of Fashion",
    "full_catalog": false,
-   "episodes": 4,
-   "spotify_matches": 4
+   "episodes": 5,
+   "spotify_matches": 5
   },
   "coverup": {
    "ok": true,
