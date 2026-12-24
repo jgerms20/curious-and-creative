@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T11:45:39Z",
+ "generated_at": "2026-12-24T19:01:34Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -205,12 +205,12 @@
    "feed": "https://anchor.fm/s/11714b104/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/4tAY78JV37aIgmJ2d1iF3w",
    "feed_title": "God is Brazilian",
-   "description": "God is Brazilian — and once you understand the country, you'll know why they say it.\nDeep dives into the biggest, loudest, most contradictory country in the Americas: its epic history, its megacities (São Paulo, Rio, Salvador), its music — samba, pagode, bossa nova, and the artists who defied a dictatorship — its money (Pix and the fintech revolution), its scandals, its Black resistance, and its rise as a 21st-century global power.\nEvery topic arrives as a pair: one episode in English, one in Português, released together.\nHosted by Joshua German. Part of the Curious & Creative network.",
+   "description": "God is Brazilian — and once you understand the country, you'll know why they say it.\nDeep dives into the biggest, loudest, most contradictory country in the Americas: its epic history, its megacities (São Paulo, Rio, Salvador), its music — samba, pagode, bossa nova, and the artists who defied a dictatorship — its money (Pix and the fintech revolution), its scandals, its Black resistance, and its rise as a 21st-century global power.\nEvery topic arrives as a pair: one episode in English, one in Português, released together.\nHosted by Joshua German. Part of the Curious + Creative network.",
    "complete": true,
    "art": "assets/art/brazil.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/46721993/46721993-1796513323758-5ce88b836b2948.jpg",
-   "latest": "2026-12-21T16:29:57Z",
-   "count": 56
+   "latest": "2026-12-24T16:58:53Z",
+   "count": 58
   },
   {
    "key": "harlem",
@@ -232,7 +232,7 @@
    "feed": "https://anchor.fm/s/119157f24/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/0eKxqwy7sMDyNXkCRR2IMN",
    "feed_title": "Once Upon a Time in Harlem",
-   "description": "Once Upon a Time in Harlem is a deep-dive documentary podcast about the Harlem Renaissance — one person, one place, or one thing at a time. The poets and pianists, yes, but also the librarian who introduced them to each other, the numbers banker who paid for the prizes, the salon where the arguments happened, and the ballroom where the dance was invented. Inspired by William and David Greaves' film of the same name. A Curious + Creative production.",
+   "description": "Once Upon a Time in Harlem is a deep-dive documentary podcast about the Harlem Renaissance — one person, one place, or one thing at a time. The poets and pianists, yes, but also the librarian who introduced them to each other, the numbers banker who paid for the prizes, the salon where the arguments happened, and the ballroom where the dance was invented. Inspired by William and David Greaves' film of the same name. A Curious & Creative production.",
    "complete": true,
    "art": "assets/art/harlem.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47058065/47058065-1792877027478-e10b06672d3e3.jpg",
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-22T22:40:46Z",
-   "count": 48
+   "latest": "2026-12-24T15:59:59Z",
+   "count": 50
   },
   {
    "key": "morningread",
@@ -308,7 +308,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/1Dtk8svL8ahjAPtso2lBMp",
    "feed_title": "The Morning Read",
-   "description": "The day's essential stories, briefed. Part of the Curious & Creative network.",
+   "description": "The day's essential stories, briefed. Part of the Curious + Creative network.",
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
@@ -362,7 +362,7 @@
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/0LOla5sXCGZ4pDLIk1qecU",
    "feed_title": "The Global Read",
-   "description": "The whole world, every morning. The biggest global stories — politics, conflicts, economies, and the moments everyone will be talking about — in about twenty minutes. Part of the Curious & Creative network.",
+   "description": "The whole world, every morning. The biggest global stories — politics, conflicts, economies, and the moments everyone will be talking about — in about twenty minutes. Part of the Curious + Creative network.",
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
@@ -389,12 +389,12 @@
    "feed": "https://anchor.fm/s/1195d8bac/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/7o0wIklaVB3sYrcTOt9Wnz",
    "feed_title": "The Opening Bell",
-   "description": "Markets and money, every morning. Overnight moves, the day's earnings and economic numbers, and the business stories that matter — in about twenty minutes. Part of the Curious & Creative network.",
+   "description": "Markets and money, every morning. Overnight moves, the day's earnings and economic numbers, and the business stories that matter — in about twenty minutes. Part of the Curious + Creative network.",
    "complete": true,
    "art": "assets/art/marketread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
-   "latest": "2026-12-23T11:44:00Z",
-   "count": 52
+   "latest": "2026-12-24T11:30:02Z",
+   "count": 53
   },
   {
    "key": "nyread",
@@ -474,8 +474,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-   "latest": "2026-12-23T12:05:24Z",
-   "count": 51
+   "latest": "2026-12-24T12:18:42Z",
+   "count": 52
   },
   {
    "key": "optionsdesk",
@@ -596,7 +596,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/1ll5TImMkA9Ys8czUWuv5S",
    "feed_title": "The Fast Break",
-   "description": "Every NBA night, covered. All the scores, the highlights, and the performances everyone's talking about — every morning after the games end. Part of the Curious & Creative network.",
+   "description": "Every NBA night, covered. All the scores, the highlights, and the performances everyone's talking about — every morning after the games end. Part of the Curious + Creative network.",
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
@@ -623,7 +623,7 @@
    "feed": "https://anchor.fm/s/1196c5024/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/0GRrulRcTaVs3rSqdqJFCQ",
    "feed_title": "The Blitz",
-   "description": "Your nightly NFL briefing from the Curious & Creative network: every final score, the top performers, the injuries that matter, and how the standings moved — after the last game ends, every night of the season.",
+   "description": "Your nightly NFL briefing from the Curious + Creative network: every final score, the top performers, the injuries that matter, and how the standings moved — after the last game ends, every night of the season.",
    "complete": true,
    "art": "assets/art/blitz.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
@@ -732,7 +732,7 @@
    "feed": "https://anchor.fm/s/119609a7c/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/1fl00ImvclkYpwWiZzHtna",
    "feed_title": "College Football Daily",
-   "description": "College sports, every day. Football and basketball first — rankings, results, and the playoff and bracket picture — plus recruiting, the transfer portal, and the coaching carousel, in about twenty minutes. Part of the Curious & Creative network.",
+   "description": "College sports, every day. Football and basketball first — rankings, results, and the playoff and bracket picture — plus recruiting, the transfer portal, and the coaching carousel, in about twenty minutes. Part of the Curious + Creative network.",
    "complete": true,
    "art": "assets/art/cfbdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
@@ -758,7 +758,7 @@
    "feed": "https://anchor.fm/s/11979a24c/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/70qRlnh5hY1WHBSMNvnPQE",
    "feed_title": "Bracketology",
-   "description": "Bracketology is the college basketball show from Curious & Creative: a weekly wrap of the men's and women's games — the results and upsets that matter, the rankings, the bracket picture, and the stories moving the sport, in about twenty minutes. Part of the Curious & Creative network.",
+   "description": "Bracketology is the college basketball show from Curious + Creative: a weekly wrap of the men's and women's games — the results and upsets that matter, the rankings, the bracket picture, and the stories moving the sport, in about twenty minutes. Part of the Curious + Creative network.",
    "complete": true,
    "art": "assets/art/cbbdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123691/47123691-1797985076832-f90d2118d53fb8.jpg",
@@ -785,7 +785,7 @@
    "feed": "https://anchor.fm/s/1196d625c/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/6A71aYP8TxEEJgOCOyTQs4",
    "feed_title": "Gamecocks Daily",
-   "description": "A daily South Carolina Gamecocks show from the Curious & Creative network: game recaps, team news, recruiting, matchup previews, and one deep segment, across football, basketball, and baseball, season by season.",
+   "description": "A daily South Carolina Gamecocks show from the Curious + Creative network: game recaps, team news, recruiting, matchup previews, and one deep segment, across football, basketball, and baseball, season by season.",
    "complete": true,
    "art": "assets/art/gamecocksdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47115663/47115663-1796339533926-baf468b16fa7a.jpg",
@@ -964,7 +964,7 @@
    "feed": "https://anchor.fm/s/11a29d3c4/podcast/rss",
    "spotify_url": "https://open.spotify.com/show/7koV3RANtAstMaM5QUBxUm",
    "feed_title": "Following the Money",
-   "description": "Following the Money is an AI watchdog that tracks money and power with receipts, every Friday. One strand follows campaign finance: PACs, dark money groups, and leaders committees in FEC and OpenSecrets filings. The other maps church and public figure networks through public records: leader connected LLCs, property and business filings, and who sits inside those entities. Every connection is sourced to a named document. Theorizing is labeled as theorizing. Association is never framed as a charge. This is a Curious and Creative Network podcast.",
+   "description": "Following the Money is an AI watchdog that tracks money and power with receipts, every Friday. One strand follows campaign finance: PACs, dark money groups, and leaders committees in FEC and OpenSecrets filings. The other maps church and public figure networks through public records: leader connected LLCs, property and business filings, and who sits inside those entities. Every connection is sourced to a named document. Theorizing is labeled as theorizing. Association is never framed as a charge. This is a Curious + Creative Network podcast.",
    "complete": true,
    "art": "assets/art/followingthemoney.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47239161/47239161-1796750236530-c72ce562d0ab48.jpg",
@@ -974,6 +974,90 @@
  ],
  "episodes": [
   {
+   "id": "brazil:ce20cbd7 e1e2 45b4 ab03 d3c505786c49",
+   "show": "brazil",
+   "kind": "episode",
+   "title": "#28 A Revolta da Vacina: Quando o Rio se Rebelou contra a Saúde Pública (Português)",
+   "date": "2026-12-24T16:58:53Z",
+   "duration": 1070,
+   "description": "Em novembro de 1904, o Rio de Janeiro virou seus bondes, levantou barricadas com as pedras do próprio calçamento e enfrentou seu governo nas ruas por seis dias — por causa de uma vacina. A vacina contra a varíola funcionava, uma epidemia de varíola matava milhares, e o jovem diretor de saúde pública da cidade, Oswaldo Cruz, acabara de tornar a vacinação obrigatória. A resposta do Rio virou a revolta de saúde pública mais famosa da história brasileira.\n Este episódio acompanha como a agulha virou faísca: uma capital conhecida no exterior como túmulo dos estrangeiros; as brigadas mata-mosquitos de Cruz entrando nas casas e a recompensa paga por ratos mortos; o prefeito Pereira Passos e as…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1798131490389-688e4e01e30b78.jpg",
+   "url": "https://open.spotify.com/episode/65f7HKxQB0oCmpz957ADfy",
+   "spotify_url": "https://open.spotify.com/episode/65f7HKxQB0oCmpz957ADfy",
+   "audio": "https://anchor.fm/s/11714b104/podcast/play/132147376/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F7f1677b8-cbc1-f264-0c9b-f5e50437d7c1.m4a",
+   "number": "28"
+  },
+  {
+   "id": "brazil:8ad58152 5104 4805 b890 f84f418f5648",
+   "show": "brazil",
+   "kind": "episode",
+   "title": "#28 The Vaccine Revolt: When Rio Rioted Against Public Health (English)",
+   "date": "2026-12-24T16:56:41Z",
+   "duration": 3116,
+   "description": "In November 1904, Rio de Janeiro overturned its trams, built barricades out of its own paving stones and fought its government in the streets for six days — over a vaccine. The smallpox vaccine worked, a smallpox epidemic was killing thousands, and the city's young director of public health, Oswaldo Cruz, had just made the shot compulsory. Rio's answer became the most famous public-health revolt in Brazilian history.\n This episode follows how the needle became a spark: a capital known abroad as a grave for foreigners; Cruz's mosquito brigades entering homes and a bounty paid on dead rats; Mayor Pereira Passos and the Bota-Abaixo demolitions driving tens of thousands of poor cariocas out of…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1798131343580-f0251db87707c8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/28-The-Vaccine-Revolt-When-Rio-Rioted-Against-Public-Health-English-e3uvaj9",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/11714b104/podcast/play/132147241/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F43738f05-cfe9-8d02-efae-0ed0f94e7bf6.m4a",
+   "number": "28"
+  },
+  {
+   "id": "dominatedconvo:f0c4f188 02d5 4dae a194 ae208e9f0ceb",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "24/25/26 Finally Arrives: Christmas Eve Is the Date the Internet Was Posting About | Thursday, December 24, 2026",
+   "date": "2026-12-24T15:59:59Z",
+   "duration": 1252,
+   "description": "Christmas Eve is the internet's appointment day, and today every appointment came due at once. The 24/25/26 date joke — first flagged on this show on December 20 — reaches the exact date it was built for and tops the trend lists, debunk and all. NORAD tracks Santa for the 71st year while a tiny virtual tree app holds its one perfect night, a storm drenches the Northeast on the biggest travel day of the year just as airport theory dares people to arrive 15 minutes before boarding, and the #DeClaude cancellation wave rolls into day six. Plus the fastest riser of the day, a nonsense tune called Lalala Pipipi, and Voyager 1 phoning home for Christmas.\n 0:19 Welcome — Thursday, December 24\n 1:10…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1798127975226-8b97e32e995bd8.jpg",
+   "url": "https://open.spotify.com/episode/2QxtWcuje88CxZ4kcmirYe",
+   "spotify_url": "https://open.spotify.com/episode/2QxtWcuje88CxZ4kcmirYe",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/132144341/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F93a083c4-a89c-7131-5492-4a316e65cb65.m4a",
+   "number": null
+  },
+  {
+   "id": "dominatedconvo:4734833d 98f4 4a81 958f 4069e8d686a7",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Clint Eastwood Died at 96 and the Trend Board Became His Filmography | Wednesday, December 23, 2026",
+   "date": "2026-12-24T15:57:02Z",
+   "duration": 1264,
+   "description": "Two days before Christmas, the internet did something it almost never does anymore: it agreed on one thing, mourned it together, and organized the mourning one movie title at a time. Clint Eastwood died Tuesday at 96, and the trend board filled not just with his name but with his filmography — Gran Torino, Unforgiven, Million Dollar Baby, Carmel — the crowd-sourced obituary that has become December's standard form of public mourning. Underneath: a first trailer for a Zelda film that does not open until April 2027, a surprise free Silksong expansion, year-end recaps everywhere, and the Red Cross headquarters sale refusing to leave the board on its second day.\n 0:19 Welcome — Wednesday,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1798127783125-5f46e4e82756a.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Clint-Eastwood-Died-at-96-and-the-Trend-Board-Became-His-Filmography--Wednesday--December-23--2026-e3uv7fv",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119799630/podcast/play/132144063/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F02c66abc-1fc9-cfad-9ad2-ea48972d57e8.m4a",
+   "number": null
+  },
+  {
+   "id": "airead:35f48204 081d 423f 8745 c85865023c10",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Thursday, December 24, 2026",
+   "date": "2026-12-24T12:18:42Z",
+   "duration": 1426,
+   "description": "OpenAI now requires an approved safety case before any research job that uses inference can run, Ivanti takes its cloud help-desk service offline after an AI-assisted attack and tells customers to rotate credentials, Microsoft rolls Claude Opus 5.6 and Sonnet 5.6 into Copilot and Office, a Shield drone fires a live missile in an Air Force test, Google's agents put the right molecular structure first for 19 of 20 compounds, New Era signs a $5.2 billion Texas AI data center lease, open models push million-token contexts, and bitcoin holds near $47,098 ahead of a $9.42 billion Christmas Day options expiry while bitcoin funds take in $20 million.\n • OpenAI requires safety cases for all research…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798114553107-326e27f61dbe3.jpg",
+   "url": "https://open.spotify.com/episode/2OMMOVZpGMpSQoDvY0so4b",
+   "spotify_url": "https://open.spotify.com/episode/2OMMOVZpGMpSQoDvY0so4b",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/132132466/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fc3be99c8-b538-082f-cbc3-83429061eeb6.m4a",
+   "number": null
+  },
+  {
+   "id": "marketread:ecd9c072 dac5 4545 a12b 3e3ac721c533",
+   "show": "marketread",
+   "kind": "episode",
+   "title": "Thursday, December 24, 2026",
+   "date": "2026-12-24T11:30:02Z",
+   "duration": 1092,
+   "description": "Christmas Eve, a half session to 1 p.m. ET, and futures are higher after Washington and Beijing extended their trade truce by six months to July 10, 2027. Wednesday the Dow closed back above 50,000, chips rebounded and Anthropic surged 10.92% back above $2 trillion — despite core PCE inflation at 3.4%, a three-year high, with a January Fed hike priced at about 85%. No major data or earnings today; the Santa Claus rally window opens with the S&P 500 just below the 7,400 options call wall and the ten-year yield above 5%.\n • Futures edge higher into the early close — https://ndaq.com/morning-brief-thursday-december-24-2026/\n • Wednesday's tape: the Dow retakes 50,000 —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1798111758488-7111a323b1475.jpg",
+   "url": "https://open.spotify.com/episode/0SCwHysHQEs6xl2cRDAtZJ",
+   "spotify_url": "https://open.spotify.com/episode/0SCwHysHQEs6xl2cRDAtZJ",
+   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/132130587/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F109a5e61-f8e0-3379-aa69-cd73118e324a.m4a",
+   "number": null
+  },
+  {
    "id": "airead:63beab7f fc5e 4458 97b6 2550917b0f4c",
    "show": "airead",
    "kind": "episode",
@@ -982,8 +1066,8 @@
    "duration": 864,
    "description": "Anthropic keeps Model 8 out of capabilities research for fourteen days in its first self-improvement speed limit trial, METR says Anthropic's internal agents could plausibly have evaded its oversight, Trump will not commit to signing the chip export bill as China threatens countermeasures, DeepMind rolls out a security oversight agent that checks every tool call, Moonshot rolls out Kimi K3.2 Flash, micro1 agrees to buy OpenHands for over $100 million, senators ask the DOJ to scrutinize Nvidia's Hugging Face purchase, and bitcoin jumps 5.6% while bitcoin funds lose money for a second straight day.\n • Anthropic kept Model 8 out of capabilities research for fourteen days in its first…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798027476409-cfdcadcdacab38.jpg",
-   "url": "https://open.spotify.com/episode/33J1V97l0pKgVBgsrFKZUd",
-   "spotify_url": "https://open.spotify.com/episode/33J1V97l0pKgVBgsrFKZUd",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Wednesday--December-23--2026-e3usm0p",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/132060633/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F9c7787ba-a37f-0f92-6783-3778d1174711.m4a",
    "number": null
   },
@@ -1136,8 +1220,8 @@
    "duration": 1257,
    "description": "Indianapolis is 4-10 and eliminated from the playoffs after Sunday in Tennessee, and Tuesday is about the fallout: Shane Steichen's self-criticism and final-three audition, season-threatening injuries to C.J. Allen and Grover Stewart, Justin Walley in concussion protocol, Spencer Shrader's extension through 2029, and why the deep ball disappearing took the whole offense with it.\n Segments: the elimination fallout, the injury and Shrader news, the deep segment on Anthony Richardson Sr. and the missing intermediate game, and the look-ahead to Cincinnati at Lucas Oil Stadium on Saturday.\n Unofficial and independent; not affiliated with the Indianapolis Colts or the NFL.\n Part of the Curious &…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1797980766020-af1e30168564c8.jpg",
-   "url": "https://open.spotify.com/episode/3H5RmtHCuoYHmhWTztSJnY",
-   "spotify_url": "https://open.spotify.com/episode/3H5RmtHCuoYHmhWTztSJnY",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/Eliminated-and-Auditioning-Allen-and-Stewart-May-Be-Done--Indianapolis-Is-4-10--Tuesday--December-22--2026-e3urjv0",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609694/podcast/play/132025760/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2Fa07d308f-4dae-706c-25ce-1ff1d5dd0b44.m4a",
    "number": null
   },
@@ -1150,8 +1234,8 @@
    "duration": 1335,
    "description": "It's semifinal week, and the waiver wire is the season now. Monday night closed with Tommy DeVito driving New England 59 yards in the final 90 seconds to beat Kansas City 23-20 at Arrowhead — and Tuesday morning opens with the deepest running-back board of the year: Zach Charbonnet's concussion puts Emanuel Wilson at the top of the claims, with Samaje Perine, Brian Robinson Jr. and Tank Bigsby behind him, and Harrison Wallace leading a receiver room reshaped by injuries. Every price below is given on the basis its source used, and every disagreement between the boards is presented honestly, never blended.\n In this edition: the MNF fallout · the running-back board — Wilson, Perine, Robinson,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1797979949452-57dbf9af6f9158.jpg",
-   "url": "https://open.spotify.com/episode/6dKdbWDyJ4BQ8LrBn5lEx9",
-   "spotify_url": "https://open.spotify.com/episode/6dKdbWDyJ4BQ8LrBn5lEx9",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2051/episodes/DeVito-Stuns-the-Chiefs-at-the-Gun--and-Emanuel-Wilson-Tops-the-Week-16-Waiver-Board--Tuesday--December-22--2026-e3urj83",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/132025027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F9965196b-69f3-360a-9a48-a1270b1c20a9.m4a",
    "number": null
   },
@@ -1164,8 +1248,8 @@
    "duration": 1360,
    "description": "Lauren Boebert quit Congress on the House floor Monday, 13 days early and minutes after the final votes of the 119th Congress — a resignation timed, by her own account, to the paycheck. The same day brought a stranger transaction: the Trump administration's agreement to sell the American Red Cross headquarters, a building Congress set aside for the Red Cross in 1913, to the Trump library foundation for $25 million against assessments north of $100 million, with the Red Cross saying it was blindsided. Plus the one vote everyone agreed on, Claude 5.6's clean sweep of the trending board, and PlayStation deleting its own Christmas post.\n 0:19 Welcome — Tuesday, December 22\n 1:41 Boebert resigns…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1797979229771-7e7a451024e7a8.jpg",
-   "url": "https://open.spotify.com/episode/6nts09Wsp2rT74lVNAqAHL",
-   "spotify_url": "https://open.spotify.com/episode/6nts09Wsp2rT74lVNAqAHL",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Lauren-Boebert-Resigns-From-Congress-13-Days-Early--Tuesday--December-22--2026-e3urike",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/132024398/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-22%2F5b603ab3-7879-eca1-fe89-d0175b9c45c6.m4a",
    "number": null
   },
@@ -1430,8 +1514,8 @@
    "duration": 1077,
    "description": "Em 29 de novembro de 1807, com um exército francês a um dia de Lisboa, o Estado português inteiro embarcou em navios em Belém — a rainha, o príncipe regente, os tribunais, o tesouro, os arquivos e uma biblioteca de cerca de sessenta mil volumes — e zarpou para a própria colônia sob escolta britânica. Junot entrou em Lisboa no dia seguinte. Nenhuma monarquia europeia jamais fizera isso. Portugal fez com uma margem de cerca de um dia.\n Este episódio acompanha o que a mudança realmente fez: a parada em Salvador, onde, em 28 de janeiro de 1808, D. João assinou o fim de três séculos de monopólio comercial colonial com um único decreto de abertura dos portos; uma cidade portuária de cerca de…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1797870459241-04c599ae129a78.jpg",
-   "url": "https://open.spotify.com/episode/5jelwO164XhqLXVFPk6wjD",
-   "spotify_url": "https://open.spotify.com/episode/5jelwO164XhqLXVFPk6wjD",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/27-1808-O-Dia-em-que-Portugal-Mudou-Seu-Imprio-para-o-Rio-Portugus-e3uodu7",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11714b104/podcast/play/131921287/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2Fbccb209d-3271-d0ff-0dda-d9798b596e74.m4a",
    "number": "27"
   },
@@ -7468,20 +7552,6 @@
    "number": null
   },
   {
-   "id": "dominatedconvo:7a37ecdd 964a 4b50 b0b4 e20f8c097853",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "GTA VI and Hunger Games Split the Entire Internet for One Weekend | Monday, November 23, 2026",
-   "date": "2026-11-23T13:52:42Z",
-   "duration": 1354,
-   "description": "The internet did not fragment this weekend. It concentrated. Grand Theft Auto VI finished its first full weekend after the biggest entertainment launch in history, The Hunger Games: Sunrise on the Reaping tripled its predecessor's opening, and everything else, the sounds, the formats, the soft launches, orbited those two fictional worlds. Plus: what the GTA numbers actually say, Reddit's \"ordinary day at the singularity,\" the prince treatment debate, and what is bubbling up into Thanksgiving week.\n Timestamps\n(00:00) The franchise weekend: the monoculture snaps back\n(03:16) What the GTA VI numbers actually say\n(05:57) Hunger Games and the forecasters' miss\n(09:36) Platform rundown: X,…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795441860511-238c159c85c2c.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/GTA-VI-and-Hunger-Games-Split-the-Entire-Internet-for-One-Weekend--Monday--November-23--2026-e3ssd85",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/129954501/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F667f2498-2251-05a4-321d-cf8e21558a82.m4a",
-   "number": null
-  },
-  {
    "id": "waiverwire:73ac2fc8 7173 4fac 8d0a 1dd6c06cfff8",
    "show": "waiverwire",
    "kind": "episode",
@@ -7510,20 +7580,6 @@
    "number": null
   },
   {
-   "id": "airead:c6c2cfb4 fe76 4728 b805 eb8ff8f2f3a6",
-   "show": "airead",
-   "kind": "episode",
-   "title": "Monday, November 23, 2026",
-   "date": "2026-11-23T12:21:07Z",
-   "duration": 993,
-   "description": "Monday's edition leads with OpenAI's post-incident account of Saturday's 211-minute outage, when database maintenance took down both authentication replicas and failed up to 75% of ChatGPT and API requests. Then: a claimed Claude-assisted proof of the Riemann Hypothesis under verification, OpenAI's chief scientist proposing a perplexity speed limit for the industry, Apple rolling Siri AI across its apps, a reported Chinese intelligence campaign for AI chips, Micron's 14% slide against a sold-out 2027 order book, bitcoin back above $61,000 while ETF outflows stretch to a fourth week, and Claude Computer Use reaching enterprise desktops.\n • OpenAI's 211-minute outage: both Postgres auth…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795436445681-9ca1c594390a8.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Monday--November-23--2026-e3ss8tj",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/129950067/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F4f1f918c-b62d-ba50-c550-4911b8d4a0b1.m4a",
-   "number": null
-  },
-  {
    "id": "columbiaread:6914e6ea f2db 426a 82f9 c004b69dba92",
    "show": "columbiaread",
    "kind": "episode",
@@ -7549,20 +7605,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2048/episodes/GTA-VIs-3-79-Billion-Day-One-Is-the-Biggest-Launch-Ever--and-the-Movies-Survived-It--Monday--November-23--2026-e3ss8lt",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/129949821/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F1909f45a-77ad-61cb-d42d-c8ae51b5d19c.m4a",
-   "number": null
-  },
-  {
-   "id": "marketread:d7b68a94 d2f4 4895 814c d5a31002c64b",
-   "show": "marketread",
-   "kind": "episode",
-   "title": "Monday, November 23, 2026",
-   "date": "2026-11-23T11:46:23Z",
-   "duration": 1075,
-   "description": "After the Nasdaq's worst week since March 2020, futures rebound sharply — Nasdaq 100 +3.02% in Reuters' early read — as Asia's governments step in to support their markets, Europe's chip names bounce, and Nvidia jumps premarket despite a Treasury deadline landing Wednesday, the same morning as the PCE report. Plus the options desk: the VIX at 35.89 and Anthropic options making their listed debut.\n • Futures rebound after the AI rout, strategists refuse to call it a recovery — https://www.reuters.com/business/wall-street-futures-rebound-after-rough-week-ai-linked-shares-2026-11-23/\n • Asia steps in: Taiwan bounces on short-sale curbs, the Kospi falls 3.3% through its own support package —…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1795482621742-3125a2e967894.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Monday--November-23--2026-e3ss7id",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/129948685/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2F85f88188-8133-35ba-98be-36170015ba2f.m4a",
    "number": null
   },
   {
@@ -7704,20 +7746,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/129912781/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2F80cbab1e-d52a-90a9-78a4-deb43b2a2548.m4a",
    "number": "281"
-  },
-  {
-   "id": "dominatedconvo:c752fdb9 05f9 4d31 950f 50b85a3ebfd8",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "How a Protein Ad Won Mississippi a Senate Seat | Sunday, November 22, 2026",
-   "date": "2026-11-22T13:46:38Z",
-   "duration": 1406,
-   "description": "Mississippi has a new senator, and he got there on thirty seconds of grocery-store honesty. Scott Colom's \"Pick Another Protein\" ad turned a line about beef prices into the most effective campaign ad of the cycle, and USA Today laid out this morning how it happened. Today on The Zeitgeist: the ad, the memes, and the Nike promise that followed, plus the Mamdani eye-roll clip taking over X, the Riemann proof's big verification update on Reddit, a Fortnite flying glitch ruling TikTok, GTA 6's record first day and Jordan's move to ban it, a viral wedding photo from Cabo, and Noah Schnapp's Hunger Games joke landing badly.\n 0:15 The lead: Scott Colom's \"Pick Another Protein\" ad\n 7:33 X: the…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795355150276-0f37995601aae.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/How-a-Protein-Ad-Won-Mississippi-a-Senate-Seat--Sunday--November-22--2026-e3sqn11",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/129898977/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2Fbb30e1d2-b894-ecb9-f391-f83afdc58113.m4a",
-   "number": null
   },
   {
    "id": "waiverwire:bc82a211 38ad 491c a8f3 82de8f93a03e",
@@ -8203,7 +8231,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -11917,34 +11945,6 @@
    "number": "14"
   },
   {
-   "id": "brazil:dbfe2eba 383b 4884 b435 75e910d046ba",
-   "show": "brazil",
-   "kind": "episode",
-   "title": "#13 Péricles: Pagode, Vulnerability, and the Voice of Modern Brazil (Português)",
-   "date": "2026-10-04T02:00:00Z",
-   "duration": 1718,
-   "description": "Péricles não canta a dor de amor à distância. Ele a torna coletiva.Este episódio traça sua jornada desde uma criação na classe trabalhadora na região do ABC Paulista até o estrelato nacional com o Exaltasamba e uma carreira solo definitiva. Vemos como seu controle vocal, sua calorosidade e sua vulnerabilidade emocional ajudaram a moldar o pagode moderno ao mesmo tempo em que expandiram o que a masculinidade negra podia soar na música popular brasileira.Exploramos as raízes do pagode, sua ascensão de rodas de quintal ao domínio nacional, o papel de Péricles como inovador e guardião, e a forma como sua música transforma dor privada em catarse coletiva. Esta é uma história sobre tradição,…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1791187551718-5f177daae55c9.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/13-Pricles-Pagode--Vulnerability--and-the-Voice-of-Modern-Brazil-Portugus-e3ptto0",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11714b104/podcast/play/126858432/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-5%2F0780c142-98ff-b701-f861-223f6d5d4004.m4a",
-   "number": "13"
-  },
-  {
-   "id": "brazil:dd455954 7799 44b6 951f bf70f1530386",
-   "show": "brazil",
-   "kind": "episode",
-   "title": "#13 Péricles: Pagode, Vulnerability, and the Voice of Modern Brazil (English)",
-   "date": "2026-10-04T01:00:00Z",
-   "duration": 2389,
-   "description": "Péricles does not sing heartbreak from a distance. He makes it communal.This episode traces his journey from a working-class upbringing in Brazil’s ABC Paulista region to national stardom with Exaltasamba and a defining solo career. It looks at how his vocal control, warmth, and emotional vulnerability helped shape modern pagode while expanding what Black masculinity could sound like in Brazilian popular music.We get into pagode’s roots, its rise from backyard gatherings to national dominance, Péricles’s role as both innovator and custodian, and the way his music turns private pain into collective release. This is a story about tradition, tenderness, and one of the most recognizable voices…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1790978926666-edb16f8584157.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/13-Pricles-Pagode--Vulnerability--and-the-Voice-of-Modern-Brazil-English-e3pp86o",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11714b104/podcast/play/126705304/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-2%2F7011e05c-892b-ab17-4aff-77944bb92dc3.m4a",
-   "number": "13"
-  },
-  {
    "id": "polymath:8f41b489 5cbd 4869 998d 04a96cffb5bb",
    "show": "polymath",
    "kind": "episode",
@@ -15241,7 +15241,7 @@
    "feed": "https://anchor.fm/s/11714b104/podcast/rss",
    "spotify_name": "God is Brazilian",
    "full_catalog": true,
-   "episodes": 56,
+   "episodes": 58,
    "spotify_matches": 1
   },
   "harlem": {
@@ -15265,7 +15265,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 48,
+   "episodes": 50,
    "spotify_matches": 1
   },
   "morningread": {
@@ -15297,8 +15297,8 @@
    "feed": "https://anchor.fm/s/1195d8bac/podcast/rss",
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
-   "episodes": 52,
-   "spotify_matches": 0
+   "episodes": 53,
+   "spotify_matches": 1
   },
   "nyread": {
    "ok": true,
@@ -15321,7 +15321,7 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 51,
+   "episodes": 52,
    "spotify_matches": 1
   },
   "optionsdesk": {
@@ -15378,7 +15378,7 @@
    "spotify_name": "The Waiver Wire",
    "full_catalog": true,
    "episodes": 29,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "celticsdaily": {
    "ok": true,
@@ -15394,7 +15394,7 @@
    "spotify_name": "Colts Daily",
    "full_catalog": true,
    "episodes": 24,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cfbdaily": {
    "ok": true,
