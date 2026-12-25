@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T06:32:35Z",
+ "generated_at": "2026-12-25T14:58:04Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-25T02:00:07Z",
-   "count": 349
+   "latest": "2026-12-25T14:05:19Z",
+   "count": 350
   },
   {
    "key": "approachable",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-24T20:55:36Z",
-   "count": 48
+   "latest": "2026-12-23T09:27:34Z",
+   "count": 47
   },
   {
    "key": "cutandsew",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-24T20:23:00Z",
    "count": 5
   },
@@ -974,6 +974,20 @@
  ],
  "episodes": [
   {
+   "id": "polymath:75a76a0c 0237 4d38 98bd e64ab4d5fcfc",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#353 The Seven Veils: How Kanye West and Bianca Censori Turned Their Wedding Into a Work of Art",
+   "date": "2026-12-25T14:05:19Z",
+   "duration": 3108,
+   "description": "Four years after they legally married, Ye and Bianca Censori finally had a wedding — and at the center of it, inside a white geodesic dome built over a Beverly Hills swimming pool, the bride stood perfectly still in the dark while seven enormous white sheets fell from a rig in the ceiling, one by one, to violin music. When the seventh fell, the lights came up on her wedding dress. Her caption called it a performance and an homage to Inanna, the Sumerian goddess of love and war. His said the same. Within hours, the internet had renamed it an occult ritual. This episode goes inside the dome. It reads the piece beat by beat — the counting, the stillness, the reveal — as the work of art it was…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798207301280-c1f280da236ad.jpg",
+   "url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
+   "spotify_url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132211581/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F13ce98d1-f9b8-4a06-5a75-7c566ddc1128.m4a",
+   "number": "353"
+  },
+  {
    "id": "blitz:059b4393 7af1 4b00 b6b6 6eb1adf22f3e",
    "show": "blitz",
    "kind": "episode",
@@ -996,8 +1010,8 @@
    "duration": 2719,
    "description": "It starts with a sign: twelve orange letters over the harbor, lit since 1951, spelling Domino Sugars above a working refinery — one of the last real factories on a waterfront that now mostly performs being a port. Baltimore has reinvented what it sells the world at least four times. It was founded in 1729 to ship tobacco and failed at it, so it milled flour and fed a revolution. Threatened by the Erie Canal, it invented the American railroad. Its shipyards built the fastest schooners on Earth, its seamstress sewed the flag that gave the country its anthem, and its wharves unloaded the coffee, fertilizer, and copper of two continents.\n Then it made steel — the largest steel plant on the…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798163949972-9f06e425240d78.jpg",
-   "url": "https://open.spotify.com/episode/3nhSnfMiXWtrbhzPEZW4bz",
-   "spotify_url": "https://open.spotify.com/episode/3nhSnfMiXWtrbhzPEZW4bz",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/352-Baltimore-How-the-Port-That-Wrote-the-Anthem-Kept-Reinventing-What-It-Sells-the-World-e3v03cd",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/132172621/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F1a81a039-1386-4ea8-7f56-d1e840664602.m4a",
    "number": "352"
   },
@@ -1021,12 +1035,12 @@
    "kind": "episode",
    "title": "#349 LeBron James: How He Borrowed $300 Million From His Own Future",
    "date": "2026-12-25T01:28:02Z",
-   "duration": 852,
+   "duration": 3474,
    "description": "In December 2026, Nike terminated a lifetime contract for the first time — Kevin Durant's, over an investment in a youth basketball league. Within a day, LeBron James was reported to be stepping back from the same league. Then an older headline resurfaced: in 2018, a company LeBron controls quietly issued almost $300 million in bonds, bought by two life insurance companies and backed by his future income off the court — including the lifetime Nike deal itself. This episode follows the documents: what the bonds actually say, why insurers wanted them, what David Bowie and a failed startup called Fantex teach about borrowing against a future self, and what happens to a quarter-billion dollars…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798162058741-5e197003b0b8.jpg",
    "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/349-LeBron-James-How-He-Borrowed-300-Million-From-His-Own-Future-e3v01sb",
    "spotify_url": null,
-   "audio": "https://anchor.fm/s/111be5840/podcast/play/132171083/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F94fdab30-35c4-966a-2bdc-4348643abd77.m4a",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132171083/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Fbd5ae5f3-d2cd-825e-04e3-6a5ab5764899.m4a",
    "number": null
   },
   {
@@ -1058,20 +1072,6 @@
    "number": null
   },
   {
-   "id": "politicalread:d687ddbd 0878 489d 96a3 437746c3d677",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Thursday, December 24, 2026",
-   "date": "2026-12-24T20:55:36Z",
-   "duration": 1423,
-   "description": "At the signing of the first farm bill in eight years, President Trump said he wants to work together with the Democrats who take Congress in ten days — and then signed a SNAP-fraud order his own signing partners say undercuts the deal he had just made law. Plus: the chip bill sitting unsigned on his desk, a judge pausing the Somali refugee policy, today's Epstein records deadline for Representative Garcia, the new majority's first hearing taking shape around the Red Cross building, a Republican senator's war-powers line on Cuba, and the defense bill's recall that isn't coming.\n Stories: A farm bill, a handshake, and an order that tests both · The chip bill: sign, veto, or say nothing by…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798145715926-51613a06107828.jpg",
-   "url": "https://open.spotify.com/episode/7xNHKYwJkNpEX6M5zIhR9O",
-   "spotify_url": "https://open.spotify.com/episode/7xNHKYwJkNpEX6M5zIhR9O",
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/132158019/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F311086db-ea68-42ef-94c4-1d56a920333b.m4a",
-   "number": null
-  },
-  {
    "id": "ladaily:e6ec788c edff 4c46 b85f 2654bb2a2cb9",
    "show": "ladaily",
    "kind": "episode",
@@ -1080,8 +1080,8 @@
    "duration": 1225,
    "description": "Luka Doncic leaves the Lakers' 132-110 loss to Denver with a right quad contusion and his Christmas Day status against LeBron James and the 76ers is in doubt, the Police Commission bars pretext stops for nine minor violations, a court ruling could spare thousands of permanent housing programs, Governor-elect Becerra names former LAUSD leader Karla Estrada as California's first education commissioner, Kaiser and its nurses dispute a post-strike lockout, Erewhon sets its Palisades return, and the Clippers finally win one.\n Plus the expanded what's-on segment: Las Posadas' final night on Olvera Street, the Nutcracker at the Dolby and the Nutcracker Suite downtown, Die Hard in 70mm and Home…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798145593870-f8f464cfeda1d.jpg",
-   "url": "https://open.spotify.com/episode/6A26XniMPkIfa0p0lkAj2C",
-   "spotify_url": "https://open.spotify.com/episode/6A26XniMPkIfa0p0lkAj2C",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Thursday--December-24--2026-e3uvl1v",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/132157951/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F8603ab40-4b4e-982e-ef98-ece098401919.m4a",
    "number": null
   },
@@ -1108,8 +1108,8 @@
    "duration": 848,
    "description": "President Trump signs the first comprehensive farm bill since 2018 at Mar-a-Lago and talks about working with the incoming Democratic Congress, Washington and Beijing extend the trade truce to July 2027, inflation runs hot while growth holds at 4.3 percent, the Dow closes back above 50,000, a Christmas ceasefire takes hold in Ukraine, Winter Storm Arabella reaches the East Coast, and today is the Justice Department's Epstein records deadline.\n Stories: The farm bill is law · Washington and Beijing extend the trade truce · Inflation hot, growth strong, jobs steady · The Dow back above 50,000 · A Christmas ceasefire in Ukraine (developing) · Winter Storm Arabella · The Epstein deadline · And…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798144868936-78da6d23d41f18.jpg",
-   "url": "https://open.spotify.com/episode/3MuR02hNx6Z1fgboaFbpuw",
-   "spotify_url": "https://open.spotify.com/episode/3MuR02hNx6Z1fgboaFbpuw",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Thursday--December-24--2026-e3uvkkc",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/132157516/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F61eb1677-b234-f7c6-dcf1-45a54d920021.m4a",
    "number": null
   },
@@ -1136,8 +1136,8 @@
    "duration": 731,
    "description": "South Carolina's men scored a Lamont Paris-era record 98 points in Tuesday's 98-62 rout of North Carolina Central to reach 11-2, while the No. 1 women sit at 15-0 and football counts down to the Birmingham Bowl.\n Inside: the men's 98-62 win over NC Central and what the Paris-era scoring high, 24 assists, and 38 bench points actually mean / the deep segment on whether offense can be this team's identity / the women at 15-0 and No. 1, home for Gardner-Webb on Dec. 28 before SEC play opens against Alabama on New Year's Eve / football: six days to the Birmingham Bowl vs. East Carolina, the settled opt-out list, Sellers playing and returning, and the Jason Barnes hire / Around Carolina: a…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1798144577161-e5457338860ba8.jpg",
-   "url": "https://open.spotify.com/episode/1eIyM7ryvW2nCziX9KVaVF",
-   "spotify_url": "https://open.spotify.com/episode/1eIyM7ryvW2nCziX9KVaVF",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/A-Paris-Era-Record-98--While-No--1-Stays-Perfect-South-Carolina-Is-11-2--Wednesday--December-23--2026-e3uvkem",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/132157334/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F0dca94fa-2325-26c8-924d-412e282aaded.m4a",
    "number": null
   },
@@ -1289,8 +1289,8 @@
    "duration": 1092,
    "description": "Christmas Eve, a half session to 1 p.m. ET, and futures are higher after Washington and Beijing extended their trade truce by six months to July 10, 2027. Wednesday the Dow closed back above 50,000, chips rebounded and Anthropic surged 10.92% back above $2 trillion — despite core PCE inflation at 3.4%, a three-year high, with a January Fed hike priced at about 85%. No major data or earnings today; the Santa Claus rally window opens with the S&P 500 just below the 7,400 options call wall and the ten-year yield above 5%.\n • Futures edge higher into the early close — https://ndaq.com/morning-brief-thursday-december-24-2026/\n • Wednesday's tape: the Dow retakes 50,000 —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1798111758488-7111a323b1475.jpg",
-   "url": "https://open.spotify.com/episode/0SCwHysHQEs6xl2cRDAtZJ",
-   "spotify_url": "https://open.spotify.com/episode/0SCwHysHQEs6xl2cRDAtZJ",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Thursday--December-24--2026-e3uuqar",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/132130587/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F109a5e61-f8e0-3379-aa69-cd73118e324a.m4a",
    "number": null
   },
@@ -3262,7 +3262,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -4382,8 +4382,8 @@
    "duration": 1071,
    "description": "The missing paper is in. Episode 4 follows Our Heritage Matters' post-general report (FEC-2059149, filed December 3, 2026): $9,500,000 in total receipts, all of it from two organizations — Patriotic Duty Initiative, $6,500,000 in two checks, and Defund the Radicals, $3,000,000 — against $8,517,026.87 in independent expenditures. Patriotic Duty Initiative was incorporated in Delaware in May 2026 by Mike McCauley, the same accountant named as Our Heritage Matters' treasurer on its Form 1. Receipt #2 reads the three leadership post-general reports missing at the last check: at Senate Majority PAC, Congressional Leadership Fund, House Majority PAC, and Senate Leadership Fund together,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47239161/47239161-1796993264672-c0b5b64697ea8.jpg",
-   "url": "https://open.spotify.com/episode/4tPfGfE6OnE7DVbYL6zSLq",
-   "spotify_url": "https://open.spotify.com/episode/4tPfGfE6OnE7DVbYL6zSLq",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2076/episodes/Our-Heritage-Matters-9-500-000-in-Total-Receipts-in-Its-Post-General-FEC-Filing--Friday--December-11--2026-e3u165p",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11a29d3c4/podcast/play/131159673/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F5275ba5a-f44f-d548-7f15-1abe8597abac.m4a",
    "number": "4"
   },
@@ -7803,6 +7803,20 @@
    "number": null
   },
   {
+   "id": "politicalread:51ec6b06 3e64 43c5 b01f ccb12a0c4e16",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Monday, November 23, 2026",
+   "date": "2026-11-23T12:32:31Z",
+   "duration": 808,
+   "description": "Reuters reports this morning that Nvidia rebuilt an 11-billion-dollar China business under the export bans — selling the RTX PRO 5500, a card Chinese buyers sought more than 6 million units of — and that the business is now wobbling after founder Jensen Huang's exit amid allegations the company says it has no reason to believe compromised national security. With the National Security Council and the FCC examining wider restrictions, the incoming Congress is promising bipartisan oversight after two years of close to none. Plus: Trump warns it will be \"very hard\" to work with Schumer eight days before the December 1 leadership vote, the contractor executive order moves the oversight fight…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795437112242-8db42e971417f.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Monday--November-23--2026-e3ss9ck",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/129950548/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2Fecef9c44-7571-4b1e-a2d1-a13db1597508.m4a",
+   "number": null
+  },
+  {
    "id": "columbiaread:6914e6ea f2db 426a 82f9 c004b69dba92",
    "show": "columbiaread",
    "kind": "episode",
@@ -8398,7 +8412,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -13309,7 +13323,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15321,7 +15335,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 349,
+   "episodes": 350,
    "spotify_matches": 1
   },
   "approachable": {
@@ -15399,7 +15413,7 @@
    "spotify_name": "The Morning Read",
    "full_catalog": true,
    "episodes": 60,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "ladaily": {
    "ok": true,
@@ -15407,7 +15421,7 @@
    "spotify_name": "The LA Daily",
    "full_catalog": true,
    "episodes": 58,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
@@ -15423,7 +15437,7 @@
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
    "episodes": 53,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "nyread": {
    "ok": true,
@@ -15543,7 +15557,7 @@
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
    "episodes": 34,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "gamecockshoops": {
    "ok": false,
@@ -15558,8 +15572,8 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 48,
-   "spotify_matches": 1
+   "episodes": 47,
+   "spotify_matches": 0
   },
   "cutandsew": {
    "ok": true,
@@ -15599,7 +15613,7 @@
    "spotify_name": "Following the Money",
    "full_catalog": true,
    "episodes": 4,
-   "spotify_matches": 1
+   "spotify_matches": 0
   }
  },
  "people": {
