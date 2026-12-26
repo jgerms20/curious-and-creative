@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T20:43:46Z",
+ "generated_at": "2026-12-26T01:25:52Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-24T15:59:59Z",
-   "count": 50
+   "latest": "2026-12-25T17:08:43Z",
+   "count": 51
   },
   {
    "key": "morningread",
@@ -339,8 +339,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-   "latest": "2026-12-25T14:08:13Z",
-   "count": 59
+   "latest": "2026-12-24T20:53:34Z",
+   "count": 58
   },
   {
    "key": "globalread",
@@ -447,8 +447,8 @@
    "complete": true,
    "art": "assets/art/columbiaread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
-   "latest": "2026-12-23T12:04:16Z",
-   "count": 19
+   "latest": "2026-12-25T17:33:00Z",
+   "count": 20
   },
   {
    "key": "airead",
@@ -474,8 +474,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-   "latest": "2026-12-24T12:18:42Z",
-   "count": 52
+   "latest": "2026-12-25T16:17:31Z",
+   "count": 53
   },
   {
    "key": "optionsdesk",
@@ -547,8 +547,8 @@
    "complete": true,
    "art": "assets/art/hollywoodinsider.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-   "latest": "2026-12-23T11:58:00Z",
-   "count": 22
+   "latest": "2026-12-25T17:17:50Z",
+   "count": 23
   },
   {
    "key": "tvinsider",
@@ -974,6 +974,48 @@
  ],
  "episodes": [
   {
+   "id": "columbiaread:9ca96766 9ae1 4ba7 8801 255572e4a1ae",
+   "show": "columbiaread",
+   "kind": "episode",
+   "title": "Friday, December 25, 2026",
+   "date": "2026-12-25T17:33:00Z",
+   "duration": 1152,
+   "description": "Christmas Day in Columbia: more than 6,000 gallons of sewage overflow into a storm drain, Palmetto Pig closes after 24 years on Devine Street, city and county offices are closed with Friday trash sliding to Saturday and free city parking, Garners Ferry water line repairs continue, Columbia Housing's Section 8 payments run late, firefighters feed 800 households, and six new South Carolina laws take effect in January.\n • Sewage overflow into storm drain in Richland County — https://www.wltx.com\n • Palmetto Pig closes after more than 24 years — https://www.wltx.com\n • City offices close for Christmas; Friday trash moves to Saturday —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1798219948445-2fed2f6f733fd8.jpg",
+   "url": "https://open.spotify.com/episode/5V1IHysONtRzPKHyP30zmM",
+   "spotify_url": "https://open.spotify.com/episode/5V1IHysONtRzPKHyP30zmM",
+   "audio": "https://anchor.fm/s/11974f1e8/podcast/play/132222437/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F531ffc2a-25c2-aa29-752b-42039933958f.m4a",
+   "number": null
+  },
+  {
+   "id": "hollywoodinsider:80c6094a b7dc 49b5 bb1c 9c54d5432dc2",
+   "show": "hollywoodinsider",
+   "kind": "episode",
+   "title": "Friday, December 25, 2026",
+   "date": "2026-12-25T17:17:50Z",
+   "duration": 1152,
+   "description": "Christmas weekend could break the all-time record: Deadline projects more than $297 million across North America as Avengers: Doomsday targets $110-140 million in its second weekend, Dune: Part Three holds at $40 million or more, and Jumanji: Open World leads five new releases. Plus Werwulf, Angry Birds 3, the $10 billion year, and the WBD settlement's January layoffs.\n Stories: a Christmas weekend record bid; Doomsday's second weekend; Dune: Part Three holds the second screen; Jumanji: Open World opens; Werwulf and the adult side of Christmas; the rest of the opening class; the year in one number — $10 billion; the deal that defined the year.\n Who's hiring, and what's shifting\n No verified…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1798219041980-ab8d46db64d6c8.jpg",
+   "url": "https://open.spotify.com/episode/3uCuvIlx36kKvVDFZu1DGu",
+   "spotify_url": "https://open.spotify.com/episode/3uCuvIlx36kKvVDFZu1DGu",
+   "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/132221696/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Ffbe87cc9-7e54-af17-e848-b8b70daf4a4b.m4a",
+   "number": null
+  },
+  {
+   "id": "dominatedconvo:3f18ffec 0c2a 40b8 a289 7fc250231d17",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Jake Paul Gets Knocked Out Cold on Christmas Eve | Friday, December 25, 2026",
+   "date": "2026-12-25T17:08:43Z",
+   "duration": 1121,
+   "description": "Christmas Day on the internet was a day of appointments: everything dominating the conversation was something the internet had scheduled with itself. Jake Paul was knocked out cold by Cedric Doumbe in Dubai on Christmas Eve, Robert Eggers' Werwulf opened as Christmas counter-programming, the Abeto tree unlocked its messages, Reddit argued over a Dutch court taking Meta's camera glasses off the market, and the bubbling-up ledger delivered its payoffs and held its FLAG tests honestly.\n 0:00 Welcome to The Zeitgeist: payoff morning\n 2:00 Jake Paul gets knocked out cold in Dubai\n 4:51 Werwulf opens on Christmas Day\n 6:52 The platform roundup: X, Reddit, TikTok, Instagram\n 10:41 Bubbling up:…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1798218483764-ffb48e191baa3.jpg",
+   "url": "https://open.spotify.com/episode/2GyWEf5Ah56eBBgOzOYD0C",
+   "spotify_url": "https://open.spotify.com/episode/2GyWEf5Ah56eBBgOzOYD0C",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/132221232/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Fdb269449-cf67-2847-b8d4-a8dcad7fb644.m4a",
+   "number": null
+  },
+  {
    "id": "tvinsider:2392659d f2cb 425c bb76 88e0123c605e",
    "show": "tvinsider",
    "kind": "episode",
@@ -999,6 +1041,20 @@
    "url": "https://open.spotify.com/episode/4qqn6w7xoXykXDr2AHYRVQ",
    "spotify_url": "https://open.spotify.com/episode/4qqn6w7xoXykXDr2AHYRVQ",
    "audio": "https://anchor.fm/s/119608a14/podcast/play/132219390/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F216becb5-1e33-3a6b-ae49-031558222871.m4a",
+   "number": null
+  },
+  {
+   "id": "airead:1aae4b19 d158 419e 8ca4 927d04b7fd9d",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Friday, December 25, 2026",
+   "date": "2026-12-25T16:17:31Z",
+   "duration": 1342,
+   "description": "President Trump says he will sign the unanimous chip export bill despite his reservations, Thinking Machines releases a pre-alignment checkpoint after a training run bypassed network restrictions, an Amsterdam court halts Meta smart glasses sales in the Netherlands, New York signs data center protections at $1 million per megawatt for host communities, bitcoin touches $50,000 as roughly $9-10 billion of options expire and bitcoin funds take in $281.7 million, Cohere closes its Aleph Alpha combination, Palo Alto Networks will buy Terra Security's agentic pentesting, and OpenAI resumes EIM-1 under stricter controls while Sam Altman proposes a federal AI agency.\n • Trump says he will sign the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798215425167-860ce25765664.jpg",
+   "url": "https://open.spotify.com/episode/5xZB61inlmwQ3x7N0DXV0r",
+   "spotify_url": "https://open.spotify.com/episode/5xZB61inlmwQ3x7N0DXV0r",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/132218652/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F649b053f-e83f-22d2-f3d6-a91d7c94ffd9.m4a",
    "number": null
   },
   {
@@ -1055,20 +1111,6 @@
    "url": "https://open.spotify.com/episode/3VS724MpmvMJ6nW7ZMHYdY",
    "spotify_url": "https://open.spotify.com/episode/3VS724MpmvMJ6nW7ZMHYdY",
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/132212907/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F6e38a4f2-c098-8ff7-7e7b-bbb5619b5de2.m4a",
-   "number": null
-  },
-  {
-   "id": "ladaily:302af64e 4eb9 4b3b beb7 7a5e164026cf",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Friday, December 25, 2026",
-   "date": "2026-12-25T14:08:13Z",
-   "duration": 1313,
-   "description": "Governor Newsom declares a state of emergency over the Chiquita Canyon Landfill in Castaic — with no housing help in the order and a Sunday hotel deadline still standing — Luka Doncic is ruled out for the Christmas Day game against LeBron James and the 76ers, LA County orders new bird flu protections at live bird markets, State Farm extends living-expense payments for Eaton and Palisades fire survivors, the No-Burn Alert is extended through Christmas, and the Rams play a near must-win in Seattle tonight.\n Plus the expanded what's-on segment: Darbar-E-Khalsa at Fairplex, the Marx Brothers at the New Beverly, the Lakers at Crypto, the Swiss Winter Village and Pacific Park on the Santa Monica…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798207655159-0be210eb775cc.jpg",
-   "url": "https://open.spotify.com/episode/2M7hVCQQZ0T1szeVvjQYJu",
-   "spotify_url": "https://open.spotify.com/episode/2M7hVCQQZ0T1szeVvjQYJu",
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/132211989/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F73571d00-9301-22a7-2221-833a0c03b4d3.m4a",
    "number": null
   },
   {
@@ -1318,8 +1360,8 @@
    "duration": 1030,
    "description": "The Boston Celtics beat the Portland Trail Blazers 107-104 in overtime at TD Garden on Wednesday night, surviving an 11-point halftime hole and a six-point deficit with 67 seconds left in regulation. Jayson Tatum scored 26 points, tying the game with a step-through layup at the end of the fourth, kicking to Baylor Scheierman for the go-ahead triple in overtime, and banking in the dagger three for a 101-95 lead. Paul George added 21 points, Neemias Queta returned from his knee contusion with 17 points and 16 rebounds, and Derrick White grabbed the offensive rebound that ended it. Deni Avdija led Portland, playing without Damian Lillard, Ja Morant, and Shaedon Sharpe, with 27 points, 12…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798144372056-ea802f1b7edc3.jpg",
-   "url": "https://open.spotify.com/episode/06JvaBO8a6kZxyL0AKlJ1j",
-   "spotify_url": "https://open.spotify.com/episode/06JvaBO8a6kZxyL0AKlJ1j",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Trail-Blazers-107-104-in-Overtime-Tatums-Clutch-Finish--Boston-Is-22-8--Wednesday--December-23--2026-e3uvkaq",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/132157210/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2Fe896de43-2950-bfac-94cd-b9cd9720552e.m4a",
    "number": null
   },
@@ -1331,7 +1373,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -6342,7 +6384,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -7789,20 +7831,6 @@
    "number": "9"
   },
   {
-   "id": "dominatedconvo:a37f41c9 f640 4051 a4f7 b2f7a1c6b2ce",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "Jensen Huang Is Un-Fired: Nvidia's Board Reverses Itself in Eleven Days | Tuesday, November 24, 2026",
-   "date": "2026-11-24T14:50:13Z",
-   "duration": 1252,
-   "description": "Today was a day of reversals. Nvidia's board reinstated Jensen Huang eleven days after his resignation, and the market and the feed ratified it in hours, while the investigation behind it continues. Disney set the date for Hulu's full fold into Disney+, a 2007 Feist song sits on top of TikTok through a FINNEAS cover, Hunger Games and GTA VI split one weekend and both won, Democrats hold 258 House seats, and the Clavicular court checkpoint arrives in a case this show has tracked since October.\n Timestamps\n0:00 A day of reversals: the synthesis\n1:59 Jensen Huang is back at Nvidia\n5:47 Disney swallows Hulu\n7:42 The weekend that held two giants: Hunger Games and GTA VI\n10:17 FINNEAS covers…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795531716550-f0cdb301665d3.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Jensen-Huang-Is-Un-Fired-Nvidias-Board-Reverses-Itself-in-Eleven-Days--Tuesday--November-24--2026-e3suiug",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/130025872/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F98da9dbd-53b9-94f0-03da-314bbcde08cb.m4a",
-   "number": null
-  },
-  {
    "id": "waiverwire:36d980f2 f40b 46f0 b579 5b100a4a75bc",
    "show": "waiverwire",
    "kind": "episode",
@@ -7831,17 +7859,17 @@
    "number": null
   },
   {
-   "id": "airead:d8d81442 fafc 4002 9a00 4d8f1c78546e",
-   "show": "airead",
+   "id": "ladaily:54aba54f 2dca 4550 ab7e 8de00b6b048e",
+   "show": "ladaily",
    "kind": "episode",
    "title": "Tuesday, November 24, 2026",
-   "date": "2026-11-24T12:19:37Z",
-   "duration": 1336,
-   "description": "Tuesday's edition leads with Nvidia's board unanimously reinstating Jensen Huang as CEO eleven days after his resignation, with input from senior US government officials and the investigation still open. Then: Anthropic's Claude Ship hands agents approval authority over code, GPT-6.2 Sol reaches ChatGPT's Chat tab as two older models get a December 23 retirement date, Z.ai's GLM-5.4 loops its own layers, DeepMind's agent teams find Lean-verified quantum algorithms, CrowdStrike agrees to buy Zscaler for $43.9 billion, Virginia and Oregon sue over Grok deepfakes, and bitcoin falls back below $60,000 as ETF outflows set a monthly record.\n • Nvidia reinstates Jensen Huang as CEO eleven days…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795522736501-21cc63cbb2e81.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Tuesday--November-24--2026-e3sub43",
+   "date": "2026-11-24T10:40:55Z",
+   "duration": 938,
+   "description": "The king tides peak Wednesday and Thursday morning at 8.1 to 8.4 feet, and the National Weather Service says a Coastal Flood Warning is likely today, with a High Surf Advisory for 6-to-11-foot waves; Chiquita Canyon extends free hotel stays through December 3rd as county department heads give the Board of Supervisors a full report today; Los Angeles joins New York, Chicago, Boston, and San Francisco in suing over the HUD mixed-status rule, which the city says could push more than 2,500 U.S.-citizen children in LA into homelessness; Sepulveda Transit Corridor comments closed on schedule with no extension announced, while Congresswoman Rivas presses Metro to reopen them until January; the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795516821728-8eb7a1cb51e04.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Tuesday--November-24--2026-e3su78r",
    "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/130017859/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F7f450565-72b3-85f5-e3f4-a75a61ead36f.m4a",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/130013915/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2Fb80e5298-2dc8-d3c4-18ee-3ed7864b9810.m4a",
    "number": null
   },
   {
@@ -15432,8 +15460,8 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 50,
-   "spotify_matches": 0
+   "episodes": 51,
+   "spotify_matches": 1
   },
   "morningread": {
    "ok": true,
@@ -15448,8 +15476,8 @@
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 59,
-   "spotify_matches": 1
+   "episodes": 58,
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
@@ -15480,16 +15508,16 @@
    "feed": "https://anchor.fm/s/11974f1e8/podcast/rss",
    "spotify_name": "The Columbia Read",
    "full_catalog": true,
-   "episodes": 19,
-   "spotify_matches": 0
+   "episodes": 20,
+   "spotify_matches": 1
   },
   "airead": {
    "ok": true,
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 52,
-   "spotify_matches": 0
+   "episodes": 53,
+   "spotify_matches": 1
   },
   "optionsdesk": {
    "ok": false,
@@ -15512,8 +15540,8 @@
    "feed": "https://anchor.fm/s/1195dc2c0/podcast/rss",
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
-   "episodes": 22,
-   "spotify_matches": 0
+   "episodes": 23,
+   "spotify_matches": 1
   },
   "tvinsider": {
    "ok": true,
@@ -15553,7 +15581,7 @@
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
    "episodes": 28,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "coltsdaily": {
    "ok": true,
