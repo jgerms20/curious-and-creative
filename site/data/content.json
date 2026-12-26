@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T01:25:52Z",
+ "generated_at": "2026-12-26T07:33:08Z",
  "shows": [
   {
    "key": "ccpod",
@@ -339,8 +339,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-   "latest": "2026-12-24T20:53:34Z",
-   "count": 58
+   "latest": "2026-12-25T14:08:13Z",
+   "count": 59
   },
   {
    "key": "globalread",
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-24T20:33:10Z",
-   "count": 28
+   "latest": "2026-12-25T22:49:36Z",
+   "count": 29
   },
   {
    "key": "coltsdaily",
@@ -974,6 +974,20 @@
  ],
  "episodes": [
   {
+   "id": "celticsdaily:c8073c16 c3f5 49cc 8391 0ad09620524d",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Celtics Beat the Heat 131-85: Tatum's 30 Routs Miami on Christmas, Boston Is 23-8 | Friday, December 25, 2026",
+   "date": "2026-12-25T22:49:36Z",
+   "duration": 916,
+   "description": "The Boston Celtics beat the Miami Heat 131-85 at TD Garden on Christmas Day, winning every quarter and leading by 40 in the third in a matchup of the East's top two teams. Jayson Tatum scored 30 points with nine assists, four steals, and two blocks in 30 minutes, Derrick White added 20, Payton Pritchard led a 50-point bench with 19, and Neemias Queta controlled the paint with 15 points, nine rebounds, and three blocks. Boston opened the third quarter on a 22-2 run while Miami went 0-for-9 with seven turnovers. Giannis Antetokounmpo led the Heat with 21 points and finished minus-35. Boston is 23-8, best in the East, winners of eleven straight.\n Inside: the wire-to-wire rout, Tatum's…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798238948063-e1a9602425405.jpg",
+   "url": "https://open.spotify.com/episode/7lF2N945kjyQAcJ79GDz6n",
+   "spotify_url": "https://open.spotify.com/episode/7lF2N945kjyQAcJ79GDz6n",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/132233456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Fd3238329-f61b-893b-a707-0e63ca6cf668.m4a",
+   "number": null
+  },
+  {
    "id": "columbiaread:9ca96766 9ae1 4ba7 8801 255572e4a1ae",
    "show": "columbiaread",
    "kind": "episode",
@@ -1111,6 +1125,20 @@
    "url": "https://open.spotify.com/episode/3VS724MpmvMJ6nW7ZMHYdY",
    "spotify_url": "https://open.spotify.com/episode/3VS724MpmvMJ6nW7ZMHYdY",
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/132212907/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F6e38a4f2-c098-8ff7-7e7b-bbb5619b5de2.m4a",
+   "number": null
+  },
+  {
+   "id": "ladaily:302af64e 4eb9 4b3b beb7 7a5e164026cf",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Friday, December 25, 2026",
+   "date": "2026-12-25T14:08:13Z",
+   "duration": 1313,
+   "description": "Governor Newsom declares a state of emergency over the Chiquita Canyon Landfill in Castaic — with no housing help in the order and a Sunday hotel deadline still standing — Luka Doncic is ruled out for the Christmas Day game against LeBron James and the 76ers, LA County orders new bird flu protections at live bird markets, State Farm extends living-expense payments for Eaton and Palisades fire survivors, the No-Burn Alert is extended through Christmas, and the Rams play a near must-win in Seattle tonight.\n Plus the expanded what's-on segment: Darbar-E-Khalsa at Fairplex, the Marx Brothers at the New Beverly, the Lakers at Crypto, the Swiss Winter Village and Pacific Park on the Santa Monica…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798207655159-0be210eb775cc.jpg",
+   "url": "https://open.spotify.com/episode/2M7hVCQQZ0T1szeVvjQYJu",
+   "spotify_url": "https://open.spotify.com/episode/2M7hVCQQZ0T1szeVvjQYJu",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/132211989/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F73571d00-9301-22a7-2221-833a0c03b4d3.m4a",
    "number": null
   },
   {
@@ -1373,7 +1401,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -3458,7 +3486,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -7856,20 +7884,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/Jones-Is-Gone--Richardson-Is-Back-The-Last-Six-Games-Are-an-Audition--Indianapolis-Is-3-8--Tuesday--November-24--2026-e3suflf",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609694/podcast/play/130022511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2F0a8450c5-0a2f-b93b-be85-2004f27d387d.m4a",
-   "number": null
-  },
-  {
-   "id": "ladaily:54aba54f 2dca 4550 ab7e 8de00b6b048e",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Tuesday, November 24, 2026",
-   "date": "2026-11-24T10:40:55Z",
-   "duration": 938,
-   "description": "The king tides peak Wednesday and Thursday morning at 8.1 to 8.4 feet, and the National Weather Service says a Coastal Flood Warning is likely today, with a High Surf Advisory for 6-to-11-foot waves; Chiquita Canyon extends free hotel stays through December 3rd as county department heads give the Board of Supervisors a full report today; Los Angeles joins New York, Chicago, Boston, and San Francisco in suing over the HUD mixed-status rule, which the city says could push more than 2,500 U.S.-citizen children in LA into homelessness; Sepulveda Transit Corridor comments closed on schedule with no extension announced, while Congresswoman Rivas presses Metro to reopen them until January; the…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795516821728-8eb7a1cb51e04.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Tuesday--November-24--2026-e3su78r",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/130013915/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-24%2Fb80e5298-2dc8-d3c4-18ee-3ed7864b9810.m4a",
    "number": null
   },
   {
@@ -15476,8 +15490,8 @@
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 58,
-   "spotify_matches": 0
+   "episodes": 59,
+   "spotify_matches": 1
   },
   "globalread": {
    "ok": true,
@@ -15580,8 +15594,8 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 28,
-   "spotify_matches": 0
+   "episodes": 29,
+   "spotify_matches": 1
   },
   "coltsdaily": {
    "ok": true,
