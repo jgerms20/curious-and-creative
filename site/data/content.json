@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T15:02:11Z",
+ "generated_at": "2026-12-26T19:32:21Z",
  "shows": [
   {
    "key": "ccpod",
@@ -285,8 +285,8 @@
    "complete": true,
    "art": "assets/art/dominatedconvo.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47123660/47123660-1795113011009-48dac9364263c.jpg",
-   "latest": "2026-12-25T17:08:43Z",
-   "count": 51
+   "latest": "2026-12-26T15:08:45Z",
+   "count": 52
   },
   {
    "key": "morningread",
@@ -974,6 +974,20 @@
  ],
  "episodes": [
   {
+   "id": "dominatedconvo:ac6422e8 902a 444b 89ad ec9655977295",
+   "show": "dominatedconvo",
+   "kind": "episode",
+   "title": "Harry Potter Is Back and Boxing Day Belongs to the Rewatch | Saturday, December 26, 2026",
+   "date": "2026-12-26T15:08:45Z",
+   "duration": 1256,
+   "description": "Boxing Day online is the internet's instant-replay day: nothing new needs to happen, because Christmas was so pre-scheduled that the day after is the same moments replayed with the arguments fully formed. HBO's Harry Potter premiere became a rewatch argument, Wham's Last Christmas collected a second crown in two days, Jake Paul's knockout became a comeback announcement, and the Christmas formats kept charting past their own expiry date.\n 0:00 Welcome to The Zeitgeist: the rewatch day\n 2:34 Harry Potter is back: day two belongs to the rewatch\n 6:09 Last Christmas: the Christmas crown, confirmed twice\n 9:21 Jake Paul walks back the retirement talk\n 12:01 The platform roundup: X, Reddit,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1798297687027-12298237df6e38.jpg",
+   "url": "https://open.spotify.com/episode/2E8aRQ2kCxak41wDY9JkIc",
+   "spotify_url": "https://open.spotify.com/episode/2E8aRQ2kCxak41wDY9JkIc",
+   "audio": "https://anchor.fm/s/119799630/podcast/play/132266877/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F06f33be2-f70a-2e8a-ab38-62953640101e.m4a",
+   "number": null
+  },
+  {
    "id": "celticsdaily:c8073c16 c3f5 49cc 8391 0ad09620524d",
    "show": "celticsdaily",
    "kind": "episode",
@@ -1024,8 +1038,8 @@
    "duration": 1121,
    "description": "Christmas Day on the internet was a day of appointments: everything dominating the conversation was something the internet had scheduled with itself. Jake Paul was knocked out cold by Cedric Doumbe in Dubai on Christmas Eve, Robert Eggers' Werwulf opened as Christmas counter-programming, the Abeto tree unlocked its messages, Reddit argued over a Dutch court taking Meta's camera glasses off the market, and the bubbling-up ledger delivered its payoffs and held its FLAG tests honestly.\n 0:00 Welcome to The Zeitgeist: payoff morning\n 2:00 Jake Paul gets knocked out cold in Dubai\n 4:51 Werwulf opens on Christmas Day\n 6:52 The platform roundup: X, Reddit, TikTok, Instagram\n 10:41 Bubbling up:…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1798218483764-ffb48e191baa3.jpg",
-   "url": "https://open.spotify.com/episode/2GyWEf5Ah56eBBgOzOYD0C",
-   "spotify_url": "https://open.spotify.com/episode/2GyWEf5Ah56eBBgOzOYD0C",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Jake-Paul-Gets-Knocked-Out-Cold-on-Christmas-Eve--Friday--December-25--2026-e3v1irg",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/132221232/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Fdb269449-cf67-2847-b8d4-a8dcad7fb644.m4a",
    "number": null
   },
@@ -1206,8 +1220,8 @@
    "duration": 1255,
    "description": "Marvin Harrison Jr. caught the game-winner with 55 seconds left, and the Houston Texans beat the Philadelphia Eagles 17-13 in the rain at Lincoln Financial Field to open Week 16 on Christmas Eve. C.J. Stroud threw two touchdowns and took zero sacks behind a line that kept him clean all night; Tanner McKee, starting with Jalen Hurts out, Kenny Milton's season over, and Saquon Barkley on injured reserve, nearly stole it late before the final drive stalled. Both teams were already eliminated, and both played like it mattered anyway.\n Timestamps:\n (00:00) Welcome to The Blitz.\n (03:37) The Game: A Punting Duel in the Rain\n (07:27) The Finish: Harrison Jr. Inside the Final Minute\n (11:18)…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798173725486-f52fd52b0a6c98.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Harrison-Jr--Scores-Inside-the-Final-Minute-Texans-Beat-the-Eagles-17-13-on-Christmas-Eve--Thursday--December-24--2026-e3v0be6",
-   "spotify_url": null,
+   "url": "https://open.spotify.com/episode/0fGNPKpxRMJGT4HDvgGUCz",
+   "spotify_url": "https://open.spotify.com/episode/0fGNPKpxRMJGT4HDvgGUCz",
    "audio": "https://anchor.fm/s/1196c5024/podcast/play/132180870/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F6cf30ab3-1642-264f-b681-3c151a570b2f.m4a",
    "number": null
   },
@@ -1401,7 +1415,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -3486,7 +3500,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -7606,20 +7620,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/130101136/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F395d295c-c998-ea0f-facd-7df986441463.m4a",
    "number": "286"
-  },
-  {
-   "id": "dominatedconvo:9bd45d6c bc24 4a08 9a58 ff56eb7ce884",
-   "show": "dominatedconvo",
-   "kind": "episode",
-   "title": "Jensen Huang Apologizes a Day After Nvidia Un-Fired Him | Wednesday, November 25, 2026",
-   "date": "2026-11-25T15:09:20Z",
-   "duration": 817,
-   "description": "Thanksgiving Eve was a day of second thoughts. Jensen Huang is reported to have apologized to Nvidia staff a day after the board reinstated him (developing, single-aggregator sourcing, flagged on air), Anthropic briefly fell below its own $83 IPO price, and GTA 6's launch week became a fight over PC ports, DMCA takedowns, fake-patch malware, and the GTA flu. Plus the Clavicular correction this show owed you, Tidal's AI-music ban, and a Christmas takeover of the TikTok charts.\n 0:00 Welcome: the day of second thoughts\n1:18 Jensen Huang's reported apology\n2:55 Anthropic slips below its IPO price\n4:17 GTA 6: the PC fight and the GTA flu\n7:20 The Clavicular correction\n8:42 Platform roundup: X,…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1795619329501-19f98ff2efd14.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Jensen-Huang-Apologizes-a-Day-After-Nvidia-Un-Fired-Him--Wednesday--November-25--2026-e3t0rcd",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119799630/podcast/play/130100045/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F993e43c3-7768-5c3f-7c0a-e112e32965a5.m4a",
-   "number": null
   },
   {
    "id": "waiverwire:4fe62a70 1c40 4030 a06c a590119c392b",
@@ -15474,7 +15474,7 @@
    "feed": "https://anchor.fm/s/119799630/podcast/rss",
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
-   "episodes": 51,
+   "episodes": 52,
    "spotify_matches": 1
   },
   "morningread": {
@@ -15576,10 +15576,10 @@
   "blitz": {
    "ok": true,
    "feed": "https://anchor.fm/s/1196c5024/podcast/rss",
-   "spotify_name": "Harrison Jr. Scores Inside the Final Minute: Texans Beat the Eagles 17-13 on Christmas Eve | Thursday, December 24, 2026",
+   "spotify_name": "The Blitz",
    "full_catalog": true,
    "episodes": 28,
-   "spotify_matches": 0
+   "spotify_matches": 1
   },
   "waiverwire": {
    "ok": true,
