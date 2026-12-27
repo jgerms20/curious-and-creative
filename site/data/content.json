@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T19:00:50Z",
+ "generated_at": "2026-12-27T23:01:33Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -420,8 +420,8 @@
    "complete": true,
    "art": "assets/art/nyread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
-   "latest": "2026-12-25T16:32:37Z",
-   "count": 32
+   "latest": "2026-12-27T06:06:49Z",
+   "count": 33
   },
   {
    "key": "columbiaread",
@@ -547,8 +547,8 @@
    "complete": true,
    "art": "assets/art/hollywoodinsider.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-   "latest": "2026-12-25T17:17:50Z",
-   "count": 23
+   "latest": "2026-12-27T06:07:21Z",
+   "count": 24
   },
   {
    "key": "tvinsider",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-27T05:04:35Z",
-   "count": 51
+   "latest": "2026-12-27T07:58:19Z",
+   "count": 52
   },
   {
    "key": "blitz",
@@ -985,6 +985,48 @@
    "url": "https://open.spotify.com/episode/1oH7zNxryMWWoobNgkkTYY",
    "spotify_url": "https://open.spotify.com/episode/1oH7zNxryMWWoobNgkkTYY",
    "audio": "https://anchor.fm/s/119aba9b8/podcast/play/132331897/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F0dd624be-de96-90ad-a256-d967748c1010.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:daee6008 9f93 4a27 ba5f c4d95ef86174",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Flagg's 41 and 15 Assists Lead Dallas Past Phoenix, and Reid's 31 Lifts Charlotte in Atlanta | Saturday, December 26, 2026",
+   "date": "2026-12-27T07:58:19Z",
+   "duration": 1102,
+   "description": "Cooper Flagg scored 41 points and tied his career high with 15 assists as Dallas rallied from 14 down to beat Phoenix 117-109, and Naz Reid's season-high 31 lifted Charlotte past Atlanta 111-107 in a game with 21 lead changes.\n Scores: Wizards 123, Trail Blazers 113 · Hornets 111, Hawks 107 · Pacers 118, Jazz 114 · Nets 113, Pelicans 110 · Magic 94, Raptors 84 · Pistons 115, Bulls 106 · Mavericks 117, Suns 109 · Grizzlies 122, Clippers 100.\n Flagg ran the whole comeback: 13 of 23 from the field, 15 of 16 at the line, and the go-ahead alley-oop to Daniel Gafford with 1:29 left, as Dallas won its fourth straight and seventh of eight to reach 19-11. Devin Booker scored 31 for Phoenix and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798358244665-5fecde011a3af.jpg",
+   "url": "https://open.spotify.com/episode/6cSEuglTQ3k9cweb9eWqBn",
+   "spotify_url": "https://open.spotify.com/episode/6cSEuglTQ3k9cweb9eWqBn",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/132331238/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fd65171fb-8f2c-5ed1-39dc-254f22fd1e09.m4a",
+   "number": null
+  },
+  {
+   "id": "hollywoodinsider:67df2a40 e546 47fc bbc6 0d852b3be79e",
+   "show": "hollywoodinsider",
+   "kind": "episode",
+   "title": "The Movie Amazon Made About OpenAI, Then Would Not Release | Saturday, December 26, 2026",
+   "date": "2026-12-27T06:07:21Z",
+   "duration": 780,
+   "description": "Neon's Artificial, the Sam Altman film Amazon MGM made and then dropped, opens on Christmas Day, while Jumanji: Open World beats its own preview mark, Werwulf tests the Eggers Christmas slot, Doomsday hits $519.7 million in seven days, Dune runs ahead of Part Two, and A24 sends The Debut wide.\n • The Movie Amazon Made About OpenAI, Then Would Not Release — https://popculturepit.com/artificial-christmas-day-andrew-garfield-sam-altman-neon/\n • Jumanji: Open World Beats Its Own Preview Mark With $5.6 Million — https://www.filmbunch.com/2026/12/jumanji-open-world-werwulf-north-america-previews/\n • Werwulf's $2.35 Million Previews Say the Eggers Christmas Slot Is Real —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1798351580621-f38215a64cde7.jpg",
+   "url": "https://open.spotify.com/episode/228EA7JqxePxoyP6Ld45rL",
+   "spotify_url": "https://open.spotify.com/episode/228EA7JqxePxoyP6Ld45rL",
+   "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/132325511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fdc7cec10-2d4c-70cd-c1e9-ac2d22b2449c.m4a",
+   "number": null
+  },
+  {
+   "id": "nyread:ddb89d87 9b39 4039 b5e4 4bcc9bb4077c",
+   "show": "nyread",
+   "kind": "episode",
+   "title": "Saturday, December 26, 2026",
+   "date": "2026-12-27T06:06:49Z",
+   "duration": 1250,
+   "description": "A Staten Island family grieves after the Christmas Day search for five-year-old Shawnelliot Caldwell ends in tragedy, Washington warns it will step in on subway safety, the 1, 2 and 3 trains go dark for 80 blocks on Christmas morning, a Liberty Avenue shooting leaves one man dead in Queens, another coastal storm approaches Sunday night, the comptroller maps a budget gap from $2.2 billion to $12.7 billion, a hobbled mayor reckons with the city's accessibility gaps, and the city's $23 million public restroom push — plus Mulchfest opens and the Nutcracker and Lightscape return.\n • Staten Island boy found dead after Christmas search —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798351564686-d59b84f4b67b38.jpg",
+   "url": "https://open.spotify.com/episode/7Cqm93DcqcyebiAvMp2Hgp",
+   "spotify_url": "https://open.spotify.com/episode/7Cqm93DcqcyebiAvMp2Hgp",
+   "audio": "https://anchor.fm/s/119608a14/podcast/play/132325481/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F245b51d5-acc8-0e58-2f51-1e06023f904d.m4a",
    "number": null
   },
   {
@@ -1583,7 +1625,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -8083,20 +8125,6 @@
    "number": null
   },
   {
-   "id": "fastbreak:31b35481 93bd 45d1 b8b8 32c16466f04c",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Sunday, November 22, 2026",
-   "date": "2026-11-23T04:42:13Z",
-   "duration": 1351,
-   "description": "Jamal Murray scored a season-high 45 points and Nikola Jokic posted his 202nd career triple-double (37 points, 18 rebounds, 11 assists) as Denver outlasted Chicago 151-145 in overtime — one of four triple-doubles across a seven-game Sunday. Golden State edged Boston 88-87 without Stephen Curry, and Miami won its seventh straight, 123-113 over Oklahoma City.\n Scores: Hawks 107, Pistons 97 · Heat 123, Thunder 113 · Wizards 116, Magic 96 · Nuggets 151, Bulls 145 (OT) · Mavericks 116, Jazz 114 · Knicks 113, Pacers 106 · Warriors 88, Celtics 87.\n The deep dive: The triple-double night — Murray and Jokic combine for 82 and a duo record in Chicago, Jokic closes to seven behind Westbrook's all-time…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795489313941-e938b9f894b9.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Sunday--November-22--2026-e3srpco",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/129934168/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-23%2Fdeaa20d8-faab-e208-03d9-151477e2f0d4.m4a",
-   "number": null
-  },
-  {
    "id": "celticsdaily:f9a7d734 f226 4dea 8704 585ae3afca4f",
    "show": "celticsdaily",
    "kind": "episode",
@@ -8594,7 +8622,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -10585,20 +10613,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms200/episodes/Saturday--October-31--2026-e3rflhn",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dae0c/podcast/play/128488439/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F5caf2555-3b7d-77ce-e36a-7e759bbd3adf.m4a",
-   "number": null
-  },
-  {
-   "id": "nyread:91a8a481 50db 44a3 a6f2 8700addb3ec9",
-   "show": "nyread",
-   "kind": "episode",
-   "title": "Saturday, October 31, 2026",
-   "date": "2026-10-31T10:31:34Z",
-   "duration": 1299,
-   "description": "Halloween Saturday in New York: the Council hears a plan for a full Department of Community Safety, the racial equity chair fight settles into a deal that keeps Linda Tigani until July, Governor Hochul's $100-$200 rebate checks land in mailboxes as her own allies question one-time handouts, early voting heads into its final weekend, the marathon starts closing bridges tonight at 11, the Village Halloween Parade takes Sixth Avenue at 7, the attorney general race goes to the subway, and seven barn owls try to hold onto a West 75th Street water tower.\n Stories: Department of Community Safety hearing · Tigani and the Commission on Racial Equity · Hochul rebate checks · Early voting's final…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1793807984579-de7fcd1518774.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Saturday--October-31--2026-e3rfldg",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119608a14/podcast/play/128488304/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2Fdf24bf72-4c4c-e92b-284f-abe1dc441c45.m4a",
    "number": null
   },
   {
@@ -15584,8 +15598,8 @@
    "feed": "https://anchor.fm/s/119608a14/podcast/rss",
    "spotify_name": "The New York Read",
    "full_catalog": true,
-   "episodes": 32,
-   "spotify_matches": 0
+   "episodes": 33,
+   "spotify_matches": 1
   },
   "columbiaread": {
    "ok": true,
@@ -15624,8 +15638,8 @@
    "feed": "https://anchor.fm/s/1195dc2c0/podcast/rss",
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
-   "episodes": 23,
-   "spotify_matches": 0
+   "episodes": 24,
+   "spotify_matches": 1
   },
   "tvinsider": {
    "ok": true,
@@ -15640,8 +15654,8 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 51,
-   "spotify_matches": 0
+   "episodes": 52,
+   "spotify_matches": 1
   },
   "blitz": {
    "ok": true,
