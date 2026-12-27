@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T23:49:50Z",
+ "generated_at": "2026-12-27T06:06:19Z",
  "shows": [
   {
    "key": "ccpod",
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-25T13:52:04Z",
-   "count": 61
+   "latest": "2026-12-27T05:28:10Z",
+   "count": 62
   },
   {
    "key": "ladaily",
@@ -339,8 +339,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-   "latest": "2026-12-25T14:08:13Z",
-   "count": 59
+   "latest": "2026-12-27T05:39:30Z",
+   "count": 60
   },
   {
    "key": "globalread",
@@ -366,8 +366,8 @@
    "complete": true,
    "art": "assets/art/globalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105275/47105275-1796513466077-46deb21e50de8.jpg",
-   "latest": "2026-12-25T16:02:39Z",
-   "count": 57
+   "latest": "2026-12-27T05:39:08Z",
+   "count": 58
   },
   {
    "key": "marketread",
@@ -393,8 +393,8 @@
    "complete": true,
    "art": "assets/art/marketread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105283/47105283-1796513228592-544d771b14cb18.jpg",
-   "latest": "2026-12-25T14:42:18Z",
-   "count": 54
+   "latest": "2026-12-27T05:53:27Z",
+   "count": 55
   },
   {
    "key": "nyread",
@@ -474,8 +474,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-   "latest": "2026-12-25T16:17:31Z",
-   "count": 53
+   "latest": "2026-12-27T06:02:07Z",
+   "count": 54
   },
   {
    "key": "optionsdesk",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-24T20:34:58Z",
-   "count": 50
+   "latest": "2026-12-27T05:04:35Z",
+   "count": 51
   },
   {
    "key": "blitz",
@@ -627,8 +627,8 @@
    "complete": true,
    "art": "assets/art/blitz.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114961/47114961-1793415939925-cce7d89e0ed85.jpg",
-   "latest": "2026-12-25T04:42:46Z",
-   "count": 28
+   "latest": "2026-12-27T05:14:49Z",
+   "count": 30
   },
   {
    "key": "waiverwire",
@@ -709,8 +709,8 @@
    "complete": true,
    "art": "assets/art/coltsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107277/47107277-1796339574025-058565ebccefb8.jpg",
-   "latest": "2026-12-24T13:24:27Z",
-   "count": 25
+   "latest": "2026-12-27T01:00:01Z",
+   "count": 26
   },
   {
    "key": "cfbdaily",
@@ -736,8 +736,8 @@
    "complete": true,
    "art": "assets/art/cfbdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107287/47107287-1793485331322-9f8d5fde73df9.jpg",
-   "latest": "2026-12-23T06:59:33Z",
-   "count": 27
+   "latest": "2026-12-27T04:24:15Z",
+   "count": 28
   },
   {
    "key": "cbbdaily",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-25T14:25:56Z",
-   "count": 49
+   "latest": "2026-12-27T05:55:29Z",
+   "count": 50
   },
   {
    "key": "cutandsew",
@@ -973,6 +973,160 @@
   }
  ],
  "episodes": [
+  {
+   "id": "airead:3a4f5f57 cf67 4a12 bf06 8823b1864044",
+   "show": "airead",
+   "kind": "episode",
+   "title": "Saturday, December 26, 2026",
+   "date": "2026-12-27T06:02:07Z",
+   "duration": 588,
+   "description": "Coinbase confirms a Christmas Day deposit-bug exploit that took corporate cash while customer funds were untouched, Bitcoin reclaims $50,000 in thin holiday trading as spot ETFs take in $281.7M, a Lido staking operator exits its validators after a breach, Claude 5.6 draws a public guardrail argument, the four-states lawsuit heads to its December 30 deadline, DeepSeek undercuts rival image-search pricing, and a reported Gemini delay stays unconfirmed.\n • Coinbase confirms a Christmas Day exploit that took corporate cash — https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe\n • Bitcoin touches $50,000 as spot bitcoin ETFs take in $281.7M and options expire —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798351299809-85c15776ae2018.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Saturday--December-26--2026-e3v4oe0",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119609054/podcast/play/132325248/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fd9cd44a0-52a6-5392-478a-fc5478762bdf.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:277ed6af 03c3 492c bf39 78b076b75513",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Saturday, December 26, 2026",
+   "date": "2026-12-27T05:55:29Z",
+   "duration": 1178,
+   "description": "Eight days before the 120th Congress convenes, the Washington Post reports that Chief of Staff Stephen Miller has authorized a back channel to Democrats on health care, drug prices, government spending and credit card swipe fees — even as the tariffs stay on executive rails the new Congress cannot touch, the defense bill fails for the first time in 65 years, and everything collides on one choreographed day: Sunday, January 3rd.\n Timestamps\n0:13 Welcome — a back channel, a tariff clock, and a handover\n0:26 The Miller Back Channel: Dealmaking Before the Gridlock\n6:43 Congress Changed Hands. The Tariffs Did Not.\n11:03 The Defense Bill Fails for the First Time in 65 Years\n14:50 January 3rd: The…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798350873508-30f7c669993648.jpg",
+   "url": "https://open.spotify.com/episode/1gQQxSKtUHvCzsvGARP21C",
+   "spotify_url": "https://open.spotify.com/episode/1gQQxSKtUHvCzsvGARP21C",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/132324888/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fc3be1180-3395-53fb-f677-121bc69b288c.m4a",
+   "number": null
+  },
+  {
+   "id": "marketread:cae77592 c656 45f3 b899 4d160a7ce0c9",
+   "show": "marketread",
+   "kind": "episode",
+   "title": "Saturday, December 26, 2026",
+   "date": "2026-12-27T05:53:27Z",
+   "duration": 939,
+   "description": "Saturday, December 26th: Wall Street is dark for a second straight day, so the final week of 2026 is set up on Thursday's Christmas Eve close — Dow 50,539.15, S&P 500 7,430.93, Nasdaq 25,187.15 — with the Santa Claus window open, President Trump saying he will sign the chip export bill over Beijing's threat of countermeasures, Tokyo core inflation at 3.1%, the VIX at 14.82, and four sessions left before Wednesday's Fed minutes and Tesla's January 2 delivery report.\n • Santa Claus window opens higher on the Christmas Eve close — https://www.finflashapp.com/trending/last-trading-week-2026-tesla-tariffs-fed\n • Trump says he will sign the chip export bill as China threatens countermeasures —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1798350765291-7a1afd144d63.jpg",
+   "url": "https://open.spotify.com/episode/3UZ7U4DkcG31q1irpQTBtv",
+   "spotify_url": "https://open.spotify.com/episode/3UZ7U4DkcG31q1irpQTBtv",
+   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/132324765/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F7da26032-75e7-fcf7-0682-b969ee5542df.m4a",
+   "number": null
+  },
+  {
+   "id": "ladaily:900b4ddb 827a 4ba1 8d11 27fa9412a097",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Saturday, December 26, 2026",
+   "date": "2026-12-27T05:39:30Z",
+   "duration": 1310,
+   "description": "The Rams lose their near must-win in Seattle 20-13 on a failed fourth-and-one and fall to the edge of the playoff picture, LeBron James returns to Los Angeles as a 76er and leads Philadelphia past the Luka-less Lakers 126-104 — with a first-in-NBA-history father-versus-son moment against Bronny — LA's first speed cameras start writing real fines today, Chiquita Canyon families face a Sunday hotel checkout with no new housing help announced, the mayor's Homekey investigation gets a more complicated number, a court ruling reopens LA's permanent housing grants, and the New Year's storm forecast sharpens.\n Plus the expanded what's-on segment: the 50th Kwanzaa Gwaride Parade down Crenshaw to…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798349935385-72e21718d6058.jpg",
+   "url": "https://open.spotify.com/episode/3i3556B0o82asPJgXUO40M",
+   "spotify_url": "https://open.spotify.com/episode/3i3556B0o82asPJgXUO40M",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/132323959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ff42187a5-9c4c-1260-fd34-d840d7e4e0bd.m4a",
+   "number": null
+  },
+  {
+   "id": "globalread:fd833d58 256c 4e63 874e 6d91540eb1fc",
+   "show": "globalread",
+   "kind": "episode",
+   "title": "Missiles Strike Kyiv Moments After Christmas Ceasefire Ends | Saturday, December 26, 2026",
+   "date": "2026-12-27T05:39:08Z",
+   "duration": 1420,
+   "description": "Missiles strike Kyiv moments after the Christmas ceasefire ends at midnight; Ethiopia calls the Sudan border conflict alarming and denies attacks came from its territory; Congo's Ebola death toll surpasses 7,000; a Boko Haram attack kills 56 Chadian soldiers; a vessel is struck at Yemen's Ras Isa port and the Houthis threaten Saudi ports; a US warship is spotted off Cuba; South Korea begins work on a nuclear-powered submarine; landslides kill 17 in northern Ecuador; a crowd crush kills 19 in Nigeria after a false report of a Christmas food handout; and Myanmar's leader heads to China ahead of a peace conference.\n • Missiles strike Kyiv after Christmas ceasefire ends —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1798349902838-9d9b0b69507d7.jpg",
+   "url": "https://open.spotify.com/episode/4K4aGTHwkcR3UJKtC9ZdIY",
+   "spotify_url": "https://open.spotify.com/episode/4K4aGTHwkcR3UJKtC9ZdIY",
+   "audio": "https://anchor.fm/s/1195d888c/podcast/play/132323893/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F9d26d2ca-2462-fa8a-1caf-c68983d6ec8e.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:be4047cf 4e06 494e 9f05 8b88d86d76d7",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Saturday, December 26, 2026",
+   "date": "2026-12-27T05:28:10Z",
+   "duration": 1250,
+   "description": "Russia struck Kyiv with missiles about an hour after the American-brokered Christmas ceasefire expired, killing one person and cutting water across parts of the capital. Plus: President Trump uses his Christmas message to promise a new-year deportation push; tens of thousands in the Northeast wake without power as the storm's ice and the return trip collide; an American sea base is filmed off Cuba as Trinidad and Tobago pulls its diplomats from Havana; the Santa Claus rally at the halfway mark of a strange year; an early flu season meets the holiday gatherings; Los Angeles County puts its live bird markets under order; and 20 seconds in Denver steal Christmas.\n In today's brief:\n • Kyiv Is…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798349246628-7e78e354b158a8.jpg",
+   "url": "https://open.spotify.com/episode/0PM0Qu8CpoQIKgQZ3WJRte",
+   "spotify_url": "https://open.spotify.com/episode/0PM0Qu8CpoQIKgQZ3WJRte",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/132323306/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F99cb8ee3-7234-70ae-387e-9e2596d0fdc7.m4a",
+   "number": null
+  },
+  {
+   "id": "blitz:715fecc2 49e2 4db8 99e2 7cad371c27b1",
+   "show": "blitz",
+   "kind": "episode",
+   "title": "Allen Hits Moore for 46 Yards With 70 Seconds Left: Bills Beat the Broncos 24-20 on Christmas | Friday, December 25, 2026",
+   "date": "2026-12-27T05:14:49Z",
+   "duration": 645,
+   "description": "Josh Allen hit DJ Moore for 46 yards with 70 seconds left and Buffalo beat Denver 24-20 on Christmas, snapping the Broncos' NFL-record 18-game one-score winning streak; Chicago ground out a 21-19 win over Green Bay to clinch a playoff berth, Detroit's too; and Seattle surged late to beat the Rams 20-13. Three games, three finishes inside the final minutes, and the playoff picture rewired.\n Week 16 finals so far: Texans 17, Eagles 13 · Bills 24, Broncos 20 · Bears 21, Packers 19 · Seahawks 20, Rams 13\n Chapters:\n (00:00) Allen Hits Moore for 46: Bills 24, Broncos 20\n (04:20) Bears Grind Out the Clincher, Seahawks Surge Late\n (06:33) The Playoff Picture After Christmas\n (08:05) Awards Watch\n…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798348460752-773036d7310d08.jpg",
+   "url": "https://open.spotify.com/episode/2VPv3BXPnrpvSsitTght8W",
+   "spotify_url": "https://open.spotify.com/episode/2VPv3BXPnrpvSsitTght8W",
+   "audio": "https://anchor.fm/s/1196c5024/podcast/play/132322535/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fadafe6e9-032c-02e7-a1c6-95585beb2a15.m4a",
+   "number": null
+  },
+  {
+   "id": "fastbreak:26841e82 d3e1 4d56 b287 ac9594f70cc3",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Wembanyama's 41 Lifts the Spurs Past the Knicks in the Finals Rematch, and LeBron's 76ers Rout the Lakers in His LA Return | Friday, December 25, 2026",
+   "date": "2026-12-27T05:04:35Z",
+   "duration": 727,
+   "description": "Victor Wembanyama scored 41 points with 13 rebounds, including the four-point play with 1:03 left, as San Antonio beat New York 93-91 at Madison Square Garden in a Finals rematch; Boston routed Miami 131-85; Tyrese Maxey's 29 led Philadelphia past the Lakers 126-104 in LeBron James's record 21st Christmas game; Oklahoma City held off Minnesota 114-107 behind Shai Gilgeous-Alexander's 38; and Nikola Jokic's 205th career triple-double carried Denver past Golden State 116-108. Five games, one Christmas Day.\n Scores: San Antonio 93, New York 91; Boston 131, Miami 85; Philadelphia 126, Los Angeles Lakers 104; Oklahoma City 114, Minnesota 107; Denver 116, Golden State 108.\n The deep segment:…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798347837974-ea1058aa646be8.jpg",
+   "url": "https://open.spotify.com/episode/2xQ0EGgtMnicirI0uCzksR",
+   "spotify_url": "https://open.spotify.com/episode/2xQ0EGgtMnicirI0uCzksR",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/132321961/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F5797b1a4-2433-89df-3be0-107b60767761.m4a",
+   "number": null
+  },
+  {
+   "id": "blitz:42bc7d90 9c26 4077 8677 46ebf94b37ce",
+   "show": "blitz",
+   "kind": "episode",
+   "title": "Commanders Score 17 Straight to Stun the Vikings: Minnesota's Clinch Waits as Bengals Roll the Colts | Saturday, December 26, 2026",
+   "date": "2026-12-27T04:37:37Z",
+   "duration": 1173,
+   "description": "Washington scored 17 unanswered points to beat Minnesota 17-10 at U.S. Bank Stadium, Jayden Daniels throwing for 218 yards and a touchdown and Antonio Williams scoring the 22-yard go-ahead touchdown late in the fourth, and a Vikings team that needed only a win or a tie to clinch a playoff berth goes home empty. Plus Joe Burrow's four touchdown passes and the five Indianapolis turnovers in Cincinnati's 41-23 win at Lucas Oil Stadium, the updated playoff scenarios, the awards watch, and the Sunday and Monday slate that closes Week 16.\n Week 16 finals so far: Texans 17, Eagles 13 · Bills 24, Broncos 20 · Bears 21, Packers 19 · Seahawks 20, Rams 13 · Commanders 17, Vikings 10 · Bengals 41,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798346208792-b348a03f43ec18.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Commanders-Score-17-Straight-to-Stun-the-Vikings-Minnesotas-Clinch-Waits-as-Bengals-Roll-the-Colts--Saturday--December-26--2026-e3v4jjr",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/1196c5024/podcast/play/132320315/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fad4c6f50-7306-1287-4ae9-6870065910d0.m4a",
+   "number": null
+  },
+  {
+   "id": "cfbdaily:857c0306 e6b3 4c3d ad43 e55a12358fd7",
+   "show": "cfbdaily",
+   "kind": "episode",
+   "title": "James Madison Makes Sun Belt History at Fenway, the ACC Goes 0-for-3, and UCF Ends Minnesota's Bowl Streak | Saturday, December 26, 2026",
+   "date": "2026-12-27T04:24:15Z",
+   "duration": 1152,
+   "description": "On the bowl Saturday between the playoff's first round and its quarterfinals, James Madison beat Pittsburgh 31-17 at Fenway Park for the Sun Belt's first bowl win over a power-conference opponent, Illinois rode true freshman Dane Eisenmenger past North Carolina 35-14, UCF held Minnesota to three points to end the nation's longest bowl winning streak, Northwestern survived Virginia 20-14 at Yankee Stadium, and Marshall closed out Central Michigan 41-24 — an 0-for-3 day for the ACC and a 2-for-0 day for the Sun Belt.\n Cold open: what the day meant • The synthesis: conference depth, tested • Key results: Fenway, Charlotte, Tempe, the Bronx and Mobile • Awards watch: the Heisman is decided, and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1798345406842-ce4373a1c45318.jpg",
+   "url": "https://open.spotify.com/episode/1aPpUwyLCCYLX0isndv3gB",
+   "spotify_url": "https://open.spotify.com/episode/1aPpUwyLCCYLX0isndv3gB",
+   "audio": "https://anchor.fm/s/119609a7c/podcast/play/132319570/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fc6c91b93-56a8-bedf-4172-83251ec10a2e.m4a",
+   "number": null
+  },
+  {
+   "id": "coltsdaily:10cef79d 0e86 4b3f 8d65 0c49f7c91e78",
+   "show": "coltsdaily",
+   "kind": "episode",
+   "title": "Five Turnovers Give It Away: Richardson's Meltdown Hands Cincinnati the Game, Indianapolis Is 4-11 | Saturday, December 26, 2026",
+   "date": "2026-12-27T01:00:01Z",
+   "duration": 1125,
+   "description": "The Cincinnati Bengals beat the Indianapolis Colts 41-23 at Lucas Oil Stadium. Indianapolis led 13-10 in the second quarter and trailed just 20-16 at halftime, but Anthony Richardson turned the ball over five times in the second half collapse: 18 of 33 for 203 yards with four interceptions and a lost fumble, against 10 carries for 83 yards and a rushing touchdown. Samaje Perine, starting for the injured Chase Brown, ran for a career-high 137 yards and two total touchdowns, Joe Burrow threw four touchdown passes with no interceptions, and Indianapolis falls to 4-11.\n Segments: the recap in depth, Richardson's five turnovers, Perine's career day and Burrow's red-zone efficiency, Warren and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107277/47107277-1798333174673-01800f9b117cc8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2060/episodes/Five-Turnovers-Give-It-Away-Richardsons-Meltdown-Hands-Cincinnati-the-Game--Indianapolis-Is-4-11--Saturday--December-26--2026-e3v467t",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/119609694/podcast/play/132306621/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fb3c2049d-5fdd-b94b-e5e5-f93b94241de0.m4a",
+   "number": null
+  },
   {
    "id": "dominatedconvo:ac6422e8 902a 444b 89ad ec9655977295",
    "show": "dominatedconvo",
@@ -1108,8 +1262,8 @@
    "duration": 1197,
    "description": "The Christmas ceasefire between Russia and Ukraine broadly holds through its first full day as both sides claim violations and Moscow rejects an extension; Sudan's army says RSF fighters crossed from Ethiopia; floods kill 115 in Kinshasa; South Korea battles an oil spill after a tanker collision; five die in a disputed Iraq militia incident; Ebola cases in rebel-held Congo run four times the official count; Japan agrees a record payment for hosting US troops; Cuba braces amid reports of possible US action; and Bethlehem fills Manger Square for Christmas.\n • Christmas ceasefire broadly holds, extension rejected —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1798214528438-cf247085b2ae2.jpg",
-   "url": "https://open.spotify.com/episode/1rCviEHE7A3t8rFZMnHv0i",
-   "spotify_url": "https://open.spotify.com/episode/1rCviEHE7A3t8rFZMnHv0i",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Christmas-Ceasefire-Broadly-Holds--Extension-Rejected--Friday--December-25--2026-e3v1fev",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/132217759/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Fc643dba3-5521-d1eb-2282-a71e7865c338.m4a",
    "number": null
   },
@@ -1122,8 +1276,8 @@
    "duration": 607,
    "description": "Christmas Day, and Wall Street is dark — so this edition works off Thursday's Christmas Eve close and the one market that traded. The Dow closed above 50,500 for the first time as the Santa Claus rally window opened higher, President Trump said he will sign the sweeping AI chip export-controls bill while semiconductors lagged the tape, Anthropic closed at another record, Tokyo slipped as its core inflation hit 3.1%, the VIX went home at 14.82, mortgage rates ended the year at 7.21%, and the week ahead turns on Wednesday's Federal Reserve minutes.\n • Christmas Eve close: Santa rally window opens higher, Dow 50,539.15 —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1798209713452-8a369b658cfd1.jpg",
-   "url": "https://open.spotify.com/episode/1zhXAzviKJ3nVQcYzINSZC",
-   "spotify_url": "https://open.spotify.com/episode/1zhXAzviKJ3nVQcYzINSZC",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Friday--December-25--2026-e3v1bhc",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/132213740/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F8ce94bac-c511-cfe6-0bc8-91e7d8aedad1.m4a",
    "number": null
   },
@@ -1136,8 +1290,8 @@
    "duration": 1269,
    "description": "The Justice Department answered Congressman Robert Garcia's Christmas Eve deadline under the Epstein Files Transparency Act II with a four-page letter offering reading-room access only — no copies for committee staff, a privilege carve-out, and a flat denial that pages are being withheld. Garcia called it an illegal White House cover-up and started the 30-day clock toward a lawsuit. Plus: President Trump says he will sign the chip export-controls bill; why Congress cannot simply be recalled over the defense bill; a White House memo targeting the offshoring of white-collar jobs; a Christmas message, a coal tariff, and a fabricated screenshot.\n Stories covered today: DOJ rebuffs Garcia's…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798208725397-d4108f3484a77.jpg",
-   "url": "https://open.spotify.com/episode/3VS724MpmvMJ6nW7ZMHYdY",
-   "spotify_url": "https://open.spotify.com/episode/3VS724MpmvMJ6nW7ZMHYdY",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Friday--December-25--2026-e3v1anb",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/132212907/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F6e38a4f2-c098-8ff7-7e7b-bbb5619b5de2.m4a",
    "number": null
   },
@@ -1150,8 +1304,8 @@
    "duration": 1313,
    "description": "Governor Newsom declares a state of emergency over the Chiquita Canyon Landfill in Castaic — with no housing help in the order and a Sunday hotel deadline still standing — Luka Doncic is ruled out for the Christmas Day game against LeBron James and the 76ers, LA County orders new bird flu protections at live bird markets, State Farm extends living-expense payments for Eaton and Palisades fire survivors, the No-Burn Alert is extended through Christmas, and the Rams play a near must-win in Seattle tonight.\n Plus the expanded what's-on segment: Darbar-E-Khalsa at Fairplex, the Marx Brothers at the New Beverly, the Lakers at Crypto, the Swiss Winter Village and Pacific Park on the Santa Monica…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798207655159-0be210eb775cc.jpg",
-   "url": "https://open.spotify.com/episode/2M7hVCQQZ0T1szeVvjQYJu",
-   "spotify_url": "https://open.spotify.com/episode/2M7hVCQQZ0T1szeVvjQYJu",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Friday--December-25--2026-e3v19ql",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/132211989/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F73571d00-9301-22a7-2221-833a0c03b4d3.m4a",
    "number": null
   },
@@ -1192,8 +1346,8 @@
    "duration": 1449,
    "description": "President Trump drops his veto threat and says he will sign the bill cutting off China's access to America's most advanced chips, as a Christmas storm floods the Northeast and strands holiday travellers. Plus: the president gives Cuba a decision measured in weeks; the Justice Department answers the Epstein deadline with a reading room instead of the files; the Ukraine Christmas ceasefire broadly holds while Kyiv asks for more of it; Wall Street opens the Santa Claus rally while mortgage rates climb to 7.21%; a judge orders ICE to put detainees back on the public locator; and two astronauts spend Christmas Eve outside the space station, stopped by a stuck clamp.\n In today's brief:\n • The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798206692127-70ab610d9b0f38.jpg",
-   "url": "https://open.spotify.com/episode/2y2lMUb2DKgs8eEw2jc4CE",
-   "spotify_url": "https://open.spotify.com/episode/2y2lMUb2DKgs8eEw2jc4CE",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Friday--December-25--2026-e3v18tt",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/132211069/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Fc93fec93-93f2-1933-ebf2-7a67684f1d8e.m4a",
    "number": null
   },
@@ -1220,8 +1374,8 @@
    "duration": 1255,
    "description": "Marvin Harrison Jr. caught the game-winner with 55 seconds left, and the Houston Texans beat the Philadelphia Eagles 17-13 in the rain at Lincoln Financial Field to open Week 16 on Christmas Eve. C.J. Stroud threw two touchdowns and took zero sacks behind a line that kept him clean all night; Tanner McKee, starting with Jalen Hurts out, Kenny Milton's season over, and Saquon Barkley on injured reserve, nearly stole it late before the final drive stalled. Both teams were already eliminated, and both played like it mattered anyway.\n Timestamps:\n (00:00) Welcome to The Blitz.\n (03:37) The Game: A Punting Duel in the Rain\n (07:27) The Finish: Harrison Jr. Inside the Final Minute\n (11:18)…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114961/47114961-1798173725486-f52fd52b0a6c98.jpg",
-   "url": "https://open.spotify.com/episode/0fGNPKpxRMJGT4HDvgGUCz",
-   "spotify_url": "https://open.spotify.com/episode/0fGNPKpxRMJGT4HDvgGUCz",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms209/episodes/Harrison-Jr--Scores-Inside-the-Final-Minute-Texans-Beat-the-Eagles-17-13-on-Christmas-Eve--Thursday--December-24--2026-e3v0be6",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c5024/podcast/play/132180870/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F6cf30ab3-1642-264f-b681-3c151a570b2f.m4a",
    "number": null
   },
@@ -1388,8 +1542,8 @@
    "duration": 1314,
    "description": "Jamal Murray scored 39 points and Denver hit a season-high 22 three-pointers to rout the Lakers 132-110 in Los Angeles, on a night the Lakers also lost Luka Doncic to a right quad contusion in the third quarter. Cooper Flagg scored 39 in Sacramento, Boston needed overtime to beat Portland for its tenth straight win, and Chicago's bench set a franchise record in Miami. All 15 games from the full pre-Christmas slate, the standouts, the streaks and injuries, and the Christmas Day slate ahead.\n Stories: Murray's 39 and Denver's 22 threes · Doncic's quad contusion (developing) · Flagg's 39 in Sacramento · Boston 107, Portland 104 in overtime · Miller's 35 in Orlando · Harden passes Isiah Thomas…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798144477213-af5b7171ae2a8.jpg",
-   "url": "https://open.spotify.com/episode/4mbqtg0aDbsC9ma52KNwxJ",
-   "spotify_url": "https://open.spotify.com/episode/4mbqtg0aDbsC9ma52KNwxJ",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Murrays-39-and-Denvers-22-Threes-Rout-the-Lakers-as-Doncic-Exits-Hurt--and-Flagg-Scores-39-in-Sacramento--Wednesday--December-23--2026-e3uvkcr",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/132157275/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F2c100a1e-08b4-68b5-1a0c-c9a9d92219e3.m4a",
    "number": null
   },
@@ -1667,8 +1821,8 @@
    "duration": 714,
    "description": "The first round is finished and the quarterfinals are set — and the market has already split from the committee: unbeaten No. 2 Utah is a 1.5-point underdog to Miami in the Fiesta Bowl, No. 1 Georgia is an odds-on favorite to win the whole tournament at minus 102, and No. 11 Iowa draws Notre Dame in the Cotton Bowl. Plus Heisman winner Jeremiah Smith's still-open draft decision, Wake Forest hiring Matt Entz while its interim coach prepares for the Rose Bowl, the January portal market forming around Bryce Underwood, and South Carolina one week from Birmingham.\n Segments: Synthesis: What the First Round Proved • The Playoff Picture: The Quarterfinals and the Lines • The Awards Watch: The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107287/47107287-1798009152408-69fc4d8bf14f38.jpg",
-   "url": "https://open.spotify.com/episode/6YCTwTaWVG14kVIxDysG9P",
-   "spotify_url": "https://open.spotify.com/episode/6YCTwTaWVG14kVIxDysG9P",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/Unbeaten-Utah-Is-an-Underdog--Georgia-Is-Odds-On--and-the-Quarterfinals-Are-Set--Tuesday--December-22--2026-e3us7u8",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/132046216/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-23%2F0b3ae0c9-acd4-1a2b-a231-7821e821422a.m4a",
    "number": null
   },
@@ -6426,7 +6580,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -7657,38 +7811,10 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
-  },
-  {
-   "id": "politicalread:bdb8c37a 437d 409d affd 932b012498d0",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Wednesday, November 25, 2026",
-   "date": "2026-11-25T12:34:17Z",
-   "duration": 1025,
-   "description": "Kilmar Abrego Garcia, mistakenly deported to a Salvadoran prison in 2025 and then fought over in court for nearly two years, left the United States voluntarily for Spain on Tuesday. The administration calls it a self-deportation under a removal order; his lawyers call it a temporary departure while he waits out this administration. Plus: the White House prepares new Section 301 tariffs on China, the EU and 14 other economies to replace duties the Supreme Court struck down, and Jensen Huang's return at Nvidia intensifies Congress's China chip fight.\n Timestamps:\n0:13 Welcome to The Political Read\n0:56 Abrego Garcia leaves for Spain — the lead\n6:00 New tariffs on China, the EU and 14…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795610029438-0dd745e03e3bf.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Wednesday--November-25--2026-e3t0hak",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/130089748/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F7fba79f3-2362-7f3f-c271-eb210a6c7350.m4a",
-   "number": null
-  },
-  {
-   "id": "airead:5cc174bb 88c1 4dd1 be7e 86557b5a9871",
-   "show": "airead",
-   "kind": "episode",
-   "title": "Wednesday, November 25, 2026",
-   "date": "2026-11-25T12:13:44Z",
-   "duration": 1528,
-   "description": "Washington blacklists seven Megaspeed-linked firms and the chip controls go regional, the reinstatement rally unwinds as Nvidia gives back $240 billion and Anthropic closes below its IPO price, TSMC files for a $22.6 billion 2-nanometer fab in Texas, Baidu open-sources ERNIE 5.5 Flash Preview, OpenAI and Cisco ship the Shirudo agent shield, Anthropic's Frontier Safeguards and the MCP stack mature, the market grades the CrowdStrike–Zscaler deal at its offer price, and bitcoin holds below $60,000 into today's PCE print.\n • US blacklists seven Megaspeed-linked firms; Malaysia orders data centers to cut them off — https://ai.zhudong.net/en/\n • Nvidia gives back $240B and Anthropic closes below…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795608697951-7d1a05a8fddb5.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Wednesday--November-25--2026-e3t0gc8",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/130088776/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2Fd9cc21f7-4b8d-f52c-4589-1756f343b691.m4a",
-   "number": null
   },
   {
    "id": "columbiaread:51c82c96 1680 47c4 a204 65030de89bb6",
@@ -7705,20 +7831,6 @@
    "number": null
   },
   {
-   "id": "marketread:cbafa166 7af4 450e bd66 48ff82ad9c63",
-   "show": "marketread",
-   "kind": "episode",
-   "title": "Wednesday, November 25, 2026",
-   "date": "2026-11-25T11:53:41Z",
-   "duration": 847,
-   "description": "Nasdaq futures fell more than 2% on Wednesday as reports of new U.S. tariff plans on 16 trading partners hit a market already bracing for the October PCE inflation report at 8:30 a.m. ET — the last big read before the Fed's December meeting. Asia's chip complex routed overnight, Dell posted a record quarter and fell anyway, software names beat and sold off, and consumer confidence surged to 103.3. Plus the options desk, with the VIX at 26.36 and hedges on into the Thanksgiving gap.\n • Futures slide over 2% on fresh U.S. tariff concerns; PCE in focus (DEVELOPING) — https://www.reuters.com/business/nasdaq-futures-slide-over-2-fresh-us-tariff-concerns-inflation-data-focus-2026-11-25/\n •…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1795607557401-23a2d4aa3b204.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Wednesday--November-25--2026-e3t0fm4",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d8bac/podcast/play/130088068/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F513eb51b-1df0-3dce-e7e6-fe3906aae92a.m4a",
-   "number": null
-  },
-  {
    "id": "nyread:ee6dabeb 77a8 4122 965e 926eca9bbf79",
    "show": "nyread",
    "kind": "episode",
@@ -7730,48 +7842,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Wednesday--November-25--2026-e3t0ess",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/130087260/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2Fbf4c1076-9b39-13d0-405d-68ac271c997c.m4a",
-   "number": null
-  },
-  {
-   "id": "morningread:98456953 566d 47d2 a855 a1d97bd6bb4a",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Wednesday, November 25, 2026",
-   "date": "2026-11-25T11:20:30Z",
-   "duration": 899,
-   "description": "At 9 a.m. in Middletown, Iowa, the Army detonates nearly 10,000 pounds of degraded lead azide too unstable to move, under a FEMA alert and an hourly plume map. Plus: the administration loads its next tariff round on a Section 301 probe of 16 trading partners; the Dow closes above 50,000 while Nvidia gives back 5.9 percent; consumer confidence jumps to 103.3 as all six reporting retailers beat; O'Hare takes its second ground stop in two days; oil settles up $2 on three struck ships in Hormuz; and Sanford crosses into major flood ahead of tonight's crest.\n Timestamps:\n (00:16) Iowa: Detonation Day\n (04:02) Tariffs: The Next Round Is Loaded (DEVELOPING)\n (05:47) The Markets: The Dow Crosses,…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795605600145-bd069fbf530a7.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Wednesday--November-25--2026-e3t0e7p",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/130086585/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F4f5ee003-23e8-23f2-5563-77d90a4058c8.m4a",
-   "number": null
-  },
-  {
-   "id": "ladaily:d285ef94 8912 41e5 9747 21bbfd99873a",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Wednesday, November 25, 2026",
-   "date": "2026-11-25T11:00:52Z",
-   "duration": 1417,
-   "description": "Thanksgiving Eve in Los Angeles: the Board of Supervisors unanimously declares a local emergency over the Chiquita Canyon Landfill and asks the state to follow, the king tides peak this morning at 8.0 to 8.4 feet — with an Advisory and a Thursday-morning Watch for L.A. County beaches, not the Warning that was expected — and the District 9 signature-cure deadline closes today at 5 p.m. on an 87-vote race. Plus LAPD shootings up 62 percent in 2025, the Attorney General declines charges in a 2024 shooting, LAHSA's federal homelessness role ends by the end of 2027 on a court-ordered timeline, a peak LAX travel day with CHP enforcement from 6 p.m., the LA28 Cultural Olympiad loses its director,…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795604389652-6a790782318b.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Wednesday--November-25--2026-e3t0daf",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/130085647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2F5ccebaea-0575-029f-d8df-e24b32c2162d.m4a",
-   "number": null
-  },
-  {
-   "id": "globalread:d94c343b 7109 4d64 a986 756e245d01cc",
-   "show": "globalread",
-   "kind": "episode",
-   "title": "Houthis Say They Hit Saudi Arabia's Largest Refinery and Riyadh's Financial District | Wednesday, November 25, 2026",
-   "date": "2026-11-25T10:37:23Z",
-   "duration": 1440,
-   "description": "Yemen's Houthis say they set Saudi Arabia's Ras Tanura refinery ablaze and struck Riyadh's financial district for the third time in a week, with fighters closing to within 60 km of Aden (DEVELOPING). Plus: Australia and the Solomon Islands sign the security pact that bars any foreign base; a fourth Politburo member falls as Chen Jining is investigated; Asian markets tumble as Washington prepares Section 301 tariffs on 16 partners; Eisenkot signs Israel's first coalition pact but stays short of 61; cheap drones end the state's monopoly of the sky in the Sahel; some 175 people are unaccounted for after a migrant boat vanished off Senegal; and Spain's election becomes a fight over housing.\n…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1795602993240-e37e08361b8da.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Houthis-Say-They-Hit-Saudi-Arabias-Largest-Refinery-and-Riyadhs-Financial-District--Wednesday--November-25--2026-e3t0cbt",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195d888c/podcast/play/130084669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-25%2Fcac8eb4b-2b91-f540-72f6-5283c0d62f4f.m4a",
    "number": null
   },
   {
@@ -8094,20 +8164,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/Two-Overtime-Upsets-Blow-Up-the-Big-Tens-Playoff-Picture--Saturday--November-21--2026-e3sqcfd",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/129888173/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2F0c4e3f90-3f6c-475a-dd57-178f93feeb6e.m4a",
-   "number": null
-  },
-  {
-   "id": "fastbreak:7673df9e e6f7 42fa 855d cfd28f628faf",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Saturday, November 21, 2026",
-   "date": "2026-11-22T06:42:32Z",
-   "duration": 1183,
-   "description": "Two players scored 50 points on the same Saturday: Victor Wembanyama had 50 points and 19 rebounds as San Antonio routed New Orleans 114-91 to reach 14-3, while Tyler Herro's career-high 50 could not save Milwaukee in a 132-129 loss at Philadelphia — the Bucks' 13th straight defeat. Sacramento stunned Boston 97-96 on Keegan Murray's putback with five seconds left.\n Scores: 76ers 132, Bucks 129 · Knicks 97, Trail Blazers 96 · Timberwolves 104, Grizzlies 95 · Spurs 114, Pelicans 91 · Mavericks 110, Clippers 100 · Kings 97, Celtics 96.\n The deep dive: Two 50s, two directions — Wembanyama lifts San Antonio level with the Lakers atop the West while Herro's career night cannot lift 1-16…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795329638645-dfeec2f628587.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Saturday--November-21--2026-e3sqajc",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/129886252/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-22%2Fc2350ad3-65c6-0597-7180-fbe2a1f27c9e.m4a",
    "number": null
   },
   {
@@ -8524,7 +8580,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -13393,7 +13449,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15482,7 +15538,7 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 61,
+   "episodes": 62,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -15490,7 +15546,7 @@
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 59,
+   "episodes": 60,
    "spotify_matches": 1
   },
   "globalread": {
@@ -15498,7 +15554,7 @@
    "feed": "https://anchor.fm/s/1195d888c/podcast/rss",
    "spotify_name": "The Global Read",
    "full_catalog": true,
-   "episodes": 57,
+   "episodes": 58,
    "spotify_matches": 1
   },
   "marketread": {
@@ -15506,7 +15562,7 @@
    "feed": "https://anchor.fm/s/1195d8bac/podcast/rss",
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
-   "episodes": 54,
+   "episodes": 55,
    "spotify_matches": 1
   },
   "nyread": {
@@ -15530,7 +15586,7 @@
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 53,
+   "episodes": 54,
    "spotify_matches": 1
   },
   "optionsdesk": {
@@ -15570,7 +15626,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 50,
+   "episodes": 51,
    "spotify_matches": 1
   },
   "blitz": {
@@ -15578,7 +15634,7 @@
    "feed": "https://anchor.fm/s/1196c5024/podcast/rss",
    "spotify_name": "The Blitz",
    "full_catalog": true,
-   "episodes": 28,
+   "episodes": 30,
    "spotify_matches": 1
   },
   "waiverwire": {
@@ -15602,7 +15658,7 @@
    "feed": "https://anchor.fm/s/119609694/podcast/rss",
    "spotify_name": "Colts Daily",
    "full_catalog": true,
-   "episodes": 25,
+   "episodes": 26,
    "spotify_matches": 1
   },
   "cfbdaily": {
@@ -15610,7 +15666,7 @@
    "feed": "https://anchor.fm/s/119609a7c/podcast/rss",
    "spotify_name": "College Football Daily",
    "full_catalog": true,
-   "episodes": 27,
+   "episodes": 28,
    "spotify_matches": 1
   },
   "cbbdaily": {
@@ -15642,7 +15698,7 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 49,
+   "episodes": 50,
    "spotify_matches": 1
   },
   "cutandsew": {
