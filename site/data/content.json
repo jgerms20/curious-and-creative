@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T11:58:00Z",
+ "generated_at": "2026-12-28T22:47:13Z",
  "shows": [
   {
    "key": "ccpod",
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-27T05:28:10Z",
-   "count": 62
+   "latest": "2026-12-28T14:34:52Z",
+   "count": 63
   },
   {
    "key": "ladaily",
@@ -339,8 +339,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-   "latest": "2026-12-27T05:39:30Z",
-   "count": 60
+   "latest": "2026-12-28T14:38:28Z",
+   "count": 61
   },
   {
    "key": "globalread",
@@ -420,8 +420,8 @@
    "complete": true,
    "art": "assets/art/nyread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107245/47107245-1797983248763-f1ee4fe7c01db8.jpg",
-   "latest": "2026-12-27T06:06:49Z",
-   "count": 33
+   "latest": "2026-12-28T16:28:05Z",
+   "count": 34
   },
   {
    "key": "columbiaread",
@@ -447,8 +447,8 @@
    "complete": true,
    "art": "assets/art/columbiaread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
-   "latest": "2026-12-25T17:33:00Z",
-   "count": 20
+   "latest": "2026-12-28T16:19:20Z",
+   "count": 21
   },
   {
    "key": "airead",
@@ -547,8 +547,8 @@
    "complete": true,
    "art": "assets/art/hollywoodinsider.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47105424/47105424-1796841726223-ae6c3e0063a128.jpg",
-   "latest": "2026-12-27T06:07:21Z",
-   "count": 24
+   "latest": "2026-12-28T16:21:27Z",
+   "count": 25
   },
   {
    "key": "tvinsider",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-24T20:23:00Z",
    "count": 5
   },
@@ -974,6 +974,76 @@
  ],
  "episodes": [
   {
+   "id": "nyread:73f3d454 ed4d 4b7c 9067 3da3945d4aff",
+   "show": "nyread",
+   "kind": "episode",
+   "title": "Monday, December 28, 2026",
+   "date": "2026-12-28T16:28:05Z",
+   "duration": 1439,
+   "description": "A powerful nor'easter brings heavy rain, damaging winds and coastal flooding to the Monday commute, the MTA runs its storm protocol while LIRR branches recover from emergency trackwork, the $1.45 billion fare gate program comes into focus, a federal judge strikes down the city's security guard wage law, Medicaid work rules and other January 1 changes approach, a young man is killed in a Maspeth crash, the Knicks beat the Nets for the 16th straight time, and Fair Fares expands — plus Good Riddance Day and Mulchfest.\n • The nor'easter hits Monday's commute — https://www.lohud.com/story/weather/2026/12/28/nyc-hudson-valley-noreaster-flooding-wind-warnings/93393551007/\n • Transit under the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798475260987-7ad940bfff9188.jpg",
+   "url": "https://open.spotify.com/episode/50Z99ssyyQOfmvfQmaZaJe",
+   "spotify_url": "https://open.spotify.com/episode/50Z99ssyyQOfmvfQmaZaJe",
+   "audio": "https://anchor.fm/s/119608a14/podcast/play/132443138/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2Fc8a47fa1-4b27-6d67-7c71-6d166f8cbece.m4a",
+   "number": null
+  },
+  {
+   "id": "hollywoodinsider:123d98ae 0bd4 4bac b7b6 9dcc7d5c23fc",
+   "show": "hollywoodinsider",
+   "kind": "episode",
+   "title": "Christmas Weekend Is the Second-Biggest Ever at $275 Million as Doomsday Crosses $1.5 Billion | Monday, December 28, 2026",
+   "date": "2026-12-28T16:21:27Z",
+   "duration": 1242,
+   "description": "Christmas weekend is the second-biggest in North American box office history at an estimated $275.2 million, with Avengers: Doomsday holding No. 1 at $118 million and crossing $1.54 billion worldwide, Jumanji: Open World breaking a 17-year Christmas Day record on its way to $56 million, Dune: Part Three holding at $39.3 million, Werwulf opening to $20 million, Disney becoming the first studio past $6 billion in 2026, and Neon's Artificial posting the third-best per-screen average of the year.\n • Christmas weekend is the second-biggest ever at $275.2 million as Doomsday crosses $1.5 billion —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1798474876036-8bb67a220061c8.jpg",
+   "url": "https://open.spotify.com/episode/49ceVEGqnfXExohGKT8mrM",
+   "spotify_url": "https://open.spotify.com/episode/49ceVEGqnfXExohGKT8mrM",
+   "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/132442630/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F71858e1b-958b-7ce3-66f0-a1e737c42aa9.m4a",
+   "number": null
+  },
+  {
+   "id": "columbiaread:fd0cb881 b44a 4599 ae35 bcd01a2bd414",
+   "show": "columbiaread",
+   "kind": "episode",
+   "title": "Monday, December 28, 2026",
+   "date": "2026-12-28T16:19:20Z",
+   "duration": 986,
+   "description": "Good morning, Columbia. The city comes back from Christmas into a short, consequential week: a man has been charged with murder in the Christmas Day shooting on Garners Ferry Road, city offices reopen today while Richland County offices stay closed through today and reopen Tuesday, South Carolina flu activity remains tied for the highest in the nation, and the State House is two weeks from gaveling in with a stack of prefiled bills already waiting.\n • Man charged with murder in Christmas Day Garners Ferry Road shooting (DEVELOPING) — https://sc.thestatepage.com/briefing/2026-12-27/midday\n • City offices reopen today; Richland County stays closed through today, facilities reopen Tuesday…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1798474750487-6de17b0a33079.jpg",
+   "url": "https://open.spotify.com/episode/7z5oJHvz9tOGpLYIAH6iV7",
+   "spotify_url": "https://open.spotify.com/episode/7z5oJHvz9tOGpLYIAH6iV7",
+   "audio": "https://anchor.fm/s/11974f1e8/podcast/play/132442451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F0ac29e7c-0684-b964-a720-b99b083c2c48.m4a",
+   "number": null
+  },
+  {
+   "id": "ladaily:6deaaa9d 5895 4e9e 9694 3d487fc75f11",
+   "show": "ladaily",
+   "kind": "episode",
+   "title": "Monday, December 28, 2026",
+   "date": "2026-12-28T14:38:28Z",
+   "duration": 1385,
+   "description": "Los Angeles starts the last Monday of the year with an arrest in Saturday's South LA hit-and-run — and still no arrest in Westlake's. Plus the Chiquita Canyon hotel rooms have ended, forecasters raise the New Year's storm totals to three to six inches, PCH stays buried while the 405 closes overnight, a speed-camera correction every driver should hear, Mayor Raman's first-week clocks, an El Segundo hotel evacuation, and Austin Reaves carrying the Lakers.\n Plus the expanded what's-on segment: Pasadena's Kwanzaa celebration, Rose Parade float decorating, Mulaney at the Wiltern, the Comedy Spotlight at the Improv, Zodiac on Fairfax, the last Nutcracker, both light walks — and the road to NYELA…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798468691434-49694bb13d5e4.jpg",
+   "url": "https://open.spotify.com/episode/3HeCrFwhGEdzTnWfDkKQTc",
+   "spotify_url": "https://open.spotify.com/episode/3HeCrFwhGEdzTnWfDkKQTc",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/132433236/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F518fe855-db92-7ea0-db35-6f2826d5ca04.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:041a08a2 12fc 4bcd b9f6 337f7abcb799",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Monday, December 28, 2026",
+   "date": "2026-12-28T14:34:52Z",
+   "duration": 702,
+   "description": "The United States struck Cuba early this morning, hitting the Port of Havana in what President Trump called a precision strike on the island's drone and missile programme. Plus: the president declines to sign the chip-export bill and lets it become law unsigned; a nor'easter peaks over the Northeast on the busiest return day of the holiday; a promised executive order would ban remittances to Somalia; Russia kills twelve in Ukraine on Sunday and rules out a permanent ceasefire this morning; Serbia's students take the presidency; markets reopen into the strike news; the Jets shut out the Patriots; and the Christmas box office posts its second-biggest weekend ever.\n In today's brief:\n • The…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798468475785-bac879514501b.jpg",
+   "url": "https://open.spotify.com/episode/2srUK0W7dvegqoREhnxxHG",
+   "spotify_url": "https://open.spotify.com/episode/2srUK0W7dvegqoREhnxxHG",
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/132432886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F4d3507d5-61af-24a4-125c-ce0f21b9d115.m4a",
+   "number": null
+  },
+  {
    "id": "coverup:77d89351 5876 4362 8e45 a10de155cbdc",
    "show": "coverup",
    "kind": "episode",
@@ -1010,8 +1080,8 @@
    "duration": 780,
    "description": "Neon's Artificial, the Sam Altman film Amazon MGM made and then dropped, opens on Christmas Day, while Jumanji: Open World beats its own preview mark, Werwulf tests the Eggers Christmas slot, Doomsday hits $519.7 million in seven days, Dune runs ahead of Part Two, and A24 sends The Debut wide.\n • The Movie Amazon Made About OpenAI, Then Would Not Release — https://popculturepit.com/artificial-christmas-day-andrew-garfield-sam-altman-neon/\n • Jumanji: Open World Beats Its Own Preview Mark With $5.6 Million — https://www.filmbunch.com/2026/12/jumanji-open-world-werwulf-north-america-previews/\n • Werwulf's $2.35 Million Previews Say the Eggers Christmas Slot Is Real —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105424/47105424-1798351580621-f38215a64cde7.jpg",
-   "url": "https://open.spotify.com/episode/228EA7JqxePxoyP6Ld45rL",
-   "spotify_url": "https://open.spotify.com/episode/228EA7JqxePxoyP6Ld45rL",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2048/episodes/The-Movie-Amazon-Made-About-OpenAI--Then-Would-Not-Release--Saturday--December-26--2026-e3v4om7",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dc2c0/podcast/play/132325511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fdc7cec10-2d4c-70cd-c1e9-ac2d22b2449c.m4a",
    "number": null
   },
@@ -1024,8 +1094,8 @@
    "duration": 1250,
    "description": "A Staten Island family grieves after the Christmas Day search for five-year-old Shawnelliot Caldwell ends in tragedy, Washington warns it will step in on subway safety, the 1, 2 and 3 trains go dark for 80 blocks on Christmas morning, a Liberty Avenue shooting leaves one man dead in Queens, another coastal storm approaches Sunday night, the comptroller maps a budget gap from $2.2 billion to $12.7 billion, a hobbled mayor reckons with the city's accessibility gaps, and the city's $23 million public restroom push — plus Mulchfest opens and the Nutcracker and Lightscape return.\n • Staten Island boy found dead after Christmas search —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1798351564686-d59b84f4b67b38.jpg",
-   "url": "https://open.spotify.com/episode/7Cqm93DcqcyebiAvMp2Hgp",
-   "spotify_url": "https://open.spotify.com/episode/7Cqm93DcqcyebiAvMp2Hgp",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Saturday--December-26--2026-e3v4ol9",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/132325481/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F245b51d5-acc8-0e58-2f51-1e06023f904d.m4a",
    "number": null
   },
@@ -1038,8 +1108,8 @@
    "duration": 588,
    "description": "Coinbase confirms a Christmas Day deposit-bug exploit that took corporate cash while customer funds were untouched, Bitcoin reclaims $50,000 in thin holiday trading as spot ETFs take in $281.7M, a Lido staking operator exits its validators after a breach, Claude 5.6 draws a public guardrail argument, the four-states lawsuit heads to its December 30 deadline, DeepSeek undercuts rival image-search pricing, and a reported Gemini delay stays unconfirmed.\n • Coinbase confirms a Christmas Day exploit that took corporate cash — https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe\n • Bitcoin touches $50,000 as spot bitcoin ETFs take in $281.7M and options expire —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798351299809-85c15776ae2018.jpg",
-   "url": "https://open.spotify.com/episode/2xA2deWDSrgoMzXrZ8drSI",
-   "spotify_url": "https://open.spotify.com/episode/2xA2deWDSrgoMzXrZ8drSI",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Saturday--December-26--2026-e3v4oe0",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119609054/podcast/play/132325248/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fd9cd44a0-52a6-5392-478a-fc5478762bdf.m4a",
    "number": null
   },
@@ -1052,8 +1122,8 @@
    "duration": 1178,
    "description": "Eight days before the 120th Congress convenes, the Washington Post reports that Chief of Staff Stephen Miller has authorized a back channel to Democrats on health care, drug prices, government spending and credit card swipe fees — even as the tariffs stay on executive rails the new Congress cannot touch, the defense bill fails for the first time in 65 years, and everything collides on one choreographed day: Sunday, January 3rd.\n Timestamps\n0:13 Welcome — a back channel, a tariff clock, and a handover\n0:26 The Miller Back Channel: Dealmaking Before the Gridlock\n6:43 Congress Changed Hands. The Tariffs Did Not.\n11:03 The Defense Bill Fails for the First Time in 65 Years\n14:50 January 3rd: The…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798350873508-30f7c669993648.jpg",
-   "url": "https://open.spotify.com/episode/1gQQxSKtUHvCzsvGARP21C",
-   "spotify_url": "https://open.spotify.com/episode/1gQQxSKtUHvCzsvGARP21C",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Saturday--December-26--2026-e3v4o2o",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/132324888/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fc3be1180-3395-53fb-f677-121bc69b288c.m4a",
    "number": null
   },
@@ -1066,8 +1136,8 @@
    "duration": 939,
    "description": "Saturday, December 26th: Wall Street is dark for a second straight day, so the final week of 2026 is set up on Thursday's Christmas Eve close — Dow 50,539.15, S&P 500 7,430.93, Nasdaq 25,187.15 — with the Santa Claus window open, President Trump saying he will sign the chip export bill over Beijing's threat of countermeasures, Tokyo core inflation at 3.1%, the VIX at 14.82, and four sessions left before Wednesday's Fed minutes and Tesla's January 2 delivery report.\n • Santa Claus window opens higher on the Christmas Eve close — https://www.finflashapp.com/trending/last-trading-week-2026-tesla-tariffs-fed\n • Trump says he will sign the chip export bill as China threatens countermeasures —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105283/47105283-1798350765291-7a1afd144d63.jpg",
-   "url": "https://open.spotify.com/episode/3UZ7U4DkcG31q1irpQTBtv",
-   "spotify_url": "https://open.spotify.com/episode/3UZ7U4DkcG31q1irpQTBtv",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2050/episodes/Saturday--December-26--2026-e3v4nut",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d8bac/podcast/play/132324765/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F7da26032-75e7-fcf7-0682-b969ee5542df.m4a",
    "number": null
   },
@@ -1080,8 +1150,8 @@
    "duration": 1310,
    "description": "The Rams lose their near must-win in Seattle 20-13 on a failed fourth-and-one and fall to the edge of the playoff picture, LeBron James returns to Los Angeles as a 76er and leads Philadelphia past the Luka-less Lakers 126-104 — with a first-in-NBA-history father-versus-son moment against Bronny — LA's first speed cameras start writing real fines today, Chiquita Canyon families face a Sunday hotel checkout with no new housing help announced, the mayor's Homekey investigation gets a more complicated number, a court ruling reopens LA's permanent housing grants, and the New Year's storm forecast sharpens.\n Plus the expanded what's-on segment: the 50th Kwanzaa Gwaride Parade down Crenshaw to…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798349935385-72e21718d6058.jpg",
-   "url": "https://open.spotify.com/episode/3i3556B0o82asPJgXUO40M",
-   "spotify_url": "https://open.spotify.com/episode/3i3556B0o82asPJgXUO40M",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Saturday--December-26--2026-e3v4n5n",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11960849c/podcast/play/132323959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Ff42187a5-9c4c-1260-fd34-d840d7e4e0bd.m4a",
    "number": null
   },
@@ -1094,8 +1164,8 @@
    "duration": 1420,
    "description": "Missiles strike Kyiv moments after the Christmas ceasefire ends at midnight; Ethiopia calls the Sudan border conflict alarming and denies attacks came from its territory; Congo's Ebola death toll surpasses 7,000; a Boko Haram attack kills 56 Chadian soldiers; a vessel is struck at Yemen's Ras Isa port and the Houthis threaten Saudi ports; a US warship is spotted off Cuba; South Korea begins work on a nuclear-powered submarine; landslides kill 17 in northern Ecuador; a crowd crush kills 19 in Nigeria after a false report of a Christmas food handout; and Myanmar's leader heads to China ahead of a peace conference.\n • Missiles strike Kyiv after Christmas ceasefire ends —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47105275/47105275-1798349902838-9d9b0b69507d7.jpg",
-   "url": "https://open.spotify.com/episode/4K4aGTHwkcR3UJKtC9ZdIY",
-   "spotify_url": "https://open.spotify.com/episode/4K4aGTHwkcR3UJKtC9ZdIY",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2067/episodes/Missiles-Strike-Kyiv-Moments-After-Christmas-Ceasefire-Ends--Saturday--December-26--2026-e3v4n3l",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195d888c/podcast/play/132323893/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F9d26d2ca-2462-fa8a-1caf-c68983d6ec8e.m4a",
    "number": null
   },
@@ -1108,8 +1178,8 @@
    "duration": 1250,
    "description": "Russia struck Kyiv with missiles about an hour after the American-brokered Christmas ceasefire expired, killing one person and cutting water across parts of the capital. Plus: President Trump uses his Christmas message to promise a new-year deportation push; tens of thousands in the Northeast wake without power as the storm's ice and the return trip collide; an American sea base is filmed off Cuba as Trinidad and Tobago pulls its diplomats from Havana; the Santa Claus rally at the halfway mark of a strange year; an early flu season meets the holiday gatherings; Los Angeles County puts its live bird markets under order; and 20 seconds in Denver steal Christmas.\n In today's brief:\n • Kyiv Is…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798349246628-7e78e354b158a8.jpg",
-   "url": "https://open.spotify.com/episode/0PM0Qu8CpoQIKgQZ3WJRte",
-   "spotify_url": "https://open.spotify.com/episode/0PM0Qu8CpoQIKgQZ3WJRte",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Saturday--December-26--2026-e3v4mha",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/118e6e448/podcast/play/132323306/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2F99cb8ee3-7234-70ae-387e-9e2596d0fdc7.m4a",
    "number": null
   },
@@ -1192,8 +1262,8 @@
    "duration": 1256,
    "description": "Boxing Day online is the internet's instant-replay day: nothing new needs to happen, because Christmas was so pre-scheduled that the day after is the same moments replayed with the arguments fully formed. HBO's Harry Potter premiere became a rewatch argument, Wham's Last Christmas collected a second crown in two days, Jake Paul's knockout became a comeback announcement, and the Christmas formats kept charting past their own expiry date.\n 0:00 Welcome to The Zeitgeist: the rewatch day\n 2:34 Harry Potter is back: day two belongs to the rewatch\n 6:09 Last Christmas: the Christmas crown, confirmed twice\n 9:21 Jake Paul walks back the retirement talk\n 12:01 The platform roundup: X, Reddit,…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47123660/47123660-1798297687027-12298237df6e38.jpg",
-   "url": "https://open.spotify.com/episode/2E8aRQ2kCxak41wDY9JkIc",
-   "spotify_url": "https://open.spotify.com/episode/2E8aRQ2kCxak41wDY9JkIc",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Harry-Potter-Is-Back-and-Boxing-Day-Belongs-to-the-Rewatch--Saturday--December-26--2026-e3v2vdt",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/132266877/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-26%2F06f33be2-f70a-2e8a-ab38-62953640101e.m4a",
    "number": null
   },
@@ -1220,8 +1290,8 @@
    "duration": 1152,
    "description": "Christmas Day in Columbia: more than 6,000 gallons of sewage overflow into a storm drain, Palmetto Pig closes after 24 years on Devine Street, city and county offices are closed with Friday trash sliding to Saturday and free city parking, Garners Ferry water line repairs continue, Columbia Housing's Section 8 payments run late, firefighters feed 800 households, and six new South Carolina laws take effect in January.\n • Sewage overflow into storm drain in Richland County — https://www.wltx.com\n • Palmetto Pig closes after more than 24 years — https://www.wltx.com\n • City offices close for Christmas; Friday trash moves to Saturday —…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1798219948445-2fed2f6f733fd8.jpg",
-   "url": "https://open.spotify.com/episode/5V1IHysONtRzPKHyP30zmM",
-   "spotify_url": "https://open.spotify.com/episode/5V1IHysONtRzPKHyP30zmM",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20036/episodes/Friday--December-25--2026-e3v1k15",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11974f1e8/podcast/play/132222437/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F531ffc2a-25c2-aa29-752b-42039933958f.m4a",
    "number": null
   },
@@ -1374,8 +1444,8 @@
    "duration": 3108,
    "description": "Four years after they legally married, Ye and Bianca Censori finally had a wedding — and at the center of it, inside a white geodesic dome built over a Beverly Hills swimming pool, the bride stood perfectly still in the dark while seven enormous white sheets fell from a rig in the ceiling, one by one, to violin music. When the seventh fell, the lights came up on her wedding dress. Her caption called it a performance and an homage to Inanna, the Sumerian goddess of love and war. His said the same. Within hours, the internet had renamed it an occult ritual. This episode goes inside the dome. It reads the piece beat by beat — the counting, the stillness, the reveal — as the work of art it was…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798207301280-c1f280da236ad.jpg",
-   "url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
-   "spotify_url": "https://open.spotify.com/episode/6msvS4y4YvXlDiUpTrtEa3",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/353-The-Seven-Veils-How-Kanye-West-and-Bianca-Censori-Turned-Their-Wedding-Into-a-Work-of-Art-e3v19dt",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/132211581/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F13ce98d1-f9b8-4a06-5a75-7c566ddc1128.m4a",
    "number": "353"
   },
@@ -1625,7 +1695,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -1639,8 +1709,8 @@
    "duration": 1070,
    "description": "Em novembro de 1904, o Rio de Janeiro virou seus bondes, levantou barricadas com as pedras do próprio calçamento e enfrentou seu governo nas ruas por seis dias — por causa de uma vacina. A vacina contra a varíola funcionava, uma epidemia de varíola matava milhares, e o jovem diretor de saúde pública da cidade, Oswaldo Cruz, acabara de tornar a vacinação obrigatória. A resposta do Rio virou a revolta de saúde pública mais famosa da história brasileira.\n Este episódio acompanha como a agulha virou faísca: uma capital conhecida no exterior como túmulo dos estrangeiros; as brigadas mata-mosquitos de Cruz entrando nas casas e a recompensa paga por ratos mortos; o prefeito Pereira Passos e as…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/46721993/46721993-1798131490389-688e4e01e30b78.jpg",
-   "url": "https://open.spotify.com/episode/65f7HKxQB0oCmpz957ADfy",
-   "spotify_url": "https://open.spotify.com/episode/65f7HKxQB0oCmpz957ADfy",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms204/episodes/28-A-Revolta-da-Vacina-Quando-o-Rio-se-Rebelou-contra-a-Sade-Pblica-Portugus-e3uvang",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/11714b104/podcast/play/132147376/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-24%2F7f1677b8-cbc1-f264-0c9b-f5e50437d7c1.m4a",
    "number": "28"
   },
@@ -3710,7 +3780,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -7650,20 +7720,6 @@
    "number": null
   },
   {
-   "id": "ladaily:cd7cf552 c204 407f 8d06 aa573618ad41",
-   "show": "ladaily",
-   "kind": "episode",
-   "title": "Friday, November 27, 2026",
-   "date": "2026-11-27T10:46:42Z",
-   "duration": 1259,
-   "description": "Black Friday in Los Angeles: District 9's 69-vote council race is certified today with no certified result posted yet and only a handful of ballots left to add, the king tides wash out the Pacific Surfliner on Thanksgiving, Chiquita Canyon's state emergency ask is still unanswered while air purifiers widen to five neighborhoods, records show the City Attorney's court sanctions were first paid from office petty cash, the Board clears the 30.8-acre General Hospital \"Healthy Village\" redevelopment in Boyle Heights, the LA Times reports tenant fights over Skid Row's rehab landlord, Edison extends the Eaton Fire claims deadline to December 31, and an 83-degree Friday gives way to a possible…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795776370765-1d3254d7df8b1.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Friday--November-27--2026-e3t4381",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/130206401/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F4c056afd-e686-8f93-0447-0568fd94d9dc.m4a",
-   "number": null
-  },
-  {
    "id": "politicalread:9ca66564 201e 4da9 87a2 cf058b75d081",
    "show": "politicalread",
    "kind": "episode",
@@ -7675,20 +7731,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Friday--November-27--2026-e3t4354",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119a81f14/podcast/play/130206308/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F57ec5ef5-8a19-c536-46c2-0957c6b1e4b2.m4a",
-   "number": null
-  },
-  {
-   "id": "morningread:f283812b d524 4c64 8fb5 892ed2aba998",
-   "show": "morningread",
-   "kind": "episode",
-   "title": "Friday, November 27, 2026",
-   "date": "2026-11-27T10:41:26Z",
-   "duration": 1262,
-   "description": "The Thanksgiving nor'easter departs after leaving nearly a million customers without power at its peak; President Trump's holiday message targets his foes and the government's own economic data; Black Friday arrives as a fourth quarter rather than a kickoff; a judge stops the FCC's early review of ABC; an American-led consortium takes Lukoil's overseas empire; the FCC licenses a million orbital data centres; Iowa's first lab results are due today; and Thanksgiving football delivers three walk-off finishes.\n Timestamps:\n0:48 The storm, after: nearly a million in the dark\n4:48 A Thanksgiving message, aimed at his foes\n7:06 Black Friday: the fourth quarter of shopping\n9:07 The FCC is stopped…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795776068140-4fc0a4bc53753.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Friday--November-27--2026-e3t431p",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/130206201/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F2a702681-d74c-0d99-08cb-e2d79028f7a7.m4a",
    "number": null
   },
   {
@@ -8622,7 +8664,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -10291,20 +10333,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2009/episodes/Ohio-States-Margin-Is-Gone-and-USC-Is-Back-in-the-Playoff-Race--Sunday--November-1--2026-e3ri2fd",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119609a7c/podcast/play/128567213/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2Fb1014f4e-5a9b-4111-b669-ebd6ba4cccee.m4a",
-   "number": null
-  },
-  {
-   "id": "nyread:0d9cf436 2840 4f71 8f06 fddb7f5f35c7",
-   "show": "nyread",
-   "kind": "episode",
-   "title": "Sunday, November 1, 2026",
-   "date": "2026-11-01T16:11:33Z",
-   "duration": 882,
-   "description": "A city mourning a child, a city running, and a city voting: Mayor Mamdani says President Trump agreed to a visa for the mother of Javits Frimpong, the fifteen-year-old killed walking to school in the Bronx; the TCS New York City Marathon marks fifty years of the five-borough course; early voting ends today ahead of Election Day on Tuesday; Hochul and Blakeman make their final push in the city; five charter questions sit on the back of the ballot; eight people were arrested at a Bushwick protest after an ICE arrest; the paraprofessionals' $10,000 RESPECT checks head to court; and the New York Botanical Garden closes its Día de los Muertos celebration with a parade of puppets.\n In today's…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107245/47107245-1793807521723-b9524563cb4d3.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Sunday--November-1--2026-e3ri2e9",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119608a14/podcast/play/128567177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-1%2Fb6ff28ac-6662-7d57-8654-7e1df60b482e.m4a",
    "number": null
   },
   {
@@ -15490,7 +15518,7 @@
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
    "episodes": 350,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "approachable": {
    "ok": true,
@@ -15535,7 +15563,7 @@
    "spotify_name": "God is Brazilian",
    "full_catalog": true,
    "episodes": 58,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "harlem": {
    "ok": true,
@@ -15559,14 +15587,14 @@
    "spotify_name": "The Zeitgeist",
    "full_catalog": true,
    "episodes": 52,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "morningread": {
    "ok": true,
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 62,
+   "episodes": 63,
    "spotify_matches": 1
   },
   "ladaily": {
@@ -15574,7 +15602,7 @@
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 60,
+   "episodes": 61,
    "spotify_matches": 1
   },
   "globalread": {
@@ -15583,7 +15611,7 @@
    "spotify_name": "The Global Read",
    "full_catalog": true,
    "episodes": 58,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "marketread": {
    "ok": true,
@@ -15591,14 +15619,14 @@
    "spotify_name": "The Opening Bell",
    "full_catalog": true,
    "episodes": 55,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "nyread": {
    "ok": true,
    "feed": "https://anchor.fm/s/119608a14/podcast/rss",
    "spotify_name": "The New York Read",
    "full_catalog": true,
-   "episodes": 33,
+   "episodes": 34,
    "spotify_matches": 1
   },
   "columbiaread": {
@@ -15606,7 +15634,7 @@
    "feed": "https://anchor.fm/s/11974f1e8/podcast/rss",
    "spotify_name": "The Columbia Read",
    "full_catalog": true,
-   "episodes": 20,
+   "episodes": 21,
    "spotify_matches": 1
   },
   "airead": {
@@ -15615,7 +15643,7 @@
    "spotify_name": "The Tech Read",
    "full_catalog": true,
    "episodes": 54,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "optionsdesk": {
    "ok": false,
@@ -15638,7 +15666,7 @@
    "feed": "https://anchor.fm/s/1195dc2c0/podcast/rss",
    "spotify_name": "The Business of Hollywood",
    "full_catalog": true,
-   "episodes": 24,
+   "episodes": 25,
    "spotify_matches": 1
   },
   "tvinsider": {
@@ -15727,7 +15755,7 @@
    "spotify_name": "The Political Read",
    "full_catalog": true,
    "episodes": 50,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "cutandsew": {
    "ok": true,
