@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T22:47:13Z",
+ "generated_at": "2026-12-29T04:46:16Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-25T14:05:19Z",
-   "count": 350
+   "latest": "2026-12-28T15:19:52Z",
+   "count": 352
   },
   {
    "key": "approachable",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -312,8 +312,8 @@
    "complete": true,
    "art": "assets/art/morningread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47027522/47027522-1793227953461-44e7949a00e56.jpg",
-   "latest": "2026-12-28T14:34:52Z",
-   "count": 63
+   "latest": "2026-12-27T05:28:10Z",
+   "count": 62
   },
   {
    "key": "ladaily",
@@ -339,8 +339,8 @@
    "complete": true,
    "art": "assets/art/ladaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107231/47107231-1796513045379-4e2a5928065658.jpg",
-   "latest": "2026-12-28T14:38:28Z",
-   "count": 61
+   "latest": "2026-12-27T05:39:30Z",
+   "count": 60
   },
   {
    "key": "globalread",
@@ -447,8 +447,8 @@
    "complete": true,
    "art": "assets/art/columbiaread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47120618/47120618-1796513151944-31ec8b157ef3f.jpg",
-   "latest": "2026-12-28T16:19:20Z",
-   "count": 21
+   "latest": "2026-12-25T17:33:00Z",
+   "count": 20
   },
   {
    "key": "airead",
@@ -474,8 +474,8 @@
    "complete": true,
    "art": "assets/art/airead.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47107261/47107261-1796885114103-16e48e98d10588.jpg",
-   "latest": "2026-12-27T06:02:07Z",
-   "count": 54
+   "latest": "2026-12-28T16:17:21Z",
+   "count": 55
   },
   {
    "key": "optionsdesk",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-27T05:55:29Z",
-   "count": 50
+   "latest": "2026-12-28T19:35:01Z",
+   "count": 51
   },
   {
    "key": "cutandsew",
@@ -974,6 +974,20 @@
  ],
  "episodes": [
   {
+   "id": "politicalread:2174cadc b25b 47e7 a2e1 6025746da0ce",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Monday, December 28, 2026",
+   "date": "2026-12-28T19:35:01Z",
+   "duration": 814,
+   "description": "Six days before Democrats take control of both chambers of Congress, the United States has struck Cuba: American F-35 jets hit targets in Havana harbor overnight in what President Trump calls a completely successful precision strike on Cuba's drone and missile program — a program whose existence Cuba denies and which has not been independently verified. Casualty figures, damage assessments, and Cuba's own account were not established in the early reporting, and this episode keeps what is confirmed separate from what is claimed. Plus: the war-powers fight that begins today, the calendar trap of an outgoing Congress, and the chip bill the president will let become law without his signature.\n…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798486468621-f7b78232ee566.jpg",
+   "url": "https://open.spotify.com/episode/3d5ZLG0NtQdubexD2tms9o",
+   "spotify_url": "https://open.spotify.com/episode/3d5ZLG0NtQdubexD2tms9o",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/132459747/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F412a3851-6248-31e2-3899-53b0ecd4ecb0.m4a",
+   "number": null
+  },
+  {
    "id": "nyread:73f3d454 ed4d 4b7c 9067 3da3945d4aff",
    "show": "nyread",
    "kind": "episode",
@@ -1002,46 +1016,46 @@
    "number": null
   },
   {
-   "id": "columbiaread:fd0cb881 b44a 4599 ae35 bcd01a2bd414",
-   "show": "columbiaread",
+   "id": "airead:69784171 f741 4a60 b7b0 2f859f4c0c8b",
+   "show": "airead",
    "kind": "episode",
    "title": "Monday, December 28, 2026",
-   "date": "2026-12-28T16:19:20Z",
-   "duration": 986,
-   "description": "Good morning, Columbia. The city comes back from Christmas into a short, consequential week: a man has been charged with murder in the Christmas Day shooting on Garners Ferry Road, city offices reopen today while Richland County offices stay closed through today and reopen Tuesday, South Carolina flu activity remains tied for the highest in the nation, and the State House is two weeks from gaveling in with a stack of prefiled bills already waiting.\n • Man charged with murder in Christmas Day Garners Ferry Road shooting (DEVELOPING) — https://sc.thestatepage.com/briefing/2026-12-27/midday\n • City offices reopen today; Richland County stays closed through today, facilities reopen Tuesday…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47120618/47120618-1798474750487-6de17b0a33079.jpg",
-   "url": "https://open.spotify.com/episode/7z5oJHvz9tOGpLYIAH6iV7",
-   "spotify_url": "https://open.spotify.com/episode/7z5oJHvz9tOGpLYIAH6iV7",
-   "audio": "https://anchor.fm/s/11974f1e8/podcast/play/132442451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F0ac29e7c-0684-b964-a720-b99b083c2c48.m4a",
+   "date": "2026-12-28T16:17:21Z",
+   "duration": 790,
+   "description": "President Trump says he will let the chip export bill become law without his signature, Google DeepMind rolls out cryptanalysis safeguards on Gemini Carbon and Neon, SK hynix starts HBM4E memory production early, Singapore charges Megaspeed in the Nvidia chip case, OpenAI publishes manuscripts claiming a proof of the full BSD conjecture, Vodafone and Rogers disclose breaches, and Bitcoin round-trips through $50,000 as U.S. markets reopen.\n • Trump will let the chip export bill become law without his signature — https://lunluo.com/brief/2026-12-28/\n • Google DeepMind rolls out Gemini cryptanalysis safeguards — https://lunluo.com/brief/2026-12-28/\n • SK hynix starts mass production of HBM4E…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1798474626272-3c63a1735c416.jpg",
+   "url": "https://open.spotify.com/episode/4FSaO9OOoVzbcU806l9uu6",
+   "spotify_url": "https://open.spotify.com/episode/4FSaO9OOoVzbcU806l9uu6",
+   "audio": "https://anchor.fm/s/119609054/podcast/play/132442203/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F3da71028-9591-bf87-e33e-7a958e89a19e.m4a",
    "number": null
   },
   {
-   "id": "ladaily:6deaaa9d 5895 4e9e 9694 3d487fc75f11",
-   "show": "ladaily",
+   "id": "polymath:8f584bce a124 469f 8cad a0c95a57180c",
+   "show": "polymath",
    "kind": "episode",
-   "title": "Monday, December 28, 2026",
-   "date": "2026-12-28T14:38:28Z",
-   "duration": 1385,
-   "description": "Los Angeles starts the last Monday of the year with an arrest in Saturday's South LA hit-and-run — and still no arrest in Westlake's. Plus the Chiquita Canyon hotel rooms have ended, forecasters raise the New Year's storm totals to three to six inches, PCH stays buried while the 405 closes overnight, a speed-camera correction every driver should hear, Mayor Raman's first-week clocks, an El Segundo hotel evacuation, and Austin Reaves carrying the Lakers.\n Plus the expanded what's-on segment: Pasadena's Kwanzaa celebration, Rose Parade float decorating, Mulaney at the Wiltern, the Comedy Spotlight at the Improv, Zodiac on Fairfax, the last Nutcracker, both light walks — and the road to NYELA…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1798468691434-49694bb13d5e4.jpg",
-   "url": "https://open.spotify.com/episode/3HeCrFwhGEdzTnWfDkKQTc",
-   "spotify_url": "https://open.spotify.com/episode/3HeCrFwhGEdzTnWfDkKQTc",
-   "audio": "https://anchor.fm/s/11960849c/podcast/play/132433236/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F518fe855-db92-7ea0-db35-6f2826d5ca04.m4a",
-   "number": null
+   "title": "#355 Brandon Scott: How Baltimore's Mayor Cut Murder by Nearly Sixty Percent in the City America Gave Up On",
+   "date": "2026-12-28T15:19:52Z",
+   "duration": 3619,
+   "description": "For eight straight years, Baltimore buried more than 300 of its people annually, and the world had settled on its explanation: this was simply what Baltimore was. Then the mayor the city elected at 36 — a kid from Park Heights who saw his first shooting before he was ten — posted a number nobody alive had seen: 133 homicides in 2025, the fewest in nearly fifty years, down almost sixty percent on his watch. This episode traces how Brandon Scott actually did it, from the council ladder he climbed rung by rung, to the violence strategy built on an observation he made at seven years old, to the night the Key Bridge fell and the country called him a \"DEI mayor.\" It also keeps the failures in the…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798471164010-896f3595c4475.jpg",
+   "url": "https://open.spotify.com/episode/7kB4BgMUcMuPJW2HQDi9sA",
+   "spotify_url": "https://open.spotify.com/episode/7kB4BgMUcMuPJW2HQDi9sA",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132436618/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F465f7636-0077-ba77-2705-eede0f39d391.m4a",
+   "number": "355"
   },
   {
-   "id": "morningread:041a08a2 12fc 4bcd b9f6 337f7abcb799",
-   "show": "morningread",
+   "id": "polymath:a7326dff 43eb 4dd2 8b8e b894179073ab",
+   "show": "polymath",
    "kind": "episode",
-   "title": "Monday, December 28, 2026",
-   "date": "2026-12-28T14:34:52Z",
-   "duration": 702,
-   "description": "The United States struck Cuba early this morning, hitting the Port of Havana in what President Trump called a precision strike on the island's drone and missile programme. Plus: the president declines to sign the chip-export bill and lets it become law unsigned; a nor'easter peaks over the Northeast on the busiest return day of the holiday; a promised executive order would ban remittances to Somalia; Russia kills twelve in Ukraine on Sunday and rules out a permanent ceasefire this morning; Serbia's students take the presidency; markets reopen into the strike news; the Jets shut out the Patriots; and the Christmas box office posts its second-biggest weekend ever.\n In today's brief:\n • The…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1798468475785-bac879514501b.jpg",
-   "url": "https://open.spotify.com/episode/2srUK0W7dvegqoREhnxxHG",
-   "spotify_url": "https://open.spotify.com/episode/2srUK0W7dvegqoREhnxxHG",
-   "audio": "https://anchor.fm/s/118e6e448/podcast/play/132432886/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F4d3507d5-61af-24a4-125c-ce0f21b9d115.m4a",
-   "number": null
+   "title": "#354 The NFL: How 32 Owners Split $23 Billion and Why 22 Votes Still Lose",
+   "date": "2026-12-28T15:13:11Z",
+   "duration": 3999,
+   "description": "The most powerful room in American sports has thirty-two chairs, one vote per chair, and a rule that a 22-to-10 landslide still loses. This episode goes inside that room. The NFL's owners share a national check of about $453 million per team before a single ticket is sold, approve each other's buyers, stadiums, and relocations by a 24-vote supermajority, and employ the commissioner the public mistakes for their boss. We follow the money from the $110 billion television deals to the salary-cap formula, watch the vote that saved the tush push and the votes that moved three franchises in fourteen months, and ask what happened when the owners were urged, on paper, to hold the line against…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798470763396-42a2dda793e208.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/354-The-NFL-How-32-Owners-Split-23-Billion-and-Why-22-Votes-Still-Lose-e3v84jv",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132436031/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F9777f9c5-e782-59d1-e4b8-fbd3e75528d3.m4a",
+   "number": "354"
   },
   {
    "id": "coverup:77d89351 5876 4362 8e45 a10de155cbdc",
@@ -1276,8 +1290,8 @@
    "duration": 916,
    "description": "The Boston Celtics beat the Miami Heat 131-85 at TD Garden on Christmas Day, winning every quarter and leading by 40 in the third in a matchup of the East's top two teams. Jayson Tatum scored 30 points with nine assists, four steals, and two blocks in 30 minutes, Derrick White added 20, Payton Pritchard led a 50-point bench with 19, and Neemias Queta controlled the paint with 15 points, nine rebounds, and three blocks. Boston opened the third quarter on a 22-2 run while Miami went 0-for-9 with seven turnovers. Giannis Antetokounmpo led the Heat with 21 points and finished minus-35. Boston is 23-8, best in the East, winners of eleven straight.\n Inside: the wire-to-wire rout, Tatum's…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798238948063-e1a9602425405.jpg",
-   "url": "https://open.spotify.com/episode/7lF2N945kjyQAcJ79GDz6n",
-   "spotify_url": "https://open.spotify.com/episode/7lF2N945kjyQAcJ79GDz6n",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Heat-131-85-Tatums-30-Routs-Miami-on-Christmas--Boston-Is-23-8--Friday--December-25--2026-e3v1upg",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/132233456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2Fd3238329-f61b-893b-a707-0e63ca6cf668.m4a",
    "number": null
   },
@@ -1486,8 +1500,8 @@
    "duration": 587,
    "description": "South Carolina football reconvenes in Birmingham on Christmas night for the JLab Birmingham Bowl against East Carolina, while Joyce Edwards' player of the week sweep underlines a 15-0, No. 1 women's team three days from coming home.\n Inside: football's bowl week in Birmingham, the settled opt-out list, Sellers playing and returning for 2027, and why the bowl is really the first rehearsal for next fall / the matchup key: East Carolina's nation-leading 8.8 tackles for loss per game against Sellers and the run game, with SP+ projecting a 30-17 Carolina win / the Jason Barnes hire, the Travian Robertson extension, and AJ Holloway's reported portal plan / the women at 15-0: Edwards' SEC and…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47115663/47115663-1798205387453-d3ae13f5f2b87.jpg",
-   "url": "https://open.spotify.com/episode/58JG41lYilvFzdbpOE1tj8",
-   "spotify_url": "https://open.spotify.com/episode/58JG41lYilvFzdbpOE1tj8",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Bowl-Week-in-Birmingham--Edwards-Player-of-the-Week-Sweep-South-Carolina-Is-6-6--Friday--December-25--2026-e3v17on",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/132209879/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-25%2F41c79f82-9607-3d2b-1a7c-2763af6bc8a9.m4a",
    "number": null
   },
@@ -1695,7 +1709,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -3780,7 +3794,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -7636,20 +7650,6 @@
    "number": null
   },
   {
-   "id": "airead:e59c0244 63e2 4aed b5c1 9c8cd930e55b",
-   "show": "airead",
-   "kind": "episode",
-   "title": "Friday, November 27, 2026",
-   "date": "2026-11-27T12:21:07Z",
-   "duration": 748,
-   "description": "Google's Cogentic AI posts six math papers in a day, including an unconditional factoring result, and Anthropic shrinks its machine-checked Riemann Hypothesis proof to 76,000 lines while rewriting its own API in Rust. Plus: 1Password discloses a backend breach through a stolen GitHub account, OpenAI's GPT-6.2 billing fix and pooled ChatGPT limits, the FCC licenses SpaceX to deploy up to a million data-center satellites, New York bans AI chatbot toys for five years, Neuralink's first pivotal brain-implant trial, and bitcoin holds above $60,000 into a record options expiry as ETF outflows set a November record.\n • Google's Cogentic posts six AI-written math papers, including faster factoring…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107261/47107261-1795782041843-206d22ea05c43.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2047/episodes/Friday--November-27--2026-e3t477o",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119609054/podcast/play/130210488/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F465db6fa-e120-c3e0-2432-4e6822822f4e.m4a",
-   "number": null
-  },
-  {
    "id": "tvinsider:eaf512a4 c178 43e0 a106 0906e9098a2d",
    "show": "tvinsider",
    "kind": "episode",
@@ -7720,17 +7720,31 @@
    "number": null
   },
   {
-   "id": "politicalread:9ca66564 201e 4da9 87a2 cf058b75d081",
-   "show": "politicalread",
+   "id": "ladaily:cd7cf552 c204 407f 8d06 aa573618ad41",
+   "show": "ladaily",
    "kind": "episode",
    "title": "Friday, November 27, 2026",
-   "date": "2026-11-27T10:45:01Z",
-   "duration": 1287,
-   "description": "President Trump spent Thanksgiving telling deployed Marines he is \"not looking to veto everything\" the incoming Democratic Congress sends him — and, hours later, accusing his own Commerce Department of issuing fake GDP figures before the midterms and demanding an investigation. Plus: one federal judge blocks the FCC's early license review of ABC while declining to ban the taxpayer-funded pro-Trump ads; the tariff wall goes back up under Section 301 as China and Japan protest; and the House math sits at 259 Democratic seats with three races left.\n Timestamps:\n0:13 Welcome to The Political Read\n1:47 The lead: Trump's Thanksgiving veto message to Democrats\n4:17 The GDP fight: Trump vs. his own…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1795776256277-eff09462e769.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Friday--November-27--2026-e3t4354",
+   "date": "2026-11-27T10:46:42Z",
+   "duration": 1259,
+   "description": "Black Friday in Los Angeles: District 9's 69-vote council race is certified today with no certified result posted yet and only a handful of ballots left to add, the king tides wash out the Pacific Surfliner on Thanksgiving, Chiquita Canyon's state emergency ask is still unanswered while air purifiers widen to five neighborhoods, records show the City Attorney's court sanctions were first paid from office petty cash, the Board clears the 30.8-acre General Hospital \"Healthy Village\" redevelopment in Boyle Heights, the LA Times reports tenant fights over Skid Row's rehab landlord, Edison extends the Eaton Fire claims deadline to December 31, and an 83-degree Friday gives way to a possible…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47107231/47107231-1795776370765-1d3254d7df8b1.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20487/episodes/Friday--November-27--2026-e3t4381",
    "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/130206308/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F57ec5ef5-8a19-c536-46c2-0957c6b1e4b2.m4a",
+   "audio": "https://anchor.fm/s/11960849c/podcast/play/130206401/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F4c056afd-e686-8f93-0447-0568fd94d9dc.m4a",
+   "number": null
+  },
+  {
+   "id": "morningread:f283812b d524 4c64 8fb5 892ed2aba998",
+   "show": "morningread",
+   "kind": "episode",
+   "title": "Friday, November 27, 2026",
+   "date": "2026-11-27T10:41:26Z",
+   "duration": 1262,
+   "description": "The Thanksgiving nor'easter departs after leaving nearly a million customers without power at its peak; President Trump's holiday message targets his foes and the government's own economic data; Black Friday arrives as a fourth quarter rather than a kickoff; a judge stops the FCC's early review of ABC; an American-led consortium takes Lukoil's overseas empire; the FCC licenses a million orbital data centres; Iowa's first lab results are due today; and Thanksgiving football delivers three walk-off finishes.\n Timestamps:\n0:48 The storm, after: nearly a million in the dark\n4:48 A Thanksgiving message, aimed at his foes\n7:06 Black Friday: the fourth quarter of shopping\n9:07 The FCC is stopped…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47027522/47027522-1795776068140-4fc0a4bc53753.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms206/episodes/Friday--November-27--2026-e3t431p",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/118e6e448/podcast/play/130206201/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-27%2F2a702681-d74c-0d99-08cb-e2d79028f7a7.m4a",
    "number": null
   },
   {
@@ -8664,7 +8678,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -13505,7 +13519,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15517,8 +15531,8 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 350,
-   "spotify_matches": 0
+   "episodes": 352,
+   "spotify_matches": 1
   },
   "approachable": {
    "ok": true,
@@ -15594,16 +15608,16 @@
    "feed": "https://anchor.fm/s/118e6e448/podcast/rss",
    "spotify_name": "The Morning Read",
    "full_catalog": true,
-   "episodes": 63,
-   "spotify_matches": 1
+   "episodes": 62,
+   "spotify_matches": 0
   },
   "ladaily": {
    "ok": true,
    "feed": "https://anchor.fm/s/11960849c/podcast/rss",
    "spotify_name": "The LA Daily",
    "full_catalog": true,
-   "episodes": 61,
-   "spotify_matches": 1
+   "episodes": 60,
+   "spotify_matches": 0
   },
   "globalread": {
    "ok": true,
@@ -15634,16 +15648,16 @@
    "feed": "https://anchor.fm/s/11974f1e8/podcast/rss",
    "spotify_name": "The Columbia Read",
    "full_catalog": true,
-   "episodes": 21,
-   "spotify_matches": 1
+   "episodes": 20,
+   "spotify_matches": 0
   },
   "airead": {
    "ok": true,
    "feed": "https://anchor.fm/s/119609054/podcast/rss",
    "spotify_name": "The Tech Read",
    "full_catalog": true,
-   "episodes": 54,
-   "spotify_matches": 0
+   "episodes": 55,
+   "spotify_matches": 1
   },
   "optionsdesk": {
    "ok": false,
@@ -15707,7 +15721,7 @@
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
    "episodes": 29,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "coltsdaily": {
    "ok": true,
@@ -15739,7 +15753,7 @@
    "spotify_name": "Gamecocks Daily",
    "full_catalog": true,
    "episodes": 35,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "gamecockshoops": {
    "ok": false,
@@ -15754,8 +15768,8 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 50,
-   "spotify_matches": 0
+   "episodes": 51,
+   "spotify_matches": 1
   },
   "cutandsew": {
    "ok": true,
