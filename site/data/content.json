@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T17:51:19Z",
+ "generated_at": "2026-12-30T23:51:04Z",
  "shows": [
   {
    "key": "ccpod",
@@ -97,7 +97,7 @@
    "spotify_url": "https://open.spotify.com/show/033G4KctzeuD3Pu4db1AQa",
    "feed_title": "Too Much to Tweet",
    "art": "assets/art/tmtt.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a788c2667b7b49bf441e8c8b7",
    "latest": "2026-07-25T22:26:00Z",
    "count": 1
   },
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-29T07:08:38Z",
-   "count": 54
+   "latest": "2026-12-30T16:54:17Z",
+   "count": 55
   },
   {
    "key": "blitz",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-24T20:23:00Z",
    "count": 5
   },
@@ -973,6 +973,20 @@
   }
  ],
  "episodes": [
+  {
+   "id": "fastbreak:607ec9e5 6595 489d b9cb 157a1b149786",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Doncic's 40 in His Return Leads the Lakers Past Houston, and Gilgeous-Alexander's 40 in His Return Leads Oklahoma City Past Milwaukee | Tuesday, December 29, 2026",
+   "date": "2026-12-30T16:54:17Z",
+   "duration": 1247,
+   "description": "The stars came back on the same night and the Western Conference math changed. Luka Doncic scored 40 in his return as the Lakers beat Houston, Shai Gilgeous-Alexander scored 40 in his return as Oklahoma City beat Milwaukee, and Victor Wembanyama reset the Spurs' ceiling, across a nine-game slate that also saw Atlanta edge Chicago, Charlotte rout Orlando, Indiana nip the Clippers, Dallas beat Miami, Portland beat Brooklyn, and Philadelphia rout Sacramento.\n Timestamps:\n (00:18) Welcome to The Fast Break\n (00:46) The Returns: Doncic, Gilgeous-Alexander, and Wembanyama\n (06:12) The Rest of the Slate: Portland, San Antonio, and Dallas\n (12:32) Charlotte, Indiana, and Atlanta's Night\n (17:48)…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798649624016-b2a2852a475ce8.jpg",
+   "url": "https://open.spotify.com/episode/6EWAeca4SebOP1J4XMGgf0",
+   "spotify_url": "https://open.spotify.com/episode/6EWAeca4SebOP1J4XMGgf0",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/132638970/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fda4a2e00-df3b-df06-7051-23f9f7d3a73e.m4a",
+   "number": null
+  },
   {
    "id": "airead:141fe296 46b0 4b08 8f37 9e1611ebe8cb",
    "show": "airead",
@@ -2353,7 +2367,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -7364,7 +7378,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -8098,20 +8112,6 @@
    "number": "290"
   },
   {
-   "id": "fastbreak:8a7c172e d48a 4cc8 849e 0046ea67de37",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Wednesday, November 25, 2026",
-   "date": "2026-11-26T06:35:54Z",
-   "duration": 952,
-   "description": "Portland beat San Antonio 116-111 behind Deni Avdija's 33 points and his clutch three in the final minute, spoiling Victor Wembanyama's 44-point, 16-rebound night. LeBron James recorded his first triple-double as a 76er in Philadelphia's 111-104 win over Miami, and Kevin Durant reached 33,000 career points in Houston's win over Phoenix.\n Scores: 76ers 111, Heat 104 · Bulls 107, Hornets 105 · Knicks 121, Cavaliers 102 · Timberwolves 113, Thunder 106 · Grizzlies 115, Clippers 97 · Nets 104, Bucks 97 · Rockets 116, Suns 104 · Warriors 129, Kings 110 · Trail Blazers 116, Spurs 111.\n The deep dive: Portland beats the 44 — how depth beat star power across a nine-game Cup night, Dallas clinches…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795674914923-028a932830921.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Wednesday--November-25--2026-e3t23sf",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/130141519/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-26%2Faf0bb2b5-7257-b8ef-7cdc-6210ba72dd84.m4a",
-   "number": null
-  },
-  {
    "id": "polymath:ca149a04 4ed2 44d3 9511 0d124f84f27f",
    "show": "polymath",
    "kind": "episode",
@@ -8217,7 +8217,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -13631,7 +13631,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15808,8 +15808,8 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 54,
-   "spotify_matches": 0
+   "episodes": 55,
+   "spotify_matches": 1
   },
   "blitz": {
    "ok": true,
