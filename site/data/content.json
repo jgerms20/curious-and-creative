@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T23:51:04Z",
+ "generated_at": "2026-12-31T06:56:02Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-29T20:54:19Z",
-   "count": 353
+   "latest": "2026-12-31T02:59:14Z",
+   "count": 355
   },
   {
    "key": "approachable",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-24T20:23:00Z",
    "count": 5
   },
@@ -974,6 +974,34 @@
  ],
  "episodes": [
   {
+   "id": "polymath:3130df95 3716 438e af6d e4ebcde86287",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#358 The Invisible Highways: How Single Roads Fused Ohio to the Carolinas and Michigan to Florida",
+   "date": "2026-12-31T02:59:14Z",
+   "duration": 3058,
+   "description": "Six hundred and ten miles of Interstate 77 run from Cleveland straight down through Akron, Charleston, and Charlotte to Columbia, South Carolina — and along that one number runs a relationship no map shows: Ohio vacations, retires, and relocates down it so faithfully that about one in twelve visitors to Myrtle Beach comes from Ohio. This episode follows America's hidden corridors, the single roads that have fused far-apart places into one shared life.\n It meets the \"halfbacks,\" retirees who left Florida and moved halfway back to the Carolinas; rides Michigan's snowbird tide down I-75 to Fort Myers; traces the NAFTA roads, I-69 and I-35, from Port Huron and Duluth to the truck queues of…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798685877321-2167d016dc9708.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/358-The-Invisible-Highways-How-Single-Roads-Fused-Ohio-to-the-Carolinas-and-Michigan-to-Florida-e3vffhf",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132676591/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F21819d72-4113-b25c-3b64-51cda855ebae.m4a",
+   "number": "358"
+  },
+  {
+   "id": "polymath:0b671da1 e4e4 4bd7 93cc f98cca759420",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#357 Four States, One River: How the Potomac Watershed Drew Maryland, Virginia, West Virginia, and Pennsylvania",
+   "date": "2026-12-31T02:26:42Z",
+   "duration": 3700,
+   "description": "Stand at Harpers Ferry and you can see three states without turning your head — West Virginia under your feet, Maryland across the Potomac, Virginia across the Shenandoah. Drive the upper Potomac for an afternoon and you'll cross into a fourth. This episode asks how those four states divided one watershed, and why the answer took almost four hundred years of charters, surveyors, lawsuits, and gunfire to settle.\n It starts with paper: a 1632 charter that gave Maryland the entire Potomac \"to the farther bank,\" a Pennsylvania charter that accidentally claimed Philadelphia for Maryland, and a western boundary that was supposed to begin at a spring nobody could find. Then the fights: Cresap's…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798683951234-15c6ee41df916.jpg",
+   "url": "https://open.spotify.com/episode/7slknR3MZ8LiX7E7PzIdlR",
+   "spotify_url": "https://open.spotify.com/episode/7slknR3MZ8LiX7E7PzIdlR",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132675047/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2Fbb283617-9f73-d696-8080-356bf4f0ef20.m4a",
+   "number": "357"
+  },
+  {
    "id": "fastbreak:607ec9e5 6595 489d b9cb 157a1b149786",
    "show": "fastbreak",
    "kind": "episode",
@@ -982,8 +1010,8 @@
    "duration": 1247,
    "description": "The stars came back on the same night and the Western Conference math changed. Luka Doncic scored 40 in his return as the Lakers beat Houston, Shai Gilgeous-Alexander scored 40 in his return as Oklahoma City beat Milwaukee, and Victor Wembanyama reset the Spurs' ceiling, across a nine-game slate that also saw Atlanta edge Chicago, Charlotte rout Orlando, Indiana nip the Clippers, Dallas beat Miami, Portland beat Brooklyn, and Philadelphia rout Sacramento.\n Timestamps:\n (00:18) Welcome to The Fast Break\n (00:46) The Returns: Doncic, Gilgeous-Alexander, and Wembanyama\n (06:12) The Rest of the Slate: Portland, San Antonio, and Dallas\n (12:32) Charlotte, Indiana, and Atlanta's Night\n (17:48)…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798649624016-b2a2852a475ce8.jpg",
-   "url": "https://open.spotify.com/episode/6EWAeca4SebOP1J4XMGgf0",
-   "spotify_url": "https://open.spotify.com/episode/6EWAeca4SebOP1J4XMGgf0",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Doncics-40-in-His-Return-Leads-the-Lakers-Past-Houston--and-Gilgeous-Alexanders-40-in-His-Return-Leads-Oklahoma-City-Past-Milwaukee--Tuesday--December-29--2026-e3veapq",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/132638970/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-30%2Fda4a2e00-df3b-df06-7051-23f9f7d3a73e.m4a",
    "number": null
   },
@@ -1416,8 +1444,8 @@
    "duration": 2331,
    "description": "Every morning, people all over start the day the same way: a glass of water, one scoop of green powder, seventy-nine dollars a month. AG1 — the drink first sold as Athletic Greens — did not get there through grocery store shelves. It got there through your headphones, one podcast ad at a time, until a single daily habit became a company valued at more than a billion dollars.\n This episode follows what that habit actually changed. For drinkers, one scoop replaced a cabinet of separate vitamins with a ritual simple enough to survive real life — and raised a harder question: when a company says one scoop covers your nutritional bases, what is really in it, and what does the evidence support?…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798577625372-a532fe0b84b898.jpg",
-   "url": "https://open.spotify.com/episode/0jDDBTZe2VjXlotF5YXrz8",
-   "spotify_url": "https://open.spotify.com/episode/0jDDBTZe2VjXlotF5YXrz8",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/356-AG1-The-Green-Powder-That-Turned-a-Podcast-Ad-Into-a-Billion-Dollar-Habit-e3vbu90",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/132560608/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2F9b9a6c3c-b165-6676-4012-487bcae95544.m4a",
    "number": "356"
   },
@@ -1500,8 +1528,8 @@
    "duration": 762,
    "description": "The Boston Celtics beat the Cleveland Cavaliers 134-120 at TD Garden, leading by just two after three quarters before a 39-27 fourth quarter put it away and closed a seven-game homestand. Payton Pritchard scored a game-high 28 points off the bench on 10-of-16 shooting with seven threes and five assists, including the buzzer-beating runner that gave Boston the lead for good at 95-93. Jayson Tatum added 22 points and seven assists, Paul George had 20 points, eight rebounds, six assists, and five steals, and Boston's bench outscored Cleveland's 56-26. James Harden and Donovan Mitchell scored 24 apiece for the Cavaliers and Evan Mobley added 21. Boston is 24-8, best in the East, winners of…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798517863771-0184381583851.jpg",
-   "url": "https://open.spotify.com/episode/4Jzlh2AZH12sJ2fOzCw7io",
-   "spotify_url": "https://open.spotify.com/episode/4Jzlh2AZH12sJ2fOzCw7io",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Cavaliers-134-120-Pritchards-28-and-Seven-Threes-Close-the-Homestand--Boston-Is-24-8--Monday--December-28--2026-e3va0gv",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/132497375/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-29%2Fc2f8575b-e1a1-880d-bdfe-3431d0f0a403.m4a",
    "number": null
   },
@@ -8217,7 +8245,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -8944,7 +8972,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -13631,7 +13659,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15643,7 +15671,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 353,
+   "episodes": 355,
    "spotify_matches": 1
   },
   "approachable": {
@@ -15809,7 +15837,7 @@
    "spotify_name": "The Fast Break",
    "full_catalog": true,
    "episodes": 55,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "blitz": {
    "ok": true,
@@ -15833,7 +15861,7 @@
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
    "episodes": 30,
-   "spotify_matches": 1
+   "spotify_matches": 0
   },
   "coltsdaily": {
    "ok": true,
