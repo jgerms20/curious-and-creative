@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T06:56:02Z",
+ "generated_at": "2026-12-31T15:32:08Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-31T02:59:14Z",
-   "count": 355
+   "latest": "2026-12-31T07:57:50Z",
+   "count": 356
   },
   {
    "key": "approachable",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2026-12-30T16:54:17Z",
-   "count": 55
+   "latest": "2026-12-31T06:24:00Z",
+   "count": 56
   },
   {
    "key": "blitz",
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-29T04:18:13Z",
-   "count": 30
+   "latest": "2026-12-31T04:23:18Z",
+   "count": 31
   },
   {
    "key": "coltsdaily",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-24T20:23:00Z",
    "count": 5
   },
@@ -974,6 +974,48 @@
  ],
  "episodes": [
   {
+   "id": "polymath:db125039 c2bd 4ee7 89f7 a8f309fe7acb",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#359 The Quakers and the Amish: How Two Plain Peoples Gave Opposite Answers to the Modern World",
+   "date": "2026-12-31T07:57:50Z",
+   "duration": 4170,
+   "description": "On the same Pennsylvania farmland, two of the most unusual communities in the modern world have spent three centuries answering the same question in opposite directions. The Quakers believed there is that of God in every person — so they sat in silence, refused every throne and altar, and then walked out and tried to remake the world: ending slavery, reforming prisons, building banks and chocolate empires on nothing but a reputation for honesty. The Amish believed faithfulness meant separation — so they built a life behind a fence of unwritten rules, where the car is refused but the solar panel is welcome, where teenagers are given a season to walk away and almost all of them walk back, and…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798703796418-4f1e4a383ffe1.jpg",
+   "url": "https://open.spotify.com/episode/1D2rwiXdwhA9ivB6bQk4xG",
+   "spotify_url": "https://open.spotify.com/episode/1D2rwiXdwhA9ivB6bQk4xG",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132691586/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F61dc6e1c-e032-9187-dcbb-464cd218ba53.m4a",
+   "number": "359"
+  },
+  {
+   "id": "fastbreak:759197af 9acb 475b 8dd8 a14a25c935ae",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "Booker's 36 and Two Late Threes Lift Phoenix Past Philadelphia, and Boston Wins Its 13th Straight in Chicago | Wednesday, December 30, 2026",
+   "date": "2026-12-31T06:24:00Z",
+   "duration": 1046,
+   "description": "Phoenix outlasted Philadelphia 123-117 behind Devin Booker's 36 and two late threes, and Boston ran its win streak to 13 with a 115-100 comeback in Chicago to close a perfect December. Also tonight: Toronto 113, Washington 100; New York 115, Utah 111; Golden State 106, Houston 105; Detroit 115, New Orleans 97.\n Timestamps:\n (00:00) Welcome to The Fast Break\n (00:19) Boston's 13 Straight: The Comeback in Chicago\n (05:00) Booker Drops 36: Phoenix Outlasts Philadelphia\n (06:58) Detroit Handles New Orleans\n (09:10) Warriors Edge the Rockets by One\n (11:12) Knicks Steal One in Utah\n (13:33) Barrett's Season High Lifts Toronto\n (15:58) Looking Ahead\n Cover photo: Jayson Tatum, by Hameltion,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798698199789-6541bbf71ff9f.jpg",
+   "url": "https://open.spotify.com/episode/1NfmN0KyLz3ytKoQVG1lZ2",
+   "spotify_url": "https://open.spotify.com/episode/1NfmN0KyLz3ytKoQVG1lZ2",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/132687243/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F63348cb0-6312-41ab-7707-bd493d3a5955.m4a",
+   "number": null
+  },
+  {
+   "id": "celticsdaily:23a10b25 c1ab 4aa1 8be3 0c7d622281ac",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Celtics Beat the Bulls 115-100: Pritchard's 27 and Tatum's Third Quarter Close a Perfect December, Boston Is 25-8 | Wednesday, December 30, 2026",
+   "date": "2026-12-31T04:23:18Z",
+   "duration": 794,
+   "description": "The Boston Celtics beat the Chicago Bulls 115-100 at the United Center, giving back a 17-point first-half lead and falling briefly behind in the third quarter before a 38-point third put the game away and closed a perfect December. Payton Pritchard scored a game-high 27 points off the bench on 10-of-19 shooting with five threes, Paul George added 25 points on 9-of-15, and Jayson Tatum scored 18 of his 24 points in the third quarter with a game-high 10 assists. Norman Powell led Chicago with 17 points and Matas Buzelis added 16. Boston is 25-8, best in the East, winners of 13 straight regular-season games.\n Inside: the blown lead, Chicago's five straight threes, Tatum's third-quarter…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798690957239-933844bcecb9.jpg",
+   "url": "https://open.spotify.com/episode/3Hb7ejCeefXHhoCUlqjM4Z",
+   "spotify_url": "https://open.spotify.com/episode/3Hb7ejCeefXHhoCUlqjM4Z",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/132681033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F43bd59ba-fbf4-989d-c39a-b3cfd74e1eec.m4a",
+   "number": null
+  },
+  {
    "id": "polymath:3130df95 3716 438e af6d e4ebcde86287",
    "show": "polymath",
    "kind": "episode",
@@ -996,8 +1038,8 @@
    "duration": 3700,
    "description": "Stand at Harpers Ferry and you can see three states without turning your head — West Virginia under your feet, Maryland across the Potomac, Virginia across the Shenandoah. Drive the upper Potomac for an afternoon and you'll cross into a fourth. This episode asks how those four states divided one watershed, and why the answer took almost four hundred years of charters, surveyors, lawsuits, and gunfire to settle.\n It starts with paper: a 1632 charter that gave Maryland the entire Potomac \"to the farther bank,\" a Pennsylvania charter that accidentally claimed Philadelphia for Maryland, and a western boundary that was supposed to begin at a spring nobody could find. Then the fights: Cresap's…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798683951234-15c6ee41df916.jpg",
-   "url": "https://open.spotify.com/episode/7slknR3MZ8LiX7E7PzIdlR",
-   "spotify_url": "https://open.spotify.com/episode/7slknR3MZ8LiX7E7PzIdlR",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/357-Four-States--One-River-How-the-Potomac-Watershed-Drew-Maryland--Virginia--West-Virginia--and-Pennsylvania-e3vfe17",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/132675047/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2Fbb283617-9f73-d696-8080-356bf4f0ef20.m4a",
    "number": "357"
   },
@@ -7406,7 +7448,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -7969,20 +8011,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms2094/episodes/Up-Ten-in-Death-Valley--Lost-at-the-Gun-South-Carolina-Is-6-6--Saturday--November-28--2026-e3t6i0q",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1196d625c/podcast/play/130287066/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-29%2F5cc7a908-c51c-8563-9bd2-0db25e32b248.m4a",
-   "number": null
-  },
-  {
-   "id": "fastbreak:e6179bb4 4d58 42fb b3ab e9a3bdea5310",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Friday, November 27, 2026",
-   "date": "2026-11-28T06:11:58Z",
-   "duration": 1052,
-   "description": "San Antonio erased a 16-point halftime deficit to beat the Lakers 99-96 — Stephon Castle scored 26 and Victor Wembanyama added 25 points and 16 rebounds as the Spurs took first place in the West and a Cup quarterfinal spot. Jamal Murray's 36 led Denver, Cooper Flagg posted 34 points, 8 assists, 5 steals and 4 blocks for Dallas, and Giannis Antetokounmpo grabbed a career-high 23 rebounds in Miami's win at New York.\n Scores: Heat 108, Knicks 105 · Pistons 113, Bucks 98 · 76ers 111, Pacers 87 · Raptors 124, Nets 100 · Hawks 87, Celtics 86 · Grizzlies 114, Timberwolves 109 · Mavericks 113, Suns 109 · Spurs 99, Lakers 96 · Nuggets 120, Jazz 107 · Pelicans 105, Clippers 104 · Trail Blazers 116,…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1795846258689-72b9872e6ab24.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Friday--November-27--2026-e3t5cti",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/130249074/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-28%2F6500832a-4c5d-27a1-404a-666183b2883d.m4a",
    "number": null
   },
   {
@@ -8972,7 +9000,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -10866,20 +10894,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/128484888/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2Fa6170044-e504-1fa6-268e-d83625fa6771.m4a",
    "number": "2"
-  },
-  {
-   "id": "celticsdaily:5247476a 8ae8 4255 851c 05865bbcdd23",
-   "show": "celticsdaily",
-   "kind": "episode",
-   "title": "Tatum Drops 40 and Hits the OT Buzzer-Beater to Save the Celtics: But the Center Problem Is Real",
-   "date": "2026-10-30T23:58:11Z",
-   "duration": 1214,
-   "description": "Boston 125, Brooklyn 124 in overtime: Jayson Tatum scores 40 and wins it at the buzzer, and the Celtics sit 3-1. But the center problem is real: foul trouble, missed free throws, and a thin margin behind the starters. Plus the injury report, team news, and tonight's NBA Cup opener against Chicago at TD Garden.\n Part of the Curious & Creative network.",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1793404627172-b9f62415a3262.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Tatum-Drops-40-and-Hits-the-OT-Buzzer-Beater-to-Save-the-Celtics-But-the-Center-Problem-Is-Real-e3reta1",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/128463617/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F572c43cc-ef3a-f34c-0126-f999e1243272.m4a",
-   "number": "1"
   },
   {
    "id": "polymath:4df20d30 0ca7 4f1d 9c9a a5b7e487b1ef",
@@ -13659,7 +13673,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15671,7 +15685,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 355,
+   "episodes": 356,
    "spotify_matches": 1
   },
   "approachable": {
@@ -15836,8 +15850,8 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 55,
-   "spotify_matches": 0
+   "episodes": 56,
+   "spotify_matches": 1
   },
   "blitz": {
    "ok": true,
@@ -15860,8 +15874,8 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 30,
-   "spotify_matches": 0
+   "episodes": 31,
+   "spotify_matches": 1
   },
   "coltsdaily": {
    "ok": true,
