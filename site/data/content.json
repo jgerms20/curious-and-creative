@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T22:01:45Z",
+ "generated_at": "2027-01-01T02:58:04Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2026-12-31T07:57:50Z",
-   "count": 356
+   "latest": "2026-12-31T21:48:50Z",
+   "count": 357
   },
   {
    "key": "approachable",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2026-12-24T20:23:00Z",
    "count": 5
   },
@@ -973,6 +973,20 @@
   }
  ],
  "episodes": [
+  {
+   "id": "polymath:d1c53ebe b213 40b4 8c1c 5502bdafa3f4",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#360 Indianapolis and Indiana: How a Flat, Cold Crossroads Built Walker's Empire, the Klan's Capital, and the Biggest Day in Sports",
+   "date": "2026-12-31T21:48:50Z",
+   "duration": 3093,
+   "description": "Start at the exact center of Indianapolis, where the city's addresses begin, standing on a circle where a governor's mansion was supposed to go. Indiana put a monument there instead. That one choice explains almost everything about the state around it.\n This episode is a full portrait of Indianapolis and Indiana: what actually goes on here, what people do, and how a cold, flat place at the crossroads of the country made itself matter. Indiana manufactures a larger share of its economy than any other state. It produces more steel than any state in the union, builds four out of every five RVs sold in America, fits a third of the world's artificial hips and knees in one small city called…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798753679122-4fe34f99a8efc.jpg",
+   "url": "https://open.spotify.com/episode/0Up2d6al3qFP9WAQez9bEo",
+   "spotify_url": "https://open.spotify.com/episode/0Up2d6al3qFP9WAQez9bEo",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132739905/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2Fd7548aef-bf1b-477f-9d35-7120f061e2c1.m4a",
+   "number": "360"
+  },
   {
    "id": "polymath:db125039 c2bd 4ee7 89f7 a8f309fe7acb",
    "show": "polymath",
@@ -2437,7 +2451,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -4522,7 +4536,7 @@
    "date": "2026-12-16T13:27:00Z",
    "duration": 1218,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a5bfa7700d7984720a2451d44",
    "url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_url": "https://open.spotify.com/episode/0nOew7igut8MoQuvC1BYmj",
    "spotify_video": false
@@ -7448,7 +7462,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -8273,7 +8287,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -13673,7 +13687,7 @@
    "date": "2026-07-25T22:26:00Z",
    "duration": 1767,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ae66aefa8323fc153cc3ad5cc",
    "url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_url": "https://open.spotify.com/episode/75VIZfJzZUK5h5P6qkGryF",
    "spotify_video": false
@@ -15685,8 +15699,8 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 356,
-   "spotify_matches": 0
+   "episodes": 357,
+   "spotify_matches": 1
   },
   "approachable": {
    "ok": true,
