@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T01:22:30Z",
+ "generated_at": "2027-01-02T07:56:43Z",
  "shows": [
   {
    "key": "ccpod",
@@ -52,8 +52,8 @@
    "complete": true,
    "art": "assets/art/polymath.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/45826544/45826544-1776880694876-d8ab259e2aab7.jpg",
-   "latest": "2027-01-02T00:48:39Z",
-   "count": 362
+   "latest": "2027-01-02T03:05:24Z",
+   "count": 365
   },
   {
    "key": "approachable",
@@ -600,8 +600,8 @@
    "complete": true,
    "art": "assets/art/fastbreak.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47099278/47099278-1793471691829-255f764b1ca39.jpg",
-   "latest": "2027-01-02T00:24:55Z",
-   "count": 57
+   "latest": "2027-01-02T06:43:48Z",
+   "count": 58
   },
   {
    "key": "blitz",
@@ -655,8 +655,8 @@
    "complete": true,
    "art": "assets/art/waiverwire.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47136213/47136213-1793740555236-187e98c457c75.jpg",
-   "latest": "2027-01-01T20:39:20Z",
-   "count": 33
+   "latest": "2027-01-02T02:55:08Z",
+   "count": 34
   },
   {
    "key": "celticsdaily",
@@ -682,8 +682,8 @@
    "complete": true,
    "art": "assets/art/celticsdaily.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47114970/47114970-1796339488666-7b70a9f53b3958.jpg",
-   "latest": "2026-12-31T04:23:18Z",
-   "count": 31
+   "latest": "2027-01-02T06:04:42Z",
+   "count": 32
   },
   {
    "key": "coltsdaily",
@@ -840,8 +840,8 @@
    "complete": true,
    "art": "assets/art/politicalread.jpg",
    "art_remote": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_nologo/47154157/47154157-1793809248835-8a00f6bd8fab7.jpg",
-   "latest": "2026-12-30T12:26:33Z",
-   "count": 54
+   "latest": "2027-01-01T20:08:38Z",
+   "count": 55
   },
   {
    "key": "cutandsew",
@@ -862,7 +862,7 @@
    "spotify_url": "https://open.spotify.com/show/6nwdYn042ClFOjyTc2cA3K",
    "feed_title": "The Business of Fashion",
    "art": "assets/art/cutandsew.jpg",
-   "art_remote": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
+   "art_remote": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a078e0051d030b9e63aa9bc88",
    "latest": "2027-01-01T20:43:00Z",
    "count": 6
   },
@@ -974,6 +974,90 @@
  ],
  "episodes": [
   {
+   "id": "fastbreak:b411a642 cf18 48be b41b 20ff9dfd6038",
+   "show": "fastbreak",
+   "kind": "episode",
+   "title": "George's 33 Pushes Boston's Streak to 14, and James's Triple-Double at 42 Leads Philadelphia Past Milwaukee | Friday, January 1, 2027",
+   "date": "2027-01-02T06:43:48Z",
+   "duration": 1264,
+   "description": "George's 33 and White's 28 lead Boston's 14th straight, 121-107 at Utah; James's record triple-double at 42 and Brown's 30 lead Philadelphia past Milwaukee 113-101; Wembanyama's 24 and 10 lead San Antonio's eighth straight, 120-101 at Washington; Dallas wins its sixth straight at Houston 114-104 without its entire usual starting lineup; Murray-Boyles's 28 and eight steals power Toronto's 130-95 rout of the Clippers; Jenkins's 25 leads Detroit past Orlando 119-104.\n Scores: San Antonio 120, Washington 101 | Detroit 119, Orlando 104 | Toronto 130, LA Clippers 95 | Philadelphia 113, Milwaukee 101 | Dallas 114, Houston 104 | Boston 121, Utah 107.\n The deep dive: LeBron James at 42 —…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798872169621-d5991913b99d8.jpg",
+   "url": "https://open.spotify.com/episode/50Lal5Sqb0OnE18H1MLbp6",
+   "spotify_url": "https://open.spotify.com/episode/50Lal5Sqb0OnE18H1MLbp6",
+   "audio": "https://anchor.fm/s/1195461f8/podcast/play/132824930/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2F41ca4a3a-0b04-50b0-9425-f0347a1ea56b.m4a",
+   "number": null
+  },
+  {
+   "id": "celticsdaily:be9f06d1 4e0b 40d8 8b75 0160d8927594",
+   "show": "celticsdaily",
+   "kind": "episode",
+   "title": "Celtics Beat the Jazz 121-107: George's 33 Without Tatum Makes It 14 Straight, Boston Is 26-8 | Friday, January 1, 2027",
+   "date": "2027-01-02T06:04:42Z",
+   "duration": 1169,
+   "description": "The Boston Celtics beat the Utah Jazz 121-107 at the Delta Center on New Year's Day, resting Jayson Tatum and Mitchell Robinson and still opening 2027 with a 14th straight regular-season win. Paul George scored 33 points with eight rebounds and four assists, 25 of them in the first half, and Derrick White added a season-high 28 points with nine rebounds and seven assists; together they scored 61 of Boston's 121. Utah stayed within four late in the third before Boston's 12-0 run early in the fourth pushed the lead to 19. Cam Thomas led Utah with 17 points off the bench. Boston is 26-8, best in the East. The one concern: George left late in the fourth after a fall, holding his left arm; Joe…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798869820517-a3dd243cae14a8.jpg",
+   "url": "https://open.spotify.com/episode/0KRx8AhditpTORmfBh1lDd",
+   "spotify_url": "https://open.spotify.com/episode/0KRx8AhditpTORmfBh1lDd",
+   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/132823393/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2F9b140039-0ac6-5227-9b54-c4e60373d36b.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:539e9c35 d4b4 45b1 8ce6 e9347017aae5",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#368 The Dinosaurs Walked Here: How a Green Floodplain Became the Clay Hills of the Utah Desert",
+   "date": "2027-01-02T03:05:24Z",
+   "duration": 4715,
+   "description": "Drive Interstate 70 west of Green River, Utah, through the San Rafael Swell, and the thought arrives on its own: this must be what the world looked like when dinosaurs crossed it. The thought is half right, and the half that is wrong is the interesting half. Dinosaurs did traverse this exact ground — herds of them, for millions of years. But they did not cross a desert. They crossed a green, seasonally wet floodplain of rivers and ponds, and the desert is what that floodplain became. The banded clay hills beside the highway — bare, rust-red, plantless — are its mud, hardened: volcanic ash that fell on Jurassic ponds and turned to bentonite, the same mudstone that entombs the dinosaurs.\n The…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798859026422-72eacb81c6c09.jpg",
+   "url": "https://open.spotify.com/episode/6w3iaBit1v3GQSvfwAzZfN",
+   "spotify_url": "https://open.spotify.com/episode/6w3iaBit1v3GQSvfwAzZfN",
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132816486/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2Fcb273d13-02e9-d4ae-bc0e-b4d4bcf810a2.m4a",
+   "number": "368"
+  },
+  {
+   "id": "waiverwire:d05b91f0 c8a5 428e 842c 0eda8ba54005",
+   "show": "waiverwire",
+   "kind": "episode",
+   "title": "Burrow Tonight, Gibbs Cleared, and Henry Is the Bench Call: Week 17 Starts of the Week | Thursday, December 31, 2026",
+   "date": "2027-01-02T02:55:08Z",
+   "duration": 1295,
+   "description": "Welcome to The Waiver Wire. Thursday, December 31, 2026 — Week 17 Starts of the Week, championship week. No byes, all 32 teams playing, and no team officially resting starters: the real risks are the staged Thursday/Saturday/Sunday/Monday locks and the blowout early exit. Tonight: Joe Burrow, Ja'Marr Chase and Tee Higgins are locked in, Chase Brown is cleared, and Derrick Henry is the bench call unless you have no alternative. Plus the quarterback, running back and wide receiver/tight end starts, the sits, the injury board, and the defense streamers for the title game.\n Chapters:\n(00:00) Championship Week: The Calendar Is the Opponent\n(04:32) Thursday Night: Burrow Tonight, and the Henry…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1798858447508-43406caa50267.jpg",
+   "url": "https://open.spotify.com/episode/44hQFRplk1d3gBvZpdOR3u",
+   "spotify_url": "https://open.spotify.com/episode/44hQFRplk1d3gBvZpdOR3u",
+   "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/132816062/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2F21e9b137-a5b0-7778-31b4-11a630a1a7be.m4a",
+   "number": null
+  },
+  {
+   "id": "polymath:9f339950 50d7 4ed3 a1a5 2b4e88c49ce4",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#367 Unappropriated: Why a Third of Utah Is Federal Land With No Purpose at All",
+   "date": "2027-01-02T02:13:23Z",
+   "duration": 3468,
+   "description": "Drive Interstate 70 across central Utah and the road runs more than a hundred miles without a gas station — the longest services gap in the Interstate System — through a two-thousand-square-mile uplift of tilted stone called the San Rafael Swell. It raises the plainest questions a landscape can ask. How much land is this, actually? Why is it empty? What is it used for? And what is underneath it?\n The answers are stranger than the scenery. Utah is 54.3 million acres — within a rounding error, the size of Great Britain — and the federal government owns 64.4 percent of it. Every acre has been surveyed and counted. But some 18.5 million acres, a third of the state and an area the size of South…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798855929727-394eb24fdcd3b8.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/367-Unappropriated-Why-a-Third-of-Utah-Is-Federal-Land-With-No-Purpose-at-All-e3vjlln",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132813943/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2F31f4d98f-0c51-f7da-6981-cae2f600def9.m4a",
+   "number": "367"
+  },
+  {
+   "id": "polymath:3af40491 7a67 4bbc bec9 430005523ea0",
+   "show": "polymath",
+   "kind": "episode",
+   "title": "#366 Green River, Utah: Why a Town That Fired 244 Missiles Looks Abandoned",
+   "date": "2027-01-02T01:56:01Z",
+   "duration": 3166,
+   "description": "If you drive Interstate 70 through eastern Utah, you pass a town that looks like everyone left at once: shuttered motels on a main street built for a bigger place, and concrete ruins standing in the desert south of town. Nothing ran the people out of Green River. There was no plague and no evacuation. The town was built three times by outside forces — a railroad in 1883, a uranium mill in 1958, and a Cold War missile range that fired 244 rockets into New Mexico — and unbuilt each time the outside force went home. This is the story of the town the Pentagon chose because its rockets would \"inconvenience only 32 people,\" of the uranium pyramid that will outlast everything else in the story, of…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798854886191-0b4dc87d6b3518.jpg",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/366-Green-River--Utah-Why-a-Town-That-Fired-244-Missiles-Looks-Abandoned-e3vjl2r",
+   "spotify_url": null,
+   "audio": "https://anchor.fm/s/111be5840/podcast/play/132813339/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2F04d7678e-f6c0-5a82-1439-5705f0d7b2a3.m4a",
+   "number": "366"
+  },
+  {
    "id": "polymath:e4980cf7 2520 439f b511 545bdd96ebfd",
    "show": "polymath",
    "kind": "episode",
@@ -982,8 +1066,8 @@
    "duration": 3203,
    "description": "There is a city inside a mountain in Colorado. It has its own power plant, its own water, buildings that float on more than a thousand steel springs, and a pair of 25-ton doors built to close against the end of the world — and on the one day the world seemed to be ending, September 11, 2001, those doors actually closed. This episode makes the case: that Colorado is America's doomsday land. The geography first — a thousand miles from any coast, a mile in the air, behind a wall of granite, ringed by missile fields designed to soak up an enemy's arsenal like a sponge. Then the built thing itself, and the cluster around it: the mountain, the headquarters, the satellite drivers, the…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/45826544/45826544-1798850860620-a8b9c4638e9288.jpg",
-   "url": "https://open.spotify.com/episode/3Rvu7r17TjJistssWgjMOb",
-   "spotify_url": "https://open.spotify.com/episode/3Rvu7r17TjJistssWgjMOb",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms20/episodes/365-The-Fortress-State-Why-America-Dug-Its-Last-Stand-Into-a-Colorado-Mountain-e3vjhn8",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/111be5840/podcast/play/132809896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2Fee675ea0-1bf2-e463-7ae0-290186b8180a.m4a",
    "number": "365"
   },
@@ -1010,8 +1094,8 @@
    "duration": 1251,
    "description": "Mitchell's season-high 42 leads Cleveland past the Clippers 135-123; Wembanyama's 31 and Castle's 28 and 14 lead San Antonio's seventh straight, 115-93 in Charlotte; Gilgeous-Alexander's 40 and McCain's late threes lift Oklahoma City past Miami 114-109; Doncic's 36 and Reaves's 33 hold off New Orleans 116-111; Booker's 37 routs the Knicks in Phoenix 121-102.\n Scores: San Antonio 115, Charlotte 93 | Atlanta 128, Milwaukee 111 | Cleveland 135, LA Clippers 123 | Orlando 135, Indiana 110 | Denver 123, Minnesota 114 | Brooklyn 129, Sacramento 105 | LA Lakers 116, New Orleans 111 | Oklahoma City 114, Miami 109 | Phoenix 121, New York 102.\n The deep dive: the league at the turn of the year — San…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1798849458852-0d4b776638c0b.jpg",
-   "url": "https://open.spotify.com/episode/2NlVRpKDbB6eEajQVxYJvn",
-   "spotify_url": "https://open.spotify.com/episode/2NlVRpKDbB6eEajQVxYJvn",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Mitchells-Season-High-42-Leads-Cleveland-Past-the-Clippers--and-Wembanyamas-31-Pushes-San-Antonios-Streak-to-Seven--Thursday--December-31--2026-e3vjgn1",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1195461f8/podcast/play/132808865/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-2%2F8cf80736-4389-e3cf-0bb7-59ed9abb2ee5.m4a",
    "number": null
   },
@@ -1093,8 +1177,8 @@
    "duration": 1226,
    "description": "Championship week is a market, and the market is mispricing the two most talented backs in it. Bijan Robinson and Drake London are dynasty discounts, Josh Jacobs and Breece Hall are usage buys for the final, and Derrick Henry is the redraft trap to sell at the rise.\n • Buy low, the dynasty discounts: Bijan Robinson and Drake London\n • Buy low, the usage buys: Josh Jacobs and Breece Hall for the final, Drake Maye for next year\n • Sell high, the redraft traps: Derrick Henry and Jaylen Warren\n • Sell high: the regression and market sells the usage does not support\n Part of the Curious & Creative network.",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1798835906875-6215cb6ad6276.jpg",
-   "url": "https://open.spotify.com/episode/2DSLqAcTSZ8DhuPYA0oSVl",
-   "spotify_url": "https://open.spotify.com/episode/2DSLqAcTSZ8DhuPYA0oSVl",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2051/episodes/Buy-Bijan-on-the-Dip--Sell-Henry-at-the-Rise-Week-17-Buy-Low--Sell-High--Wednesday--December-30--2026-e3vj7nn",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/132799671/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2F08ba1d4b-ff7d-5300-7054-3a4ecb8bd175.m4a",
    "number": null
   },
@@ -1124,6 +1208,20 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms20949/episodes/Draymond-Green-Is-Traded-and-a-Dynasty-Ends-by-Push-Notification--Wednesday--December-30--2026-e3vj794",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119799630/podcast/play/132799204/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fe82fa117-4540-76af-9209-1223d5732867.m4a",
+   "number": null
+  },
+  {
+   "id": "politicalread:58677a5f d7ad 413b 8aec 0bf93a48ba92",
+   "show": "politicalread",
+   "kind": "episode",
+   "title": "Thursday, December 31, 2026",
+   "date": "2027-01-01T20:08:38Z",
+   "duration": 1102,
+   "description": "On the last day of the old Congress, President Trump's formal War Powers letter on the Cuba strikes is now public — calling the Havana shipyard attack \"limited, measured, planned\" — while he vetoed a bipartisan fix to his own infrastructure law and signed a ban on Chinese cars through at least 2042 on Wednesday, Cuba's government detained dissenters under what detainees were told is a \"wartime situation,\" and at midnight tonight more than thirty military special pays lose their legal authority because the defense bill failed for the first time in sixty-five years.\n • The War Powers letter is public, and it sets the January fight — Associated Press, Dec 31, 2026\n • The talks question: Rubio,…",
+   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1798834089981-7b4e8341dd0518.jpg",
+   "url": "https://open.spotify.com/episode/1VBiGoKHpBKJzTNkLNcZwY",
+   "spotify_url": "https://open.spotify.com/episode/1VBiGoKHpBKJzTNkLNcZwY",
+   "audio": "https://anchor.fm/s/119a81f14/podcast/play/132798387/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2027-0-1%2Fb893ed5b-3fe9-6796-7301-7c6afcf144ae.m4a",
    "number": null
   },
   {
@@ -1331,8 +1429,8 @@
    "duration": 794,
    "description": "The Boston Celtics beat the Chicago Bulls 115-100 at the United Center, giving back a 17-point first-half lead and falling briefly behind in the third quarter before a 38-point third put the game away and closed a perfect December. Payton Pritchard scored a game-high 27 points off the bench on 10-of-19 shooting with five threes, Paul George added 25 points on 9-of-15, and Jayson Tatum scored 18 of his 24 points in the third quarter with a game-high 10 assists. Norman Powell led Chicago with 17 points and Matas Buzelis added 16. Boston is 25-8, best in the East, winners of 13 straight regular-season games.\n Inside: the blown lead, Chicago's five straight threes, Tatum's third-quarter…",
    "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1798690957239-933844bcecb9.jpg",
-   "url": "https://open.spotify.com/episode/3Hb7ejCeefXHhoCUlqjM4Z",
-   "spotify_url": "https://open.spotify.com/episode/3Hb7ejCeefXHhoCUlqjM4Z",
+   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Bulls-115-100-Pritchards-27-and-Tatums-Third-Quarter-Close-a-Perfect-December--Boston-Is-25-8--Wednesday--December-30--2026-e3vfjs9",
+   "spotify_url": null,
    "audio": "https://anchor.fm/s/1196c53a8/podcast/play/132681033/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-31%2F43bd59ba-fbf4-989d-c39a-b3cfd74e1eec.m4a",
    "number": null
   },
@@ -2758,7 +2856,7 @@
    "date": "2026-12-24T20:23:00Z",
    "duration": 821,
    "description": "",
-   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
+   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a55b903a7d87130bd26f73cce",
    "url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_url": "https://open.spotify.com/episode/2wjk3g7kmqsaWUowvOTXgc",
    "spotify_video": false
@@ -7769,7 +7867,7 @@
    "date": "2026-12-02T13:06:00Z",
    "duration": 818,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8af737c717709102533aa8053c",
    "url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_url": "https://open.spotify.com/episode/3wxtNP7ARelWHczSkAJIh8",
    "spotify_video": false
@@ -7985,20 +8083,6 @@
    "number": null
   },
   {
-   "id": "politicalread:5fd325c0 d90b 4f9e baf5 fe5daeb60bb5",
-   "show": "politicalread",
-   "kind": "episode",
-   "title": "Tuesday, December 1, 2026",
-   "date": "2026-12-01T09:29:32Z",
-   "duration": 747,
-   "description": "Senate Democrats vote this morning, behind closed doors and by secret ballot, on whether Chuck Schumer leads their new majority — the first contested Democratic leadership election since 1994. Fifty-five senators and senators-elect vote, 28 wins, and Senator Amy Klobuchar sits it out as she leaves to become Minnesota's governor. The public count favors Schumer, but on a secret ballot the largest bloc — roughly thirty senators — has committed to no one. The winner becomes majority leader on January 3 and inherits a funding deadline ten days away.\n Timestamps\n0:13 Senate Democrats choose their leader\n4:04 The December 11 funding clock\n6:36 Jensen Huang's closed-door House interview\n8:14…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47154157/47154157-1796117352147-8eb5e4959430e8.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2093/episodes/Tuesday--December-1--2026-e3tb5vg",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/119a81f14/podcast/play/130438576/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-1%2F33bd4a61-5437-d043-dc77-e876f72d521b.m4a",
-   "number": null
-  },
-  {
    "id": "fastbreak:2c6febe7 cd3a 481a bbad 7dc35897136b",
    "show": "fastbreak",
    "kind": "episode",
@@ -8094,20 +8178,6 @@
    "url": "https://podcasters.spotify.com/pod/show/jgerms202/episodes/Monday--November-30--2026-e3t8uht",
    "spotify_url": null,
    "audio": "https://anchor.fm/s/119608a14/podcast/play/130365437/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fd7f49df7-3122-f4a6-b3c1-e9c95b053d0d.m4a",
-   "number": null
-  },
-  {
-   "id": "fastbreak:eef590ce aa0d 429d ba41 28337a70e25a",
-   "show": "fastbreak",
-   "kind": "episode",
-   "title": "Sunday, November 29, 2026",
-   "date": "2026-11-30T05:10:26Z",
-   "duration": 1166,
-   "description": "Scottie Barnes scored the night's high with 41 points and 10 rebounds as Toronto beat Denver 118-105, Victor Wembanyama posted 40 points, 10 rebounds and seven blocks in San Antonio's 126-105 rout of Boston, and Gui Santos beat the buzzer to give Golden State a 105-103 win over the Clippers after trailing by 16.\n Scores: Heat 124, Cavaliers 119 · Spurs 126, Celtics 105 · Lakers 103, Grizzlies 95 · Jazz 112, Suns 105 · Raptors 118, Nuggets 105 · Trail Blazers 112, Pelicans 109 · Hawks 132, Knicks 108 · Magic 108, Pistons 101 · Warriors 105, Clippers 103 · Timberwolves 116, Kings 98.\n The deep dive: Wembanyama and the Spurs are the league's standard — San Antonio is 17-4, its star has six…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47099278/47099278-1796015346701-09356604c9f2b.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms203/episodes/Sunday--November-29--2026-e3t8f4s",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1195461f8/podcast/play/130349660/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-30%2Fb70f8af3-6976-27b5-07bb-59ab8901c4fb.m4a",
    "number": null
   },
   {
@@ -8482,7 +8552,7 @@
    "date": "2026-11-25T13:18:00Z",
    "duration": 1351,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8ab3afdc653ec16f5d672308bb",
    "url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_url": "https://open.spotify.com/episode/7vBJMSR7kWfA0JEuA23k5b",
    "spotify_video": false
@@ -9195,7 +9265,7 @@
    "date": "2026-11-18T13:54:00Z",
    "duration": 3021,
    "description": "",
-   "image": "https://image-cdn-ak.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
+   "image": "https://image-cdn-fa.spotifycdn.com/image/ab6765630000ba8a659460adca0d68b588f37370",
    "url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_url": "https://open.spotify.com/episode/2F0BCoIbrv5HzEsv8Pmpzr",
    "spotify_video": false
@@ -9465,20 +9535,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/11a29d3c4/podcast/play/129473162/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2F0f83178d-eb54-1bd2-cf65-e708e3b0eff4.m4a",
    "number": "1"
-  },
-  {
-   "id": "waiverwire:590cdb87 00e2 4bee a34c 6df287955ee9",
-   "show": "waiverwire",
-   "kind": "episode",
-   "title": "Stroud's Five Touchdowns, Burrow in Madrid, and Nacua's Knee: Week 9 Studs, Duds & News | Monday, November 9, 2026",
-   "date": "2026-11-15T08:54:26Z",
-   "duration": 714,
-   "description": "Week 9 Studs, Duds & News: fourteen games are final, and the weekend belonged to C.J. Stroud's five touchdowns, Joe Burrow's Madrid masterpiece, and Kenneth Walker's three scores — while the injury tent filled up behind them.\n In this edition: every final from Thursday and Sunday · Studs — Stroud, Burrow, Chase, Love, Prescott, Sanders, Walker, Boutte, Dell, and Waller · Duds — Goff, Mayfield, Swift, Judkins, Jeanty, Mitchell's zero, and Kraft · the fallout — Nacua's MRI, Mahomes' elbow tests, Jacobs' fractured finger, and Stevenson's knee · the Jonathan Taylor trade watch · and tonight's Bills-Vikings Monday nighter, previewed with its result still pending.\n Part of the Curious & Creative…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47136213/47136213-1794732813194-59a051408fd8f.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2051/episodes/Strouds-Five-Touchdowns--Burrow-in-Madrid--and-Nacuas-Knee-Week-9-Studs--Duds--News--Monday--November-9--2026-e3sdlo7",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1198cbdb4/podcast/play/129471687/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-15%2Fd633fc28-4e08-edea-c029-d7a2594b3b6a.m4a",
-   "number": null
   },
   {
    "id": "cfbdaily:bdb8e358 75d9 4b8e 9325 79a69e90f5cf",
@@ -11019,20 +11075,6 @@
    "spotify_url": null,
    "audio": "https://anchor.fm/s/1195dae0c/podcast/play/128488439/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2F5caf2555-3b7d-77ce-e36a-7e759bbd3adf.m4a",
    "number": null
-  },
-  {
-   "id": "celticsdaily:503b8754 026a 4b44 9f6e 6044b915fa77",
-   "show": "celticsdaily",
-   "kind": "episode",
-   "title": "Celtics Beat the Bulls 125-111: Pritchard Drops 30 in the Cup Opener, Boston Is 4-1 | Friday, October 30, 2026",
-   "date": "2026-10-31T09:10:35Z",
-   "duration": 677,
-   "description": "Boston opened NBA Cup play with a wire-to-wire statement at TD Garden: a season-high 78-point first half, a lead that touched 32, and a 125-111 win over Chicago. Payton Pritchard scored a season-high 30 off the bench, Jayson Tatum added 26 points, 7 rebounds and 7 assists, and Paul George had 18 points, 6 rebounds and 8 assists as the Celtics won their fourth straight to move to 4-1.\n Segments: the 44-point first quarter; Pritchard's bench takeover; the center minutes (Queta 13, Robinson 11); Chicago's third-quarter push; and what 1-0 in Group C means with Orlando next on Sunday.\n Unofficial and independent; not affiliated with the Boston Celtics or the NBA.\n Part of the Curious & Creative…",
-   "image": "https://d3t3ozftmdmh3i.cloudfront.net/staging/podcast_uploaded_episode/47114970/47114970-1793437803241-79a504a3a1ce1.jpg",
-   "url": "https://podcasters.spotify.com/pod/show/jgerms2032/episodes/Celtics-Beat-the-Bulls-125-111-Pritchard-Drops-30-in-the-Cup-Opener--Boston-Is-4-1--Friday--October-30--2026-e3rfi2o",
-   "spotify_url": null,
-   "audio": "https://anchor.fm/s/1196c53a8/podcast/play/128484888/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-31%2Fa6170044-e504-1fa6-268e-d83625fa6771.m4a",
-   "number": "2"
   },
   {
    "id": "polymath:4df20d30 0ca7 4f1d 9c9a a5b7e487b1ef",
@@ -15824,7 +15866,7 @@
    "feed": "https://anchor.fm/s/111be5840/podcast/rss",
    "spotify_name": "The Eclectic Polymath with Joshua German",
    "full_catalog": true,
-   "episodes": 362,
+   "episodes": 365,
    "spotify_matches": 1
   },
   "approachable": {
@@ -15989,7 +16031,7 @@
    "feed": "https://anchor.fm/s/1195461f8/podcast/rss",
    "spotify_name": "The Fast Break",
    "full_catalog": true,
-   "episodes": 57,
+   "episodes": 58,
    "spotify_matches": 1
   },
   "blitz": {
@@ -16005,7 +16047,7 @@
    "feed": "https://anchor.fm/s/1198cbdb4/podcast/rss",
    "spotify_name": "The Waiver Wire",
    "full_catalog": true,
-   "episodes": 33,
+   "episodes": 34,
    "spotify_matches": 1
   },
   "celticsdaily": {
@@ -16013,7 +16055,7 @@
    "feed": "https://anchor.fm/s/1196c53a8/podcast/rss",
    "spotify_name": "Celtics Daily",
    "full_catalog": true,
-   "episodes": 31,
+   "episodes": 32,
    "spotify_matches": 1
   },
   "coltsdaily": {
@@ -16061,8 +16103,8 @@
    "feed": "https://anchor.fm/s/119a81f14/podcast/rss",
    "spotify_name": "The Political Read",
    "full_catalog": true,
-   "episodes": 54,
-   "spotify_matches": 0
+   "episodes": 55,
+   "spotify_matches": 1
   },
   "cutandsew": {
    "ok": true,
